@@ -1,0 +1,206 @@
+{
+ "task_id": "H13",
+ "tabid": "a621d9c3-acb5-432a-bfeb-ef9f24db2540",
+ "caption": "Academic Surveys Related to MEC Dependability",
+ "table": {
+  "Aspect": {
+   "202561248": [
+    "MEC Industrial Internet"
+   ],
+   "10350572": [
+    "Edge dependability"
+   ],
+   "153312661": [
+    "Wireless edge"
+   ]
+  },
+  "MEC only": {
+   "202561248": [
+    "Yes"
+   ],
+   "10350572": [
+    "No"
+   ],
+   "153312661": [
+    "No"
+   ]
+  },
+  "Main contribution": {
+   "202561248": [
+    "Surveys the existing works on MEc for Industrial Internet."
+   ],
+   "10350572": [
+    "Explores dependability and deployment challenges in edge computing. Considers dependability in a wider meaning that includes security."
+   ],
+   "153312661": [
+    "Discusses the feasibility and potential of providing edge computing services with latency and reliability guarantees."
+   ]
+  },
+  "Relevance to MEC dependability": {
+   "202561248": [
+    "Discusses the high reliability as typical industrial requirement."
+   ],
+   "10350572": [
+    "Presents resiliency challenges, which includes new failures modes, network impact, limited fail-over options, multi-tenancy support, and interoperability."
+   ],
+   "153312661": [
+    "Overviews the challenges and the enablers for realizing hugh reliability in wireless edge computing."
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1911.11966",
+   "title": "A Survey of Mobile Edge Computing in the Industrial Internet",
+   "authors": [
+    "Zhuo Li",
+    "Xu Zhou",
+    "Yifang Qin"
+   ],
+   "published": "2019-11-27",
+   "s2_corpus_id": 202561248
+  },
+  {
+   "arxiv_id": "1710.11222",
+   "title": "Dependability in Edge Computing",
+   "authors": [
+    "Paul Wood",
+    "Heng Zhang",
+    "Muhammad-Bilal Siddiqui",
+    "Saurabh Bagchi"
+   ],
+   "published": "2017-10-11",
+   "s2_corpus_id": 10350572
+  },
+  {
+   "arxiv_id": "1905.05316",
+   "title": "Wireless Edge Computing with Latency and Reliability Guarantees",
+   "authors": [
+    "Mohammed S. Elbamby",
+    "Cristina Perfecto",
+    "Chen-Feng Liu",
+    "Jihong Park",
+    "Sumudu Samarakoon",
+    "Xianfu Chen",
+    "Mehdi Bennis"
+   ],
+   "published": "2019-05-13",
+   "s2_corpus_id": 153312661
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Academic publications",
+   "sec_number": "2",
+   "sec_type": "subsubsection",
+   "content_type": "paragraph",
+   "text": "Table {{table:a621d9c3-acb5-432a-bfeb-ef9f24db2540}}  lists recent surveys that address dependability aspects in MEC.\nAs for security, not many papers are fully dedicated to MEC but consider it together with other technologies such as cloud or fog.\nA survey on dependability on MEC does not exists. A few papers are mainly focused on dependability aspects {{cite:7219731}}, {{cite:9775329}}, {{cite:1188458}} and others have parts dedicated to dependability aspects {{cite:5454e73}}, {{cite:43f0c42}}, {{cite:0cc80b4}} or shared with other aspects {{cite:d346983}}, {{cite:9c7b155}}, {{cite:72d4ea2}}, {{cite:b8c3a87}}. The other papers just mention it or use it as requirement {{cite:9c7b155}}, {{cite:43f0c42}}, property {{cite:9455e32}}, benefit {{cite:5efcfa0}}, or challenge {{cite:0cc80b4}}, {{cite:e376f0f}}.\n",
+   "cite_spans": [
+    {
+     "start": 356,
+     "end": 372,
+     "text": "{{cite:7219731}}",
+     "ref_id": "7219731"
+    },
+    {
+     "start": 374,
+     "end": 390,
+     "text": "{{cite:9775329}}",
+     "ref_id": "9775329"
+    },
+    {
+     "start": 392,
+     "end": 408,
+     "text": "{{cite:1188458}}",
+     "ref_id": "1188458"
+    },
+    {
+     "start": 466,
+     "end": 482,
+     "text": "{{cite:5454e73}}",
+     "ref_id": "5454e73"
+    },
+    {
+     "start": 484,
+     "end": 500,
+     "text": "{{cite:43f0c42}}",
+     "ref_id": "43f0c42"
+    },
+    {
+     "start": 502,
+     "end": 518,
+     "text": "{{cite:0cc80b4}}",
+     "ref_id": "0cc80b4"
+    },
+    {
+     "start": 548,
+     "end": 564,
+     "text": "{{cite:d346983}}",
+     "ref_id": "d346983"
+    },
+    {
+     "start": 566,
+     "end": 582,
+     "text": "{{cite:9c7b155}}",
+     "ref_id": "9c7b155"
+    },
+    {
+     "start": 584,
+     "end": 600,
+     "text": "{{cite:72d4ea2}}",
+     "ref_id": "72d4ea2"
+    },
+    {
+     "start": 602,
+     "end": 618,
+     "text": "{{cite:b8c3a87}}",
+     "ref_id": "b8c3a87"
+    },
+    {
+     "start": 678,
+     "end": 694,
+     "text": "{{cite:9c7b155}}",
+     "ref_id": "9c7b155"
+    },
+    {
+     "start": 696,
+     "end": 712,
+     "text": "{{cite:43f0c42}}",
+     "ref_id": "43f0c42"
+    },
+    {
+     "start": 723,
+     "end": 739,
+     "text": "{{cite:9455e32}}",
+     "ref_id": "9455e32"
+    },
+    {
+     "start": 749,
+     "end": 765,
+     "text": "{{cite:5efcfa0}}",
+     "ref_id": "5efcfa0"
+    },
+    {
+     "start": 780,
+     "end": 796,
+     "text": "{{cite:0cc80b4}}",
+     "ref_id": "0cc80b4"
+    },
+    {
+     "start": 798,
+     "end": 814,
+     "text": "{{cite:e376f0f}}",
+     "ref_id": "e376f0f"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 6,
+     "end": 52,
+     "text": "{{table:a621d9c3-acb5-432a-bfeb-ef9f24db2540}}",
+     "ref_id": "a621d9c3-acb5-432a-bfeb-ef9f24db2540"
+    }
+   ]
+  }
+ ]
+}

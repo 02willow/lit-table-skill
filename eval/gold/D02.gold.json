@@ -1,0 +1,131 @@
+{
+ "task_id": "D02",
+ "tabid": "d19edc5a-5521-400f-99ac-5efad3a2d143",
+ "caption": "Selection of relevant works in software-based face PAD.",
+ "table": {
+  "Year": {
+   "150377588": [
+    "2019"
+   ],
+   "222090979": [
+    "2020"
+   ],
+   "220686701": [
+    "2021"
+   ],
+   "233240756": [
+    "2021"
+   ]
+  },
+  "Type of Images": {
+   "150377588": [
+    "RGB, Depth and NIR video"
+   ],
+   "222090979": [
+    "RGB video"
+   ],
+   "220686701": [
+    "RGB, Depth, Thermal, and NIR video"
+   ],
+   "233240756": [
+    "RGB video"
+   ]
+  },
+  "Database used": {
+   "150377588": [
+    "WMCA"
+   ],
+   "222090979": [
+    "Celeb-DF v2 and DFDC"
+   ],
+   "220686701": [
+    "WMCA, MLFP, and SiW-M"
+   ],
+   "233240756": [
+    "3DMAD and HKBU-MARsV2"
+   ]
+  },
+  "Type of features": {
+   "150377588": [
+    "Fine-tuned face recog. features - Deep Learning"
+   ],
+   "222090979": [
+    "rPPG (color based) - Deep Learning"
+   ],
+   "220686701": [
+    "Spoof-specific info. - Deep Learning"
+   ],
+   "233240756": [
+    "rPPG (color based) - Deep Learning"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1909.08848",
+   "title": "Biometric Face Presentation Attack Detection with Multi-Channel Convolutional Neural Network",
+   "authors": [
+    "Anjith George",
+    "Zohreh Mostaani",
+    "David Geissenbuhler",
+    "Olegs Nikisins",
+    "Andre Anjos",
+    "Sebastien Marcel"
+   ],
+   "published": "2019-09-19",
+   "s2_corpus_id": 150377588
+  },
+  {
+   "arxiv_id": "2010.00400",
+   "title": "DeepFakesON-Phys: DeepFakes Detection based on Heart Rate Estimation",
+   "authors": [
+    "Javier Hernandez-Ortega",
+    "Ruben Tolosana",
+    "Julian Fierrez",
+    "Aythami Morales"
+   ],
+   "published": "2020-10-01",
+   "s2_corpus_id": 222090979
+  },
+  {
+   "arxiv_id": "2007.11457",
+   "title": "Learning One Class Representations for Face Presentation Attack Detection using Multi-channel Convolutional Neural Networks",
+   "authors": [
+    "Anjith George",
+    "Sebastien Marcel"
+   ],
+   "published": "2020-07-22",
+   "s2_corpus_id": 220686701
+  },
+  {
+   "arxiv_id": "2104.07419",
+   "title": "TransRPPG: Remote Photoplethysmography Transformer for 3D Mask Face Presentation Attack Detection",
+   "authors": [
+    "Zitong Yu",
+    "Xiaobai Li",
+    "Pichao Wang",
+    "Guoying Zhao"
+   ],
+   "published": "2021-04-15",
+   "s2_corpus_id": 233240756
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Software-based face PAD",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Software-based PAD methods are convinient in most of the cases since they allow to upgrade the countermeasures in existing systems without needing new pieces of hardware and permitting authentication to be done in real time without extra user interaction. Table {{table:d19edc5a-5521-400f-99ac-5efad3a2d143}}  shows a selection of relevant PAD works based on software techniques, including information about the type of images they use, the databases in which they are evaluated, and the types of features they analyze. The table also illustrates the current dominance of deep learning among PAD methods, since like in many other research areas, during the last years most state-of-the-art face PAD works have changed from methods based on hand-crafted features to deep learning approaches based on architectures like Convolutional Neural Networks and Generative Adversarial Networks.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 262,
+     "end": 308,
+     "text": "{{table:d19edc5a-5521-400f-99ac-5efad3a2d143}}",
+     "ref_id": "d19edc5a-5521-400f-99ac-5efad3a2d143"
+    }
+   ]
+  }
+ ]
+}

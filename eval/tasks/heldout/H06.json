@@ -1,0 +1,33 @@
+{
+ "task_id": "H06",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "I need a comparison table of these 4 papers for my report: arXiv:1511.05493, arXiv:1612.04844, arXiv:1807.00504, arXiv:2203.09121. Please use these columns: Model; Architecture; Task. Topic: \"Main components of the architecture of graph-based methods.\".",
+ "papers": [
+  {
+   "arxiv_id": "1511.05493"
+  },
+  {
+   "arxiv_id": "1612.04844"
+  },
+  {
+   "arxiv_id": "1807.00504"
+  },
+  {
+   "arxiv_id": "2203.09121"
+  }
+ ],
+ "expected_aspects": [
+  "Model",
+  "Architecture",
+  "Task"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "bcdcf498-b715-4dfb-8a42-a7224c583ee9",
+  "source_paper_arxiv": "2210.11169v2",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

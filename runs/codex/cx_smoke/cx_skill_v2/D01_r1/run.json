@@ -1,0 +1,47 @@
+{
+ "run_id": "cx_smoke__cx_skill_v2__D01__r1",
+ "condition": "cx_skill_v2",
+ "task_id": "D01",
+ "rep": 1,
+ "setting": "fulltext",
+ "harness": "codex-cli 0.172.0",
+ "model": "deepseek-flash",
+ "thinking_mode": "reasoning_effort=low",
+ "max_turns": 60,
+ "skill_hash": "85c82adfe84ef339",
+ "start": 1795665820.3326669,
+ "end": 1795665982.683182,
+ "wall_clock_s": 162.4,
+ "exit_code": 0,
+ "exit_status": "ok",
+ "num_turns": 37,
+ "input_tokens_cache_hit": 1033856,
+ "input_tokens_cache_miss": 68721,
+ "output_tokens": 31174,
+ "reasoning_output_tokens": 15833,
+ "cost_cny": 0.21409,
+ "usage_complete": true,
+ "peak": false,
+ "skill_triggered": true,
+ "scripts_run": [
+  "scripts/arxiv_meta.py",
+  "scripts/arxiv_meta.py",
+  "scripts/verify_table.py",
+  "scripts/verify_table.py",
+  "scripts/verify_table.py",
+  "scripts/verify_table.py"
+ ],
+ "tool_calls": {
+  "agent_message": 6,
+  "command_execution": 27,
+  "file_change": 4
+ },
+ "output_files": {
+  "table.md": "354f7dcdf2b399be5102af83078fd0c8a1937a4e362da82043e98e7fce159f0a",
+  "table.json": "dbc195979665de7a37c05d7b12eaa72d0b2a29c1890072a0bc114018be8b0bd9"
+ },
+ "delivered": true,
+ "turn_cap_no_table": false,
+ "table_turn_exact": 22,
+ "key_hits_redacted": 0
+}

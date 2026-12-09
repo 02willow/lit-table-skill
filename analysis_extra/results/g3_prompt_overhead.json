@@ -1,0 +1,945 @@
+{
+ "INJ@60": {
+  "n_runs": 60,
+  "inject_prompt_tokens": {
+   "label": "inject_prompt_tokens",
+   "n": 60,
+   "mean": 1199.0,
+   "median": 1199.0,
+   "min": 1199.0,
+   "max": 1199.0,
+   "sd": 0.0,
+   "ci95_t": [
+    1199.0,
+    1199.0
+   ]
+  },
+  "skill_load_tokens": {
+   "label": "skill_load_tokens",
+   "n": 60,
+   "mean": 174.26666666666668,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 1915.0,
+   "sd": 495.964865713892,
+   "ci95_t": [
+    48.770240539358454,
+    299.7630927939749
+   ]
+  },
+  "skill_load_chars": {
+   "label": "skill_load_chars",
+   "n": 60,
+   "mean": 586.4833333333333,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 6727.0,
+   "sd": 1667.6318080365165,
+   "ci95_t": [
+    164.51426561809546,
+    1008.4524010485712
+   ]
+  },
+  "skill_description_tokens": {
+   "label": "skill_description_tokens",
+   "n": 0
+  },
+  "skill_script_output_tokens": {
+   "label": "skill_script_output_tokens",
+   "n": 60,
+   "mean": 1311.15,
+   "median": 911.5,
+   "min": 399.0,
+   "max": 7008.0,
+   "sd": 1090.1078600809049,
+   "ci95_t": [
+    1035.3146536060076,
+    1586.9853463939926
+   ]
+  },
+  "api_requests": {
+   "label": "main_requests",
+   "n": 60,
+   "mean": 19.6,
+   "median": 19.0,
+   "min": 9.0,
+   "max": 60.0,
+   "sd": 7.951548191645938,
+   "ci95_t": [
+    17.587980703443055,
+    21.612019296556948
+   ]
+  },
+  "system_chars_first_request": [
+   7172
+  ],
+  "tools_chars_first_request": [
+   31916
+  ],
+  "n_runs_opening_skill_files": 8,
+  "n_runs_with_description_tokens": 0
+ },
+ "S2@60": {
+  "n_runs": 90,
+  "inject_prompt_tokens": {
+   "label": "inject_prompt_tokens",
+   "n": 0
+  },
+  "skill_load_tokens": {
+   "label": "skill_load_tokens",
+   "n": 90,
+   "mean": 1376.2111111111112,
+   "median": 1273.0,
+   "min": 1221.0,
+   "max": 3120.0,
+   "sd": 392.76197138634853,
+   "ci95_t": [
+    1295.0656471297,
+    1457.3565750925225
+   ]
+  },
+  "skill_load_chars": {
+   "label": "skill_load_chars",
+   "n": 90,
+   "mean": 5313.5,
+   "median": 4961.5,
+   "min": 4803.0,
+   "max": 10926.0,
+   "sd": 1295.7910190954942,
+   "ci95_t": [
+    5045.78680186041,
+    5581.21319813959
+   ]
+  },
+  "skill_description_tokens": {
+   "label": "skill_description_tokens",
+   "n": 90,
+   "mean": 56.0,
+   "median": 56.0,
+   "min": 56.0,
+   "max": 56.0,
+   "sd": 0.0,
+   "ci95_t": [
+    56.0,
+    56.0
+   ]
+  },
+  "skill_script_output_tokens": {
+   "label": "skill_script_output_tokens",
+   "n": 90,
+   "mean": 1228.1666666666667,
+   "median": 993.5,
+   "min": 319.0,
+   "max": 5665.0,
+   "sd": 769.0753568372751,
+   "ci95_t": [
+    1069.2740517657141,
+    1387.0592815676193
+   ]
+  },
+  "api_requests": {
+   "label": "main_requests",
+   "n": 90,
+   "mean": 20.322222222222223,
+   "median": 19.0,
+   "min": 6.0,
+   "max": 45.0,
+   "sd": 7.42729218245422,
+   "ci95_t": [
+    18.787727759473164,
+    21.856716684971282
+   ]
+  },
+  "system_chars_first_request": [
+   7172
+  ],
+  "tools_chars_first_request": [
+   31916
+  ],
+  "n_runs_opening_skill_files": 90,
+  "n_runs_with_description_tokens": 90
+ },
+ "S1@60": {
+  "n_runs": 60,
+  "inject_prompt_tokens": {
+   "label": "inject_prompt_tokens",
+   "n": 0
+  },
+  "skill_load_tokens": {
+   "label": "skill_load_tokens",
+   "n": 60,
+   "mean": 1089.65,
+   "median": 862.5,
+   "min": 804.0,
+   "max": 2390.0,
+   "sd": 503.07585521638276,
+   "ci95_t": [
+    962.354245270036,
+    1216.9457547299642
+   ]
+  },
+  "skill_load_chars": {
+   "label": "skill_load_chars",
+   "n": 60,
+   "mean": 4063.55,
+   "median": 3317.0,
+   "min": 3137.0,
+   "max": 8285.0,
+   "sd": 1628.2915287326077,
+   "ci95_t": [
+    3651.5353963946027,
+    4475.564603605398
+   ]
+  },
+  "skill_description_tokens": {
+   "label": "skill_description_tokens",
+   "n": 60,
+   "mean": 56.0,
+   "median": 56.0,
+   "min": 56.0,
+   "max": 56.0,
+   "sd": 0.0,
+   "ci95_t": [
+    56.0,
+    56.0
+   ]
+  },
+  "skill_script_output_tokens": {
+   "label": "skill_script_output_tokens",
+   "n": 60,
+   "mean": 1033.1166666666666,
+   "median": 756.0,
+   "min": 254.0,
+   "max": 6226.0,
+   "sd": 973.0771232811443,
+   "ci95_t": [
+    786.8941824545047,
+    1279.3391508788284
+   ]
+  },
+  "api_requests": {
+   "label": "main_requests",
+   "n": 60,
+   "mean": 18.566666666666666,
+   "median": 17.0,
+   "min": 7.0,
+   "max": 60.0,
+   "sd": 9.113905685059407,
+   "ci95_t": [
+    16.26053034410684,
+    20.872802989226493
+   ]
+  },
+  "system_chars_first_request": [
+   7172
+  ],
+  "tools_chars_first_request": [
+   31916
+  ],
+  "n_runs_opening_skill_files": 60,
+  "n_runs_with_description_tokens": 60
+ },
+ "B@60": {
+  "n_runs": 90,
+  "inject_prompt_tokens": {
+   "label": "inject_prompt_tokens",
+   "n": 0
+  },
+  "skill_load_tokens": {
+   "label": "skill_load_tokens",
+   "n": 90,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "sd": 0.0,
+   "ci95_t": [
+    0.0,
+    0.0
+   ]
+  },
+  "skill_load_chars": {
+   "label": "skill_load_chars",
+   "n": 90,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "sd": 0.0,
+   "ci95_t": [
+    0.0,
+    0.0
+   ]
+  },
+  "skill_description_tokens": {
+   "label": "skill_description_tokens",
+   "n": 0
+  },
+  "skill_script_output_tokens": {
+   "label": "skill_script_output_tokens",
+   "n": 90,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "sd": 0.0,
+   "ci95_t": [
+    0.0,
+    0.0
+   ]
+  },
+  "api_requests": {
+   "label": "main_requests",
+   "n": 90,
+   "mean": 32.56666666666667,
+   "median": 29.5,
+   "min": 7.0,
+   "max": 92.0,
+   "sd": 17.080805969984837,
+   "ci95_t": [
+    29.037735592411828,
+    36.09559774092151
+   ]
+  },
+  "system_chars_first_request": [
+   7172
+  ],
+  "tools_chars_first_request": [
+   31916
+  ],
+  "n_runs_opening_skill_files": 0,
+  "n_runs_with_description_tokens": 0
+ },
+ "table1_crosscheck": {
+  "per_run_csv_mean_skill_load_tok": 174.26666666666668,
+  "run_json_mean_skill_load_tokens": 174.26666666666668,
+  "stats_json_conditions_INJ_skill_load_tok": {
+   "mean": 174.26666666666668,
+   "ci95": [
+    51.77541666666667,
+    322.6
+   ]
+  },
+  "S2_prompt_overhead_as_printed_in_method": 1376.21,
+  "S2_measured_skill_load_tokens_mean": 1376.2111111111112
+ },
+ "body_share_of_input_tokens_INJ": {
+  "n": 60,
+  "mean_share": 0.05005200733824879,
+  "median_share": 0.05166808232566404,
+  "min": 0.02435294800371402,
+  "max": 0.06714871533200999,
+  "note": "body tokens x main_requests / (cache_hit+cache_miss input tokens); an upper-bound style estimate, not a metered split"
+ },
+ "per_run_INJ": [
+  {
+   "run": "ho_inject_t60__inject__H01__r1",
+   "in_tok": 417743,
+   "body_tokens": 1199,
+   "requests": 18,
+   "body_x_requests": 21582,
+   "share_of_in_tok": 0.05166334325171218,
+   "cost_cny": 0.05544
+  },
+  {
+   "run": "ho_inject_t60__inject__H01__r2",
+   "in_tok": 649638,
+   "body_tokens": 1199,
+   "requests": 22,
+   "body_x_requests": 26378,
+   "share_of_in_tok": 0.04060415185072302,
+   "cost_cny": 0.07224
+  },
+  {
+   "run": "ho_inject_t60__inject__H02__r1",
+   "in_tok": 364360,
+   "body_tokens": 1199,
+   "requests": 19,
+   "body_x_requests": 22781,
+   "share_of_in_tok": 0.06252332857613349,
+   "cost_cny": 0.04554
+  },
+  {
+   "run": "ho_inject_t60__inject__H02__r2",
+   "in_tok": 626914,
+   "body_tokens": 1199,
+   "requests": 26,
+   "body_x_requests": 31174,
+   "share_of_in_tok": 0.04972611873398903,
+   "cost_cny": 0.06302
+  },
+  {
+   "run": "ho_inject_t60__inject__H03__r1",
+   "in_tok": 597669,
+   "body_tokens": 1199,
+   "requests": 25,
+   "body_x_requests": 29975,
+   "share_of_in_tok": 0.050153178431539866,
+   "cost_cny": 0.07089
+  },
+  {
+   "run": "ho_inject_t60__inject__H03__r2",
+   "in_tok": 523306,
+   "body_tokens": 1199,
+   "requests": 22,
+   "body_x_requests": 26378,
+   "share_of_in_tok": 0.050406454349845024,
+   "cost_cny": 0.06192
+  },
+  {
+   "run": "ho_inject_t60__inject__H04__r1",
+   "in_tok": 251388,
+   "body_tokens": 1199,
+   "requests": 12,
+   "body_x_requests": 14388,
+   "share_of_in_tok": 0.0572342355243687,
+   "cost_cny": 0.04346
+  },
+  {
+   "run": "ho_inject_t60__inject__H04__r2",
+   "in_tok": 186178,
+   "body_tokens": 1199,
+   "requests": 10,
+   "body_x_requests": 11990,
+   "share_of_in_tok": 0.06440073478069375,
+   "cost_cny": 0.03827
+  },
+  {
+   "run": "ho_inject_t60__inject__H05__r1",
+   "in_tok": 504963,
+   "body_tokens": 1199,
+   "requests": 19,
+   "body_x_requests": 22781,
+   "share_of_in_tok": 0.04511419648568311,
+   "cost_cny": 0.05969
+  },
+  {
+   "run": "ho_inject_t60__inject__H05__r2",
+   "in_tok": 463820,
+   "body_tokens": 1199,
+   "requests": 18,
+   "body_x_requests": 21582,
+   "share_of_in_tok": 0.04653098184640593,
+   "cost_cny": 0.06445
+  },
+  {
+   "run": "ho_inject_t60__inject__H06__r1",
+   "in_tok": 569909,
+   "body_tokens": 1199,
+   "requests": 26,
+   "body_x_requests": 31174,
+   "share_of_in_tok": 0.054699960870946064,
+   "cost_cny": 0.05811
+  },
+  {
+   "run": "ho_inject_t60__inject__H06__r2",
+   "in_tok": 315340,
+   "body_tokens": 1199,
+   "requests": 15,
+   "body_x_requests": 17985,
+   "share_of_in_tok": 0.05703367793492738,
+   "cost_cny": 0.0467
+  },
+  {
+   "run": "ho_inject_t60__inject__H07__r1",
+   "in_tok": 689280,
+   "body_tokens": 1199,
+   "requests": 14,
+   "body_x_requests": 16786,
+   "share_of_in_tok": 0.02435294800371402,
+   "cost_cny": 0.09689
+  },
+  {
+   "run": "ho_inject_t60__inject__H07__r2",
+   "in_tok": 201420,
+   "body_tokens": 1199,
+   "requests": 11,
+   "body_x_requests": 13189,
+   "share_of_in_tok": 0.06548009135140502,
+   "cost_cny": 0.03854
+  },
+  {
+   "run": "ho_inject_t60__inject__H08__r1",
+   "in_tok": 254409,
+   "body_tokens": 1199,
+   "requests": 12,
+   "body_x_requests": 14388,
+   "share_of_in_tok": 0.05655460302111954,
+   "cost_cny": 0.04497
+  },
+  {
+   "run": "ho_inject_t60__inject__H08__r2",
+   "in_tok": 366057,
+   "body_tokens": 1199,
+   "requests": 18,
+   "body_x_requests": 21582,
+   "share_of_in_tok": 0.0589580311263,
+   "cost_cny": 0.04888
+  },
+  {
+   "run": "ho_inject_t60__inject__H09__r1",
+   "in_tok": 298690,
+   "body_tokens": 1199,
+   "requests": 13,
+   "body_x_requests": 15587,
+   "share_of_in_tok": 0.05218453915430714,
+   "cost_cny": 0.04974
+  },
+  {
+   "run": "ho_inject_t60__inject__H09__r2",
+   "in_tok": 295501,
+   "body_tokens": 1199,
+   "requests": 14,
+   "body_x_requests": 16786,
+   "share_of_in_tok": 0.05680522231735256,
+   "cost_cny": 0.04788
+  },
+  {
+   "run": "ho_inject_t60__inject__H10__r1",
+   "in_tok": 767733,
+   "body_tokens": 1199,
+   "requests": 28,
+   "body_x_requests": 33572,
+   "share_of_in_tok": 0.043728744237905626,
+   "cost_cny": 0.07488
+  },
+  {
+   "run": "ho_inject_t60__inject__H10__r2",
+   "in_tok": 835355,
+   "body_tokens": 1199,
+   "requests": 29,
+   "body_x_requests": 34771,
+   "share_of_in_tok": 0.04162421964314573,
+   "cost_cny": 0.08111
+  },
+  {
+   "run": "ho_inject_t60__inject__H11__r1",
+   "in_tok": 345273,
+   "body_tokens": 1199,
+   "requests": 16,
+   "body_x_requests": 19184,
+   "share_of_in_tok": 0.05556183078317737,
+   "cost_cny": 0.04937
+  },
+  {
+   "run": "ho_inject_t60__inject__H11__r2",
+   "in_tok": 466770,
+   "body_tokens": 1199,
+   "requests": 20,
+   "body_x_requests": 23980,
+   "share_of_in_tok": 0.05137433853932344,
+   "cost_cny": 0.05863
+  },
+  {
+   "run": "ho_inject_t60__inject__H12__r1",
+   "in_tok": 371259,
+   "body_tokens": 1199,
+   "requests": 16,
+   "body_x_requests": 19184,
+   "share_of_in_tok": 0.051672821399615904,
+   "cost_cny": 0.05447
+  },
+  {
+   "run": "ho_inject_t60__inject__H12__r2",
+   "in_tok": 348467,
+   "body_tokens": 1199,
+   "requests": 16,
+   "body_x_requests": 19184,
+   "share_of_in_tok": 0.055052558778880066,
+   "cost_cny": 0.05272
+  },
+  {
+   "run": "ho_inject_t60__inject__H13__r1",
+   "in_tok": 408071,
+   "body_tokens": 1199,
+   "requests": 12,
+   "body_x_requests": 14388,
+   "share_of_in_tok": 0.035258570199793664,
+   "cost_cny": 0.06229
+  },
+  {
+   "run": "ho_inject_t60__inject__H13__r2",
+   "in_tok": 453469,
+   "body_tokens": 1199,
+   "requests": 21,
+   "body_x_requests": 25179,
+   "share_of_in_tok": 0.055525295003627594,
+   "cost_cny": 0.05498
+  },
+  {
+   "run": "ho_inject_t60__inject__H14__r1",
+   "in_tok": 405856,
+   "body_tokens": 1199,
+   "requests": 19,
+   "body_x_requests": 22781,
+   "share_of_in_tok": 0.05613074588031223,
+   "cost_cny": 0.05672
+  },
+  {
+   "run": "ho_inject_t60__inject__H14__r2",
+   "in_tok": 380888,
+   "body_tokens": 1199,
+   "requests": 20,
+   "body_x_requests": 23980,
+   "share_of_in_tok": 0.06295813992564743,
+   "cost_cny": 0.0469
+  },
+  {
+   "run": "ho_inject_t60__inject__H15__r1",
+   "in_tok": 257220,
+   "body_tokens": 1199,
+   "requests": 12,
+   "body_x_requests": 14388,
+   "share_of_in_tok": 0.055936552367623044,
+   "cost_cny": 0.04568
+  },
+  {
+   "run": "ho_inject_t60__inject__H15__r2",
+   "in_tok": 851653,
+   "body_tokens": 1199,
+   "requests": 27,
+   "body_x_requests": 32373,
+   "share_of_in_tok": 0.03801196027020395,
+   "cost_cny": 0.08363
+  },
+  {
+   "run": "ho_inject_t60__inject__H16__r1",
+   "in_tok": 590922,
+   "body_tokens": 1199,
+   "requests": 25,
+   "body_x_requests": 29975,
+   "share_of_in_tok": 0.050725814912966516,
+   "cost_cny": 0.06025
+  },
+  {
+   "run": "ho_inject_t60__inject__H16__r2",
+   "in_tok": 793690,
+   "body_tokens": 1199,
+   "requests": 27,
+   "body_x_requests": 32373,
+   "share_of_in_tok": 0.04078796507452532,
+   "cost_cny": 0.07538
+  },
+  {
+   "run": "ho_inject_t60__inject__H17__r1",
+   "in_tok": 637687,
+   "body_tokens": 1199,
+   "requests": 24,
+   "body_x_requests": 28776,
+   "share_of_in_tok": 0.04512558669064917,
+   "cost_cny": 0.0782
+  },
+  {
+   "run": "ho_inject_t60__inject__H17__r2",
+   "in_tok": 544558,
+   "body_tokens": 1199,
+   "requests": 22,
+   "body_x_requests": 26378,
+   "share_of_in_tok": 0.04843928470429229,
+   "cost_cny": 0.06317
+  },
+  {
+   "run": "ho_inject_t60__inject__H18__r1",
+   "in_tok": 232470,
+   "body_tokens": 1199,
+   "requests": 12,
+   "body_x_requests": 14388,
+   "share_of_in_tok": 0.061891857013808234,
+   "cost_cny": 0.03974
+  },
+  {
+   "run": "ho_inject_t60__inject__H18__r2",
+   "in_tok": 352134,
+   "body_tokens": 1199,
+   "requests": 15,
+   "body_x_requests": 17985,
+   "share_of_in_tok": 0.05107430693997172,
+   "cost_cny": 0.05337
+  },
+  {
+   "run": "ho_inject_t60__inject__H19__r1",
+   "in_tok": 427032,
+   "body_tokens": 1199,
+   "requests": 19,
+   "body_x_requests": 22781,
+   "share_of_in_tok": 0.05334729013282377,
+   "cost_cny": 0.0579
+  },
+  {
+   "run": "ho_inject_t60__inject__H19__r2",
+   "in_tok": 2281001,
+   "body_tokens": 1199,
+   "requests": 60,
+   "body_x_requests": 71940,
+   "share_of_in_tok": 0.03153878494573216,
+   "cost_cny": 0.14415
+  },
+  {
+   "run": "ho_inject_t60__inject__H20__r1",
+   "in_tok": 534477,
+   "body_tokens": 1199,
+   "requests": 21,
+   "body_x_requests": 25179,
+   "share_of_in_tok": 0.04710960434218872,
+   "cost_cny": 0.06498
+  },
+  {
+   "run": "ho_inject_t60__inject__H20__r2",
+   "in_tok": 251604,
+   "body_tokens": 1199,
+   "requests": 13,
+   "body_x_requests": 15587,
+   "share_of_in_tok": 0.061950525428848505,
+   "cost_cny": 0.0438
+  },
+  {
+   "run": "ho_inject_t60__inject__H21__r1",
+   "in_tok": 334241,
+   "body_tokens": 1199,
+   "requests": 16,
+   "body_x_requests": 19184,
+   "share_of_in_tok": 0.05739571147764637,
+   "cost_cny": 0.0491
+  },
+  {
+   "run": "ho_inject_t60__inject__H21__r2",
+   "in_tok": 282929,
+   "body_tokens": 1199,
+   "requests": 13,
+   "body_x_requests": 15587,
+   "share_of_in_tok": 0.0550915600733753,
+   "cost_cny": 0.04782
+  },
+  {
+   "run": "ho_inject_t60__inject__H22__r1",
+   "in_tok": 528125,
+   "body_tokens": 1199,
+   "requests": 23,
+   "body_x_requests": 27577,
+   "share_of_in_tok": 0.05221680473372781,
+   "cost_cny": 0.05541
+  },
+  {
+   "run": "ho_inject_t60__inject__H22__r2",
+   "in_tok": 489506,
+   "body_tokens": 1199,
+   "requests": 18,
+   "body_x_requests": 21582,
+   "share_of_in_tok": 0.04408934721944164,
+   "cost_cny": 0.05814
+  },
+  {
+   "run": "ho_inject_t60__inject__H23__r1",
+   "in_tok": 1078529,
+   "body_tokens": 1199,
+   "requests": 33,
+   "body_x_requests": 39567,
+   "share_of_in_tok": 0.03668607890932928,
+   "cost_cny": 0.09397
+  },
+  {
+   "run": "ho_inject_t60__inject__H23__r2",
+   "in_tok": 1037529,
+   "body_tokens": 1199,
+   "requests": 30,
+   "body_x_requests": 35970,
+   "share_of_in_tok": 0.03466891045937029,
+   "cost_cny": 0.09517
+  },
+  {
+   "run": "ho_inject_t60__inject__H24__r1",
+   "in_tok": 449853,
+   "body_tokens": 1199,
+   "requests": 21,
+   "body_x_requests": 25179,
+   "share_of_in_tok": 0.0559716173950157,
+   "cost_cny": 0.05398
+  },
+  {
+   "run": "ho_inject_t60__inject__H24__r2",
+   "in_tok": 509735,
+   "body_tokens": 1199,
+   "requests": 19,
+   "body_x_requests": 22781,
+   "share_of_in_tok": 0.044691849686601864,
+   "cost_cny": 0.05807
+  },
+  {
+   "run": "ho_inject_t60__inject__H25__r1",
+   "in_tok": 850814,
+   "body_tokens": 1199,
+   "requests": 28,
+   "body_x_requests": 33572,
+   "share_of_in_tok": 0.039458683096422954,
+   "cost_cny": 0.08424
+  },
+  {
+   "run": "ho_inject_t60__inject__H25__r2",
+   "in_tok": 642893,
+   "body_tokens": 1199,
+   "requests": 20,
+   "body_x_requests": 23980,
+   "share_of_in_tok": 0.037300141703207224,
+   "cost_cny": 0.07146
+  },
+  {
+   "run": "ho_inject_t60__inject__H26__r1",
+   "in_tok": 160703,
+   "body_tokens": 1199,
+   "requests": 9,
+   "body_x_requests": 10791,
+   "share_of_in_tok": 0.06714871533200999,
+   "cost_cny": 0.03429
+  },
+  {
+   "run": "ho_inject_t60__inject__H26__r2",
+   "in_tok": 210615,
+   "body_tokens": 1199,
+   "requests": 11,
+   "body_x_requests": 13189,
+   "share_of_in_tok": 0.06262137074757258,
+   "cost_cny": 0.03874
+  },
+  {
+   "run": "ho_inject_t60__inject__H27__r1",
+   "in_tok": 434234,
+   "body_tokens": 1199,
+   "requests": 10,
+   "body_x_requests": 11990,
+   "share_of_in_tok": 0.027611840620494942,
+   "cost_cny": 0.07963
+  },
+  {
+   "run": "ho_inject_t60__inject__H27__r2",
+   "in_tok": 316992,
+   "body_tokens": 1199,
+   "requests": 15,
+   "body_x_requests": 17985,
+   "share_of_in_tok": 0.0567364476075106,
+   "cost_cny": 0.04579
+  },
+  {
+   "run": "ho_inject_t60__inject__H28__r1",
+   "in_tok": 620040,
+   "body_tokens": 1199,
+   "requests": 27,
+   "body_x_requests": 32373,
+   "share_of_in_tok": 0.052211147667892394,
+   "cost_cny": 0.06244
+  },
+  {
+   "run": "ho_inject_t60__inject__H28__r2",
+   "in_tok": 225828,
+   "body_tokens": 1199,
+   "requests": 11,
+   "body_x_requests": 13189,
+   "share_of_in_tok": 0.05840285527038277,
+   "cost_cny": 0.04063
+  },
+  {
+   "run": "ho_inject_t60__inject__H29__r1",
+   "in_tok": 438934,
+   "body_tokens": 1199,
+   "requests": 18,
+   "body_x_requests": 21582,
+   "share_of_in_tok": 0.04916912337617956,
+   "cost_cny": 0.06088
+  },
+  {
+   "run": "ho_inject_t60__inject__H29__r2",
+   "in_tok": 971163,
+   "body_tokens": 1199,
+   "requests": 26,
+   "body_x_requests": 31174,
+   "share_of_in_tok": 0.03209965783292815,
+   "cost_cny": 0.09558
+  },
+  {
+   "run": "ho_inject_t60__inject__H30__r1",
+   "in_tok": 378741,
+   "body_tokens": 1199,
+   "requests": 15,
+   "body_x_requests": 17985,
+   "share_of_in_tok": 0.04748627690162935,
+   "cost_cny": 0.0521
+  },
+  {
+   "run": "ho_inject_t60__inject__H30__r2",
+   "in_tok": 567604,
+   "body_tokens": 1199,
+   "requests": 25,
+   "body_x_requests": 29975,
+   "share_of_in_tok": 0.05280970535796083,
+   "cost_cny": 0.06445
+  }
+ ],
+ "reconciled_overhead": {
+  "INJ@60": {
+   "prompt_body_tokens": 1199.0,
+   "files_opened_tokens": 174.26666666666668,
+   "total": 1373.2666666666667
+  },
+  "S2@60": {
+   "prompt_body_tokens": 0.0,
+   "files_opened_tokens": 1376.2111111111112,
+   "description_tokens": 56.0,
+   "total": 1432.2111111111112
+  },
+  "note": "INJ carries the body once in the prompt; S2 loads it via the Skill tool. Both land in the same context, so the like-for-like overhead is ~1.2k + files for inject vs ~1.28k + 56 for S2."
+ },
+ "cost_per_run": {
+  "B@60": {
+   "n": 90,
+   "mean": 0.12662755555555555,
+   "median": 0.12263
+  },
+  "S2@60": {
+   "n": 90,
+   "mean": 0.07102244444444444,
+   "median": 0.06466
+  },
+  "INJ@60": {
+   "n": 60,
+   "mean": 0.06084733333333332,
+   "median": 0.057984999999999995
+  },
+  "S1@60": {
+   "n": 60,
+   "mean": 0.06160716666666667,
+   "median": 0.05717
+  }
+ },
+ "cost_ratio": {
+  "S2_over_B": 0.5608766917504352,
+  "INJ_over_S2": 0.8567338650379691,
+  "INJ_over_B": 0.48052205593305997,
+  "task_level_paired_INJ_vs_S2": {
+   "a": "INJ@60",
+   "b": "S2@60",
+   "metric": "cost",
+   "n_tasks": 30,
+   "n_nonzero": 30,
+   "mean_a": 0.060847333333333344,
+   "mean_b": 0.07102244444444444,
+   "mean_diff": -0.147254109211698,
+   "ci95": [
+    -0.2327796806476151,
+    -0.0627485879649894
+   ],
+   "median_diff": -0.1850329125470495,
+   "d_z": -0.6109385241686577,
+   "wilcoxon_p": 0.003475155681371689,
+   "alternative": "two-sided",
+   "log_ratio": true,
+   "one_sided_95": [
+    -0.219350929156405,
+    -0.07582845275744897
+   ],
+   "geo_mean_ratio": 0.8630746343339837,
+   "ratio_ci95": [
+    0.792328119513846,
+    0.9391795650554752
+   ]
+  }
+ }
+}

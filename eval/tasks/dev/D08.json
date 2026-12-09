@@ -1,0 +1,39 @@
+{
+ "task_id": "D08",
+ "split": "dev",
+ "aspect_mode": "specified",
+ "request": "帮我把这5篇论文做成对比表：arXiv:2007.08432, arXiv:2201.02873, arXiv:2011.02167, arXiv:2207.09209, arXiv:1911.07963。列请用：Defense Type; Attack Type; Defense Target; Training Time Defenses; Secure Aggregation; Effect on Benign Clients。主题：“Comparison of Defense Strategies”。",
+ "papers": [
+  {
+   "arxiv_id": "2007.08432"
+  },
+  {
+   "arxiv_id": "2201.02873"
+  },
+  {
+   "arxiv_id": "2011.02167"
+  },
+  {
+   "arxiv_id": "2207.09209"
+  },
+  {
+   "arxiv_id": "1911.07963"
+  }
+ ],
+ "expected_aspects": [
+  "Defense Type",
+  "Attack Type",
+  "Defense Target",
+  "Training Time Defenses",
+  "Secure Aggregation",
+  "Effect on Benign Clients"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "e89a702e-0c3e-4cb0-9044-d7748444e7e2",
+  "source_paper_arxiv": "2301.05795v1",
+  "source_primary_category": "cs.CR"
+ },
+ "stratum_domain": "Networking/Signal"
+}

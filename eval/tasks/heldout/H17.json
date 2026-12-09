@@ -1,0 +1,36 @@
+{
+ "task_id": "H17",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "Can you put together a literature table comparing arXiv:1910.01442, arXiv:2205.01089, arXiv:2103.16002, arXiv:2103.15538, arXiv:2105.08276? I want to understand how they differ w.r.t. \"Video question answering benchmarks related with reasoning. OC and OG denote open-ended question answering as problem of classification and generation respectiv\". Choose sensible columns.",
+ "papers": [
+  {
+   "arxiv_id": "1910.01442"
+  },
+  {
+   "arxiv_id": "2205.01089"
+  },
+  {
+   "arxiv_id": "2103.16002"
+  },
+  {
+   "arxiv_id": "2103.15538"
+  },
+  {
+   "arxiv_id": "2105.08276"
+  }
+ ],
+ "expected_aspects": [
+  "Topic",
+  "QA Task",
+  "Annotation"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "7b1ccf28-5478-4531-b094-78776fcbf2a9",
+  "source_paper_arxiv": "2204.12037v4",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

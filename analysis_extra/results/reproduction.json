@@ -1,0 +1,61 @@
+{
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1"
+  },
+  "steps": [
+    {
+      "script": "g1_abstention.py",
+      "exit_code": 0,
+      "seconds": 1.32
+    },
+    {
+      "script": "g2_j2_length.py",
+      "exit_code": 0,
+      "seconds": 3.51
+    },
+    {
+      "script": "g2b_j2_weighting.py",
+      "exit_code": 0,
+      "seconds": 0.95
+    },
+    {
+      "script": "g2c_length_sensitivity.py",
+      "exit_code": 0,
+      "seconds": 2.28
+    },
+    {
+      "script": "g2d_length_coef_ci.py",
+      "exit_code": 0,
+      "seconds": 2.1
+    },
+    {
+      "script": "g3_prompt_overhead.py",
+      "exit_code": 0,
+      "seconds": 1.1
+    },
+    {
+      "script": "g4_selfcheck.py",
+      "exit_code": 0,
+      "seconds": 1.46
+    },
+    {
+      "script": "g4b_run_consistency.py",
+      "exit_code": 0,
+      "seconds": 1.18
+    },
+    {
+      "script": "g5_c1_ceiling.py",
+      "exit_code": 0,
+      "seconds": 1.73
+    },
+    {
+      "script": "verify_headline.py",
+      "exit_code": 0,
+      "seconds": 0.05
+    }
+  ],
+  "scope": "aggregate and supplementary recomputation; no original-output re-scoring"
+}

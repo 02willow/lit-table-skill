@@ -1,0 +1,40 @@
+{
+ "run_id": "cx_smoke__cx_bare__D01__r1",
+ "condition": "cx_bare",
+ "task_id": "D01",
+ "rep": 1,
+ "setting": "fulltext",
+ "harness": "codex-cli 0.172.0",
+ "model": "deepseek-flash",
+ "thinking_mode": "reasoning_effort=low",
+ "max_turns": 60,
+ "skill_hash": null,
+ "start": 1795665631.174963,
+ "end": 1795665798.910552,
+ "wall_clock_s": 167.7,
+ "exit_code": 0,
+ "exit_status": "ok",
+ "num_turns": 51,
+ "input_tokens_cache_hit": 1490432,
+ "input_tokens_cache_miss": 74853,
+ "output_tokens": 33864,
+ "reasoning_output_tokens": 13583,
+ "cost_cny": 0.24012,
+ "usage_complete": true,
+ "peak": false,
+ "skill_triggered": false,
+ "scripts_run": [],
+ "tool_calls": {
+  "agent_message": 5,
+  "command_execution": 43,
+  "file_change": 3
+ },
+ "output_files": {
+  "table.md": "a34f08f99f78db4239b5fe099f5f2e21993bdd5f3c219682aab1e31868d3b95c",
+  "table.json": "f342b21acf2fbe4d88eb272f62879137398b83e10539ce8b9f60d3abc30d315f"
+ },
+ "delivered": true,
+ "turn_cap_no_table": false,
+ "table_turn_exact": 32,
+ "key_hits_redacted": 0
+}

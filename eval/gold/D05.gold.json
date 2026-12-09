@@ -1,0 +1,143 @@
+{
+ "task_id": "D05",
+ "tabid": "14ae27c0-2c2c-495e-b1f4-764289b0c31d",
+ "caption": "CNN-based methods for dense feature extraction",
+ "table": {
+  "Method": {
+   "14113767": [
+    "SuperPoint"
+   ],
+   "189927786": [
+    "R2D2"
+   ],
+   "4572038": [
+    "DISK"
+   ]
+  },
+  "Year": {
+   "14113767": [
+    "2018"
+   ],
+   "189927786": [
+    "2019"
+   ],
+   "4572038": [
+    "2020"
+   ]
+  },
+  "Input": {
+   "14113767": [
+    "Mono"
+   ],
+   "189927786": [
+    "RGB"
+   ],
+   "4572038": [
+    "RGB"
+   ]
+  },
+  "Desc dim": {
+   "14113767": [
+    "256"
+   ],
+   "189927786": [
+    "128"
+   ],
+   "4572038": [
+    "128"
+   ]
+  },
+  "Architecture": {
+   "14113767": [
+    "VGG-style backbone, heads have a hidden convolution layer and a convolution output layer, reshape detection result, interpolate descriptor result"
+   ],
+   "189927786": [
+    "VGG-style backbone but without max-pooling, instead dilation is used at certain convolution layers thus preserving input size across the net"
+   ],
+   "4572038": [
+    "U-Net with four down- and up-blocks, each with a single 5x5 convolutional layer, the last layer has 129 channels separated into descriptor and detector outputs"
+   ]
+  },
+  "Training scheme": {
+   "14113767": [
+    "Detector: bootstrapping with a simpler detector. Descriptor: negative and positive pairs, hinge loss"
+   ],
+   "189927786": [
+    "Detector: peakiness, cosim. Descriptor: mean AP loss"
+   ],
+   "4572038": [
+    "Reinforcement learning-derived loss function with rewards/penalties given for true/false matches"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1405.0312",
+   "title": "Microsoft COCO: Common Objects in Context",
+   "authors": [
+    "Tsung-Yi Lin",
+    "Michael Maire",
+    "Serge Belongie",
+    "Lubomir Bourdev",
+    "Ross Girshick",
+    "James Hays",
+    "Pietro Perona",
+    "Deva Ramanan",
+    "C. Lawrence Zitnick",
+    "Piotr Dollár"
+   ],
+   "published": "2014-05-01",
+   "s2_corpus_id": 14113767
+  },
+  {
+   "arxiv_id": "1906.06195",
+   "title": "R2D2: Repeatable and Reliable Detector and Descriptor",
+   "authors": [
+    "Jerome Revaud",
+    "Philippe Weinzaepfel",
+    "César De Souza",
+    "Noe Pion",
+    "Gabriela Csurka",
+    "Yohann Cabon",
+    "Martin Humenberger"
+   ],
+   "published": "2019-06-14",
+   "s2_corpus_id": 189927786
+  },
+  {
+   "arxiv_id": "1804.00607",
+   "title": "MegaDepth: Learning Single-View Depth Prediction from Internet Photos",
+   "authors": [
+    "Zhengqi Li",
+    "Noah Snavely"
+   ],
+   "published": "2018-04-02",
+   "s2_corpus_id": 4572038
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "CNN-based Local Features",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Considering the available methods and the benchmark by Jin et al. {{cite:ee453f5}}, our focus lies on SuperPoint, HF-Net, R2D2, and DISK as potential candidates for our specific use case. Table {{table:14ae27c0-2c2c-495e-b1f4-764289b0c31d}}  provides key details of these methods.\n",
+   "cite_spans": [
+    {
+     "start": 66,
+     "end": 82,
+     "text": "{{cite:ee453f5}}",
+     "ref_id": "ee453f5"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 194,
+     "end": 240,
+     "text": "{{table:14ae27c0-2c2c-495e-b1f4-764289b0c31d}}",
+     "ref_id": "14ae27c0-2c2c-495e-b1f4-764289b0c31d"
+    }
+   ]
+  }
+ ]
+}

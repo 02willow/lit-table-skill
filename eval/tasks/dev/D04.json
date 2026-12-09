@@ -1,0 +1,32 @@
+{
+ "task_id": "D04",
+ "split": "dev",
+ "aspect_mode": "specified",
+ "request": "帮我把这3篇论文做成对比表：arXiv:1811.06186, arXiv:1904.04925, arXiv:1909.03051。列请用：Year; Input; Representation; Network Architecture; Temporal Template。主题：“Overview of state-of-the-art deep gait recognition methods.”。",
+ "papers": [
+  {
+   "arxiv_id": "1811.06186"
+  },
+  {
+   "arxiv_id": "1904.04925"
+  },
+  {
+   "arxiv_id": "1909.03051"
+  }
+ ],
+ "expected_aspects": [
+  "Year",
+  "Input",
+  "Representation",
+  "Network Architecture",
+  "Temporal Template"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "125bee7b-3d9b-4447-87a1-3b8c0e9aa162",
+  "source_paper_arxiv": "2010.09092v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

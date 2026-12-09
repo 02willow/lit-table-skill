@@ -1,0 +1,136 @@
+{
+ "task_id": "H09",
+ "tabid": "202c2922-27de-44cf-8c29-aa5759cda3b0",
+ "caption": "Summary of the four domain-specific datasets used in our experiments.",
+ "table": {
+  "Domain": {
+   "7700237": [
+    "Financial"
+   ],
+   "202572622": [
+    "Medical"
+   ],
+   "221970190": [
+    "Medical"
+   ]
+  },
+  "Task": {
+   "7700237": [
+    "Sentiment Analysis"
+   ],
+   "202572622": [
+    "Biomedical QA"
+   ],
+   "221970190": [
+    "Medical knowledge QA"
+   ]
+  },
+  "Size (train/test)": {
+   "7700237": [
+    "3876/969"
+   ],
+   "202572622": [
+    "500/500"
+   ],
+   "221970190": [
+    "11450/1273"
+   ]
+  },
+  "Metric": {
+   "7700237": [
+    "F-1 score"
+   ],
+   "202572622": [
+    "Accuracy"
+   ],
+   "221970190": [
+    "Accuracy"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1307.5336",
+   "title": "Good Debt or Bad Debt: Detecting Semantic Orientations in Economic Texts",
+   "authors": [
+    "Pekka Malo",
+    "Ankur Sinha",
+    "Pyry Takala",
+    "Pekka Korhonen",
+    "Jyrki Wallenius"
+   ],
+   "published": "2013-07-19",
+   "s2_corpus_id": 7700237
+  },
+  {
+   "arxiv_id": "1909.06146",
+   "title": "PubMedQA: A Dataset for Biomedical Research Question Answering",
+   "authors": [
+    "Qiao Jin",
+    "Bhuwan Dhingra",
+    "Zhengping Liu",
+    "William W. Cohen",
+    "Xinghua Lu"
+   ],
+   "published": "2019-09-13",
+   "s2_corpus_id": 202572622
+  },
+  {
+   "arxiv_id": "2009.13081",
+   "title": "What Disease does this Patient Have? A Large-scale Open Domain Question Answering Dataset from Medical Exams",
+   "authors": [
+    "Di Jin",
+    "Eileen Pan",
+    "Nassim Oufattole",
+    "Wei-Hung Weng",
+    "Hanyi Fang",
+    "Peter Szolovits"
+   ],
+   "published": "2020-09-28",
+   "s2_corpus_id": 221970190
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Datasets",
+   "sec_number": "3.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "We empirically validate the effectiveness of the proposed interactive multi-fidelity learning framework on four diverse datasets, spanning two important real-world application domains, namely, finance and medicine. A summary of the four datasets is provided in Table {{table:202c2922-27de-44cf-8c29-aa5759cda3b0}} . For the FPB, Headline, and MedQA datasets, we use the publicly available test data for evaluation. As for the PubMedQA dataset, we follow prior work {{cite:eb147e8}} and use the dev./valid data for evaluation. We evaluate the methods by (average) F-1 score for financial datasets following the same setting used by BloombergGPT {{cite:a272be8}} and accuracy for medical datasets, as is used in prior work {{cite:56a31c9}}, {{cite:8dd9918}}. Details about the datasets are available in Appendix REF .\n",
+   "cite_spans": [
+    {
+     "start": 465,
+     "end": 481,
+     "text": "{{cite:eb147e8}}",
+     "ref_id": "eb147e8"
+    },
+    {
+     "start": 644,
+     "end": 660,
+     "text": "{{cite:a272be8}}",
+     "ref_id": "a272be8"
+    },
+    {
+     "start": 721,
+     "end": 737,
+     "text": "{{cite:56a31c9}}",
+     "ref_id": "56a31c9"
+    },
+    {
+     "start": 739,
+     "end": 755,
+     "text": "{{cite:8dd9918}}",
+     "ref_id": "8dd9918"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 267,
+     "end": 313,
+     "text": "{{table:202c2922-27de-44cf-8c29-aa5759cda3b0}}",
+     "ref_id": "202c2922-27de-44cf-8c29-aa5759cda3b0"
+    }
+   ]
+  }
+ ]
+}

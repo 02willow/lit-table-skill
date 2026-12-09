@@ -1,0 +1,216 @@
+{
+ "task_id": "D01",
+ "tabid": "2e7d0111-ccf1-49f3-a395-c3b57b115473",
+ "caption": "Datasets for claim detection. Img, Txt, Vid, Aud, and Meta denote image, text, video, audio, and metadata, respectively. Output indicates the number classification labels. Mul indicates that the input has multiple languages.",
+ "table": {
+  "Input": {
+   "247058367": [
+    "Img/Txt"
+   ],
+   "218720026": [
+    "Img"
+   ],
+   "249063057": [
+    "Img"
+   ],
+   "256900675": [
+    "Vid"
+   ],
+   "225067610": [
+    "Vid/Img/Text"
+   ]
+  },
+  "Context": {
+   "247058367": [
+    "Meta"
+   ],
+   "218720026": [
+    "Meta"
+   ],
+   "249063057": [
+    "-"
+   ],
+   "256900675": [
+    "Txt/Aud"
+   ],
+   "225067610": [
+    "Meta"
+   ]
+  },
+  "Output": {
+   "247058367": [
+    "3"
+   ],
+   "218720026": [
+    "2"
+   ],
+   "249063057": [
+    "2"
+   ],
+   "256900675": [
+    "2"
+   ],
+   "225067610": [
+    "3"
+   ]
+  },
+  "#Input": {
+   "247058367": [
+    "12,914"
+   ],
+   "218720026": [
+    "2,500"
+   ],
+   "249063057": [
+    "1,170"
+   ],
+   "256900675": [
+    "10,000"
+   ],
+   "225067610": [
+    "2,200"
+   ]
+  },
+  "Lang": {
+   "247058367": [
+    "Mul"
+   ],
+   "218720026": [
+    "Mul"
+   ],
+   "249063057": [
+    "En"
+   ],
+   "256900675": [
+    "En"
+   ],
+   "225067610": [
+    "Hi"
+   ]
+  },
+  "Source": {
+   "247058367": [
+    "Twitter"
+   ],
+   "218720026": [
+    "WhatsApp"
+   ],
+   "249063057": [
+    "Reddit"
+   ],
+   "256900675": [
+    "Twitter"
+   ],
+   "225067610": [
+    "Sharechat"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2202.11684",
+   "title": "MuMiN: A Large-Scale Multilingual Multimodal Fact-Checked Misinformation Social Network Dataset",
+   "authors": [
+    "Dan Saattrup Nielsen",
+    "Ryan McConville"
+   ],
+   "published": "2022-02-23",
+   "s2_corpus_id": 247058367
+  },
+  {
+   "arxiv_id": "2005.09784",
+   "title": "Images and Misinformation in Political Groups: Evidence from WhatsApp in India",
+   "authors": [
+    "Kiran Garimella",
+    "Dean Eckles"
+   ],
+   "published": "2020-05-19",
+   "s2_corpus_id": 218720026
+  },
+  {
+   "arxiv_id": "2205.12617",
+   "title": "DisinfoMeme: A Multimodal Dataset for Detecting Meme Intentionally Spreading Out Disinformation",
+   "authors": [
+    "Jingnong Qu",
+    "Liunian Harold Li",
+    "Jieyu Zhao",
+    "Sunipa Dev",
+    "Kai-Wei Chang"
+   ],
+   "published": "2022-05-25",
+   "s2_corpus_id": 249063057
+  },
+  {
+   "arxiv_id": "2302.07919",
+   "title": "COVID-VTS: Fact Extraction and Verification on Short Video Platforms",
+   "authors": [
+    "Fuxiao Liu",
+    "Yaser Yacoob",
+    "Abhinav Shrivastava"
+   ],
+   "published": "2023-02-15",
+   "s2_corpus_id": 256900675
+  },
+  {
+   "arxiv_id": "2010.13387",
+   "title": "Check Mate: Prioritizing User Generated Multi-Media Content for Fact-Checking",
+   "authors": [
+    "Tarunima Prabhakar",
+    "Anushree Gupta",
+    "Kruttika Nadig",
+    "Denny George"
+   ],
+   "published": "2020-10-26",
+   "s2_corpus_id": 225067610
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Stage 1: Claim Detection and Extraction",
+   "sec_number": "3.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Input.\nTypical inputs to claim detection are unimodal, including image {{cite:1c88045}}, {{cite:116d2d9}}, audio {{cite:c5ca3f7}}, and video {{cite:d91d05f}}, {{cite:2da83c9}}, which are collected from social media platforms such as WhatsApp and TikTok (see Table {{table:2e7d0111-ccf1-49f3-a395-c3b57b115473}} ).\nThe written or spoken claim is extracted from the input at this stage before fact-checking it.\n",
+   "cite_spans": [
+    {
+     "start": 71,
+     "end": 87,
+     "text": "{{cite:1c88045}}",
+     "ref_id": "1c88045"
+    },
+    {
+     "start": 89,
+     "end": 105,
+     "text": "{{cite:116d2d9}}",
+     "ref_id": "116d2d9"
+    },
+    {
+     "start": 113,
+     "end": 129,
+     "text": "{{cite:c5ca3f7}}",
+     "ref_id": "c5ca3f7"
+    },
+    {
+     "start": 141,
+     "end": 157,
+     "text": "{{cite:d91d05f}}",
+     "ref_id": "d91d05f"
+    },
+    {
+     "start": 159,
+     "end": 175,
+     "text": "{{cite:2da83c9}}",
+     "ref_id": "2da83c9"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 264,
+     "end": 310,
+     "text": "{{table:2e7d0111-ccf1-49f3-a395-c3b57b115473}}",
+     "ref_id": "2e7d0111-ccf1-49f3-a395-c3b57b115473"
+    }
+   ]
+  }
+ ]
+}

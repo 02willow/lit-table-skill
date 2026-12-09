@@ -1,0 +1,229 @@
+{
+ "task_id": "H10",
+ "tabid": "57143371-260b-40f7-9667-0e086dec6f74",
+ "caption": "Details of public instruction datasets, ordered by their release time. `#Inst' means `#Instructions', `ZS' and `FS' mean zero-shot and few-shot respectively and `CoT' means chain-of-thought. 'NLP datasets' indicates a source of existing datasets used for NLP tasks, while `existing collections' refers to previously curated instruction datasets in this table.",
+ "table": {
+  "#Tasks": {
+   "246485605": [
+    "180"
+   ],
+   "237421373": [
+    "61"
+   ],
+   "253098274": [
+    "76"
+   ],
+   "254853659": [
+    "117"
+   ],
+   "258179044": [
+    "2k"
+   ]
+  },
+  "#Inst": {
+   "246485605": [
+    "2,085"
+   ],
+   "237421373": [
+    "61"
+   ],
+   "253098274": [
+    "1,616"
+   ],
+   "254853659": [
+    "240k"
+   ],
+   "258179044": [
+    "200k"
+   ]
+  },
+  "Prompt Types": {
+   "246485605": [
+    "ZS"
+   ],
+   "237421373": [
+    "ZS & FS"
+   ],
+   "253098274": [
+    "ZS & FS"
+   ],
+   "254853659": [
+    "ZS"
+   ],
+   "258179044": [
+    "ZS"
+   ]
+  },
+  "Data Source": {
+   "246485605": [
+    "NLP datasets"
+   ],
+   "237421373": [
+    "NLP datasets"
+   ],
+   "253098274": [
+    "NLP datasets"
+   ],
+   "254853659": [
+    "model generated"
+   ],
+   "258179044": [
+    "existing collections"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2202.01279",
+   "title": "PromptSource: An Integrated Development Environment and Repository for Natural Language Prompts",
+   "authors": [
+    "Stephen H. Bach",
+    "Victor Sanh",
+    "Zheng-Xin Yong",
+    "Albert Webson",
+    "Colin Raffel",
+    "Nihal V. Nayak",
+    "Abheesht Sharma",
+    "Taewoon Kim",
+    "M Saiful Bari",
+    "Thibault Fevry",
+    "Zaid Alyafeai",
+    "Manan Dey",
+    "Andrea Santilli",
+    "Zhiqing Sun",
+    "Srulik Ben-David",
+    "Canwen Xu",
+    "Gunjan Chhablani",
+    "Han Wang",
+    "Jason Alan Fries",
+    "Maged S. Al-shaibani",
+    "Shanya Sharma",
+    "Urmish Thakker",
+    "Khalid Almubarak",
+    "Xiangru Tang",
+    "Dragomir Radev",
+    "Mike Tian-Jian Jiang",
+    "Alexander M. Rush"
+   ],
+   "published": "2022-02-02",
+   "s2_corpus_id": 246485605
+  },
+  {
+   "arxiv_id": "2104.08773",
+   "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+   "authors": [
+    "Swaroop Mishra",
+    "Daniel Khashabi",
+    "Chitta Baral",
+    "Hannaneh Hajishirzi"
+   ],
+   "published": "2021-04-18",
+   "s2_corpus_id": 237421373
+  },
+  {
+   "arxiv_id": "2204.07705",
+   "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+   "authors": [
+    "Yizhong Wang",
+    "Swaroop Mishra",
+    "Pegah Alipoormolabashi",
+    "Yeganeh Kordi",
+    "Amirreza Mirzaei",
+    "Anjana Arunkumar",
+    "Arjun Ashok",
+    "Arut Selvan Dhanasekaran",
+    "Atharva Naik",
+    "David Stap",
+    "Eshaan Pathak",
+    "Giannis Karamanolakis",
+    "Haizhi Gary Lai",
+    "Ishan Purohit",
+    "Ishani Mondal",
+    "Jacob Anderson",
+    "Kirby Kuznia",
+    "Krima Doshi",
+    "Maitreya Patel",
+    "Kuntal Kumar Pal",
+    "Mehrad Moradshahi",
+    "Mihir Parmar",
+    "Mirali Purohit",
+    "Neeraj Varshney",
+    "Phani Rohitha Kaza",
+    "Pulkit Verma",
+    "Ravsehaj Singh Puri",
+    "Rushang Karia",
+    "Shailaja Keyur Sampat",
+    "Savan Doshi",
+    "Siddhartha Mishra",
+    "Sujan Reddy",
+    "Sumanta Patro",
+    "Tanay Dixit",
+    "Xudong Shen",
+    "Chitta Baral",
+    "Yejin Choi",
+    "Noah A. Smith",
+    "Hannaneh Hajishirzi",
+    "Daniel Khashabi"
+   ],
+   "published": "2022-04-16",
+   "s2_corpus_id": 253098274
+  },
+  {
+   "arxiv_id": "2212.09689",
+   "title": "Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor",
+   "authors": [
+    "Or Honovich",
+    "Thomas Scialom",
+    "Omer Levy",
+    "Timo Schick"
+   ],
+   "published": "2022-12-19",
+   "s2_corpus_id": 254853659
+  },
+  {
+   "arxiv_id": "2304.07987",
+   "title": "Chinese Open Instruction Generalist: A Preliminary Release",
+   "authors": [
+    "Ge Zhang",
+    "Yemin Shi",
+    "Ruibo Liu",
+    "Ruibin Yuan",
+    "Yizhi Li",
+    "Siwei Dong",
+    "Yu Shu",
+    "Zhaoqun Li",
+    "Zekun Wang",
+    "Chenghua Lin",
+    "Wenhao Huang",
+    "Jie Fu"
+   ],
+   "published": "2023-04-17",
+   "s2_corpus_id": 258179044
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Human Instructions",
+   "sec_number": "2.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Table {{table:57143371-260b-40f7-9667-0e086dec6f74}}  enumerates key points of these datasets, which can facilitate subsequent research of alignment with human instructions. In {{cite:4e8b1e8}}, more details about alignment with the goal of human instructions can be found, while our paper focuses on investigating big model alignments for different goals.\n",
+   "cite_spans": [
+    {
+     "start": 177,
+     "end": 193,
+     "text": "{{cite:4e8b1e8}}",
+     "ref_id": "4e8b1e8"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 6,
+     "end": 52,
+     "text": "{{table:57143371-260b-40f7-9667-0e086dec6f74}}",
+     "ref_id": "57143371-260b-40f7-9667-0e086dec6f74"
+    }
+   ]
+  }
+ ]
+}

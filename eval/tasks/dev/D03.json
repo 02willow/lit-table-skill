@@ -1,0 +1,36 @@
+{
+ "task_id": "D03",
+ "split": "dev",
+ "aspect_mode": "open",
+ "request": "帮我做一张这5篇论文的对比表，用在我课程报告的 related work 里：arXiv:2210.07563, arXiv:2002.01407, arXiv:2011.07939, arXiv:2111.12256, arXiv:2206.10707。主题大概是“Summary of recent advances in Koopman operators in soft robotics.”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "2210.07563"
+  },
+  {
+   "arxiv_id": "2002.01407"
+  },
+  {
+   "arxiv_id": "2011.07939"
+  },
+  {
+   "arxiv_id": "2111.12256"
+  },
+  {
+   "arxiv_id": "2206.10707"
+  }
+ ],
+ "expected_aspects": [
+  "Lifting Functions",
+  "Controller",
+  "Implementation Platform"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "0c0ef640-2472-4fc1-9759-da04ce96b032",
+  "source_paper_arxiv": "2301.09708v1",
+  "source_primary_category": "cs.RO"
+ },
+ "stratum_domain": "ML/Other"
+}

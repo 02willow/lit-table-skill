@@ -1,0 +1,6491 @@
+{
+"1307.2579": {
+"title": "Tuned Models of Peer Assessment in MOOCs",
+"authors": [
+"Chris Piech",
+"Jonathan Huang",
+"Zhenghao Chen",
+"Chuong Do",
+"Andrew Ng",
+"Daphne Koller"
+],
+"published": "2013-07-09"
+},
+"1405.0312": {
+"title": "Microsoft COCO: Common Objects in Context",
+"authors": [
+"Tsung-Yi Lin",
+"Michael Maire",
+"Serge Belongie",
+"Lubomir Bourdev",
+"Ross Girshick",
+"James Hays",
+"Pietro Perona",
+"Deva Ramanan",
+"C. Lawrence Zitnick",
+"Piotr Doll\u00e1r"
+],
+"published": "2014-05-01"
+},
+"1412.6830": {
+"title": "Learning Activation Functions to Improve Deep Neural Networks",
+"authors": [
+"Forest Agostinelli",
+"Matthew Hoffman",
+"Peter Sadowski",
+"Pierre Baldi"
+],
+"published": "2014-12-21"
+},
+"1509.01425": {
+"title": "Multi-Objective Optimization for Robust Power Efficient and Secure Full-Duplex Wireless Communication Systems",
+"authors": [
+"Yan Sun",
+"Derrick Wing Kwan Ng",
+"Jun Zhu",
+"Robert Schober"
+],
+"published": "2015-09-04"
+},
+"1508.06093": {
+"title": "Energy Group-Buying with Loading Sharing for Green Cellular Networks",
+"authors": [
+"Jie Xu",
+"Lingjie Duan",
+"Rui Zhang"
+],
+"published": "2015-08-25"
+},
+"1507.08445": {
+"title": "People Counting in High Density Crowds from Still Images",
+"authors": [
+"Ankan Bansal",
+"K. S. Venkatesh"
+],
+"published": "2015-07-30"
+},
+"1511.05493": {
+"title": "Gated Graph Sequence Neural Networks",
+"authors": [
+"Yujia Li",
+"Daniel Tarlow",
+"Marc Brockschmidt",
+"Richard Zemel"
+],
+"published": "2015-11-17"
+},
+"1511.05683": {
+"title": "Transceiver Design to Maximize Sum Secrecy Rate in Full Duplex SWIPT Systems",
+"authors": [
+"Ying Wang",
+"Ruijin Sun",
+"Xinshui Wang"
+],
+"published": "2015-11-18"
+},
+"1512.05193": {
+"title": "ABCNN: Attention-Based Convolutional Neural Network for Modeling Sentence Pairs",
+"authors": [
+"Wenpeng Yin",
+"Hinrich Sch\u00fctze",
+"Bing Xiang",
+"Bowen Zhou"
+],
+"published": "2015-12-16"
+},
+"1503.03244": {
+"title": "Convolutional Neural Network Architectures for Matching Natural Language Sentences",
+"authors": [
+"Baotian Hu",
+"Zhengdong Lu",
+"Hang Li",
+"Qingcai Chen"
+],
+"published": "2015-03-11"
+},
+"1506.01966": {
+"title": "Performance assessment and design of finite length LDPC codes for the Gaussian wiretap channel",
+"authors": [
+"Marco Baldi",
+"Giacomo Ricciutelli",
+"Nicola Maturo",
+"Franco Chiaraluce"
+],
+"published": "2015-06-05"
+},
+"1506.01497": {
+"title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+"authors": [
+"Shaoqing Ren",
+"Kaiming He",
+"Ross Girshick",
+"Jian Sun"
+],
+"published": "2015-06-04"
+},
+"1506.02336": {
+"title": "Robust Smart-Grid Powered Cooperative Multipoint Systems",
+"authors": [
+"Xin Wang",
+"Yu Zhang",
+"Georgios B. Giannakis",
+"Shuyan Hu"
+],
+"published": "2015-06-08"
+},
+"0811.3171": {
+"title": "Quantum algorithm for solving linear systems of equations",
+"authors": [
+"Aram W. Harrow",
+"Avinatan Hassidim",
+"Seth Lloyd"
+],
+"published": "2008-11-19"
+},
+"1606.04080": {
+"title": "Matching Networks for One Shot Learning",
+"authors": [
+"Oriol Vinyals",
+"Charles Blundell",
+"Timothy Lillicrap",
+"Koray Kavukcuoglu",
+"Daan Wierstra"
+],
+"published": "2016-06-13"
+},
+"1212.0402": {
+"title": "UCF101: A Dataset of 101 Human Actions Classes From Videos in The Wild",
+"authors": [
+"Khurram Soomro",
+"Amir Roshan Zamir",
+"Mubarak Shah"
+],
+"published": "2012-12-03"
+},
+"1410.5846": {
+"title": "Cooperative Non-Orthogonal Multiple Access in 5G Systems",
+"authors": [
+"Zhiguo Ding",
+"Mugen Peng",
+"H. V. Poor"
+],
+"published": "2014-10-21"
+},
+"1504.05862": {
+"title": "Compute-and-Forward Can Buy Secrecy Cheap",
+"authors": [
+"Parisa Babaheidarian",
+"Somayeh Salimi"
+],
+"published": "2015-04-22"
+},
+"1505.00299": {
+"title": "Compressed Sensing Based Multi-User Millimeter Wave Systems: How Many Measurements Are Needed?",
+"authors": [
+"Ahmed Alkhateeb",
+"Geert Leus",
+"Robert W. Heath"
+],
+"published": "2015-05-02"
+},
+"1508.05326": {
+"title": "A large annotated corpus for learning natural language inference",
+"authors": [
+"Samuel R. Bowman",
+"Gabor Angeli",
+"Christopher Potts",
+"Christopher D. Manning"
+],
+"published": "2015-08-21"
+},
+"1604.00999": {
+"title": "RGBD Datasets: Past, Present and Future",
+"authors": [
+"Michael Firman"
+],
+"published": "2016-04-04"
+},
+"1604.08314": {
+"title": "A hybrid algorithm for coupling PDE and compartment-based dynamics",
+"authors": [
+"Jonathan U. Harrison",
+"Christian A. Yates"
+],
+"published": "2016-04-28"
+},
+"1508.00715": {
+"title": "Multi-Modal Bayesian Embeddings for Learning Social Knowledge Graphs",
+"authors": [
+"Zhilin Yang",
+"Jie Tang",
+"William Cohen"
+],
+"published": "2015-08-04"
+},
+"1409.4842": {
+"title": "Going Deeper with Convolutions",
+"authors": [
+"Christian Szegedy",
+"Wei Liu",
+"Yangqing Jia",
+"Pierre Sermanet",
+"Scott Reed",
+"Dragomir Anguelov",
+"Dumitru Erhan",
+"Vincent Vanhoucke",
+"Andrew Rabinovich"
+],
+"published": "2014-09-17"
+},
+"1204.3968": {
+"title": "Convolutional Neural Networks Applied to House Numbers Digit Classification",
+"authors": [
+"Pierre Sermanet",
+"Soumith Chintala",
+"Yann LeCun"
+],
+"published": "2012-04-18"
+},
+"1409.1556": {
+"title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+"authors": [
+"Karen Simonyan",
+"Andrew Zisserman"
+],
+"published": "2014-09-04"
+},
+"1511.05952": {
+"title": "Prioritized Experience Replay",
+"authors": [
+"Tom Schaul",
+"John Quan",
+"Ioannis Antonoglou",
+"David Silver"
+],
+"published": "2015-11-18"
+},
+"1510.09142": {
+"title": "Learning Continuous Control Policies by Stochastic Value Gradients",
+"authors": [
+"Nicolas Heess",
+"Greg Wayne",
+"David Silver",
+"Timothy Lillicrap",
+"Yuval Tassa",
+"Tom Erez"
+],
+"published": "2015-10-30"
+},
+"1511.02833": {
+"title": "Cooperative Non-Orthogonal Multiple Access with Simultaneous Wireless Information and Power Transfer",
+"authors": [
+"Yuanwei Liu",
+"Zhiguo Ding",
+"Maged Elkashlan",
+"H. Vincent Poor"
+],
+"published": "2015-11-09"
+},
+"1411.7766": {
+"title": "Deep Learning Face Attributes in the Wild",
+"authors": [
+"Ziwei Liu",
+"Ping Luo",
+"Xiaogang Wang",
+"Xiaoou Tang"
+],
+"published": "2014-11-28"
+},
+"1502.02791": {
+"title": "Learning Transferable Features with Deep Adaptation Networks",
+"authors": [
+"Mingsheng Long",
+"Yue Cao",
+"Jianmin Wang",
+"Michael I. Jordan"
+],
+"published": "2015-02-10"
+},
+"1502.07058": {
+"title": "Evaluation of Deep Convolutional Nets for Document Image Classification and Retrieval",
+"authors": [
+"Adam W. Harley",
+"Alex Ufkes",
+"Konstantinos G. Derpanis"
+],
+"published": "2015-02-25"
+},
+"1501.02976": {
+"title": "The pseudo-compartment method for coupling PDE and compartment-based models of diffusion",
+"authors": [
+"Christian A. Yates",
+"Mark B. Flegg"
+],
+"published": "2015-01-13"
+},
+"1605.02097": {
+"title": "ViZDoom: A Doom-based AI Research Platform for Visual Reinforcement Learning",
+"authors": [
+"Micha\u0142 Kempka",
+"Marek Wydmuch",
+"Grzegorz Runc",
+"Jakub Toczek",
+"Wojciech Ja\u015bkowski"
+],
+"published": "2016-05-06"
+},
+"1605.03111": {
+"title": "Cosmic-ray energy spectrum and composition up to the ankle - the case for a second Galactic component",
+"authors": [
+"S. Thoudam",
+"J. P. Rachen",
+"A. van Vliet",
+"A. Achterberg",
+"S. Buitink",
+"H. Falcke",
+"J. R. H\u00f6randel"
+],
+"published": "2016-05-10"
+},
+"1603.09114": {
+"title": "LIFT: Learned Invariant Feature Transform",
+"authors": [
+"Kwang Moo Yi",
+"Eduard Trulls",
+"Vincent Lepetit",
+"Pascal Fua"
+],
+"published": "2016-03-30"
+},
+"1603.08861": {
+"title": "Revisiting Semi-Supervised Learning with Graph Embeddings",
+"authors": [
+"Zhilin Yang",
+"William W. Cohen",
+"Ruslan Salakhutdinov"
+],
+"published": "2016-03-29"
+},
+"1605.07736": {
+"title": "Learning Multiagent Communication with Backpropagation",
+"authors": [
+"Sainbayar Sukhbaatar",
+"Arthur Szlam",
+"Rob Fergus"
+],
+"published": "2016-05-25"
+},
+"1605.05396": {
+"title": "Generative Adversarial Text to Image Synthesis",
+"authors": [
+"Scott Reed",
+"Zeynep Akata",
+"Xinchen Yan",
+"Lajanugen Logeswaran",
+"Bernt Schiele",
+"Honglak Lee"
+],
+"published": "2016-05-17"
+},
+"1506.03365": {
+"title": "LSUN: Construction of a Large-scale Image Dataset using Deep Learning with Humans in the Loop",
+"authors": [
+"Fisher Yu",
+"Ari Seff",
+"Yinda Zhang",
+"Shuran Song",
+"Thomas Funkhouser",
+"Jianxiong Xiao"
+],
+"published": "2015-06-10"
+},
+"1602.03602": {
+"title": "Wireless Communications with Unmanned Aerial Vehicles: Opportunities and Challenges",
+"authors": [
+"Yong Zeng",
+"Rui Zhang",
+"Teng Joon Lim"
+],
+"published": "2016-02-11"
+},
+"1009.4610": {
+"title": "Performance Analysis and Design of Two Edge Type LDPC Codes for the BEC Wiretap Channel",
+"authors": [
+"Vishwambhar Rathi",
+"Mattias Andersson",
+"Ragnar Thobaben",
+"Joerg Kliewer",
+"Mikael Skoglund"
+],
+"published": "2010-09-23"
+},
+"1103.2068": {
+"title": "COMET: A Recipe for Learning and Using Large Ensembles on Massive Data",
+"authors": [
+"Justin D. Basilico",
+"M. Arthur Munson",
+"Tamara G. Kolda",
+"Kevin R. Dixon",
+"W. Philip Kegelmeyer"
+],
+"published": "2011-03-10"
+},
+"1604.07506": {
+"title": "Physical Layer Security in Millimeter Wave Cellular Networks",
+"authors": [
+"Chao Wang",
+"Hui-Ming Wang"
+],
+"published": "2016-04-26"
+},
+"1604.00787": {
+"title": "Relay Selection for Cooperative NOMA",
+"authors": [
+"Zhiguo Ding",
+"Huaiyu Dai",
+"H. Vincent Poor"
+],
+"published": "2016-04-04"
+},
+"1605.05509": {
+"title": "Learning activation functions from data using cubic spline interpolation",
+"authors": [
+"Simone Scardapane",
+"Michele Scarpiniti",
+"Danilo Comminiello",
+"Aurelio Uncini"
+],
+"published": "2016-05-18"
+},
+"1509.06461": {
+"title": "Deep Reinforcement Learning with Double Q-learning",
+"authors": [
+"Hado van Hasselt",
+"Arthur Guez",
+"David Silver"
+],
+"published": "2015-09-22"
+},
+"1009.3130": {
+"title": "Strong Secrecy on the Binary Erasure Wiretap Channel Using Large-Girth LDPC Codes",
+"authors": [
+"Arunkumar Subramanian",
+"Andrew Thangaraj",
+"Matthieu Bloch",
+"Steven W. McLaughlin"
+],
+"published": "2010-09-16"
+},
+"1007.3568": {
+"title": "Achieving the Secrecy Capacity of Wiretap Channels Using Polar Codes",
+"authors": [
+"Hessam Mahdavifar",
+"Alexander Vardy"
+],
+"published": "2010-07-21"
+},
+"1003.1422": {
+"title": "Polar Coding for Secure Transmission and Key Agreement",
+"authors": [
+"O. Ozan Koyluoglu",
+"Hesham El Gamal"
+],
+"published": "2010-03-06"
+},
+"1307.5336": {
+"title": "Good Debt or Bad Debt: Detecting Semantic Orientations in Economic Texts",
+"authors": [
+"Pekka Malo",
+"Ankur Sinha",
+"Pyry Takala",
+"Pekka Korhonen",
+"Jyrki Wallenius"
+],
+"published": "2013-07-19"
+},
+"1401.7426": {
+"title": "Channel Estimation and Hybrid Precoding for Millimeter Wave Cellular Systems",
+"authors": [
+"Ahmed Alkhateeb",
+"Omar El Ayach",
+"Geert Leus",
+"Robert W. Heath"
+],
+"published": "2014-01-29"
+},
+"1312.5602": {
+"title": "Playing Atari with Deep Reinforcement Learning",
+"authors": [
+"Volodymyr Mnih",
+"Koray Kavukcuoglu",
+"David Silver",
+"Alex Graves",
+"Ioannis Antonoglou",
+"Daan Wierstra",
+"Martin Riedmiller"
+],
+"published": "2013-12-19"
+},
+"1406.2199": {
+"title": "Two-Stream Convolutional Networks for Action Recognition in Videos",
+"authors": [
+"Karen Simonyan",
+"Andrew Zisserman"
+],
+"published": "2014-06-09"
+},
+"1509.04075": {
+"title": "Secure Transmission on the Two-hop Relay Channel with Scaled Compute-and-Forward",
+"authors": [
+"Zhijie Ren",
+"Jasper Goseling",
+"Jos H. Weber",
+"Michael Gastpar"
+],
+"published": "2015-09-14"
+},
+"1511.07289": {
+"title": "Fast and Accurate Deep Network Learning by Exponential Linear Units (ELUs)",
+"authors": [
+"Djork-Arn\u00e9 Clevert",
+"Thomas Unterthiner",
+"Sepp Hochreiter"
+],
+"published": "2015-11-23"
+},
+"1511.04273": {
+"title": "Learning to Assign Orientations to Feature Points",
+"authors": [
+"Kwang Moo Yi",
+"Yannick Verdie",
+"Pascal Fua",
+"Vincent Lepetit"
+],
+"published": "2015-11-13"
+},
+"1605.06409": {
+"title": "R-FCN: Object Detection via Region-based Fully Convolutional Networks",
+"authors": [
+"Jifeng Dai",
+"Yi Li",
+"Kaiming He",
+"Jian Sun"
+],
+"published": "2016-05-20"
+},
+"1605.06457": {
+"title": "Virtual Worlds as Proxy for Multi-Object Tracking Analysis",
+"authors": [
+"Adrien Gaidon",
+"Qiao Wang",
+"Yohann Cabon",
+"Eleonora Vig"
+],
+"published": "2016-05-20"
+},
+"1603.07227": {
+"title": "On Secure Computation Over the Binary Modulo-2 Adder Multiple-Access Wiretap Channel",
+"authors": [
+"Mario Goldenbaum",
+"Holger Boche",
+"H. Vincent Poor"
+],
+"published": "2016-03-23"
+},
+"1601.05648": {
+"title": "Safe and Secure Wireless Power Transfer Networks: Challenges and Opportunities in RF-Based Systems",
+"authors": [
+"Qingzhi Liu",
+"Kas\u0131m Sinan Y\u0131ld\u0131r\u0131m",
+"Przemys\u0142aw Pawe\u0142czak",
+"Martijn Warnier"
+],
+"published": "2016-01-21"
+},
+"1512.07951": {
+"title": "A Combined Deep-Learning and Deformable-Model Approach to Fully Automatic Segmentation of the Left Ventricle in Cardiac MRI",
+"authors": [
+"M. R. Avendi",
+"A. Kheradvar",
+"H. Jafarkhani"
+],
+"published": "2015-12-25"
+},
+"1509.01626": {
+"title": "Character-level Convolutional Networks for Text Classification",
+"authors": [
+"Xiang Zhang",
+"Junbo Zhao",
+"Yann LeCun"
+],
+"published": "2015-09-04"
+},
+"1604.00494": {
+"title": "A Fully Convolutional Neural Network for Cardiac Segmentation in Short-Axis MRI",
+"authors": [
+"Phi Vu Tran"
+],
+"published": "2016-04-02"
+},
+"1503.03578": {
+"title": "LINE: Large-scale Information Network Embedding",
+"authors": [
+"Jian Tang",
+"Meng Qu",
+"Mingzhe Wang",
+"Ming Zhang",
+"Jun Yan",
+"Qiaozhu Mei"
+],
+"published": "2015-03-12"
+},
+"1308.6437": {
+"title": "Coding with Scrambling, Concatenation, and HARQ for the AWGN Wire-Tap Channel: A Security Gap Analysis",
+"authors": [
+"Marco Baldi",
+"Marco Bianchi",
+"Franco Chiaraluce"
+],
+"published": "2013-08-29"
+},
+"1311.3618": {
+"title": "Describing Textures in the Wild",
+"authors": [
+"Mircea Cimpoi",
+"Subhransu Maji",
+"Iasonas Kokkinos",
+"Sammy Mohamed",
+"Andrea Vedaldi"
+],
+"published": "2013-11-14"
+},
+"1411.7923": {
+"title": "Learning Face Representation from Scratch",
+"authors": [
+"Dong Yi",
+"Zhen Lei",
+"Shengcai Liao",
+"Stan Z. Li"
+],
+"published": "2014-11-28"
+},
+"1411.4555": {
+"title": "Show and Tell: A Neural Image Caption Generator",
+"authors": [
+"Oriol Vinyals",
+"Alexander Toshev",
+"Samy Bengio",
+"Dumitru Erhan"
+],
+"published": "2014-11-17"
+},
+"1605.00052": {
+"title": "InterActive: Inter-Layer Activeness Propagation",
+"authors": [
+"Lingxi Xie",
+"Liang Zheng",
+"Jingdong Wang",
+"Alan Yuille",
+"Qi Tian"
+],
+"published": "2016-04-30"
+},
+"1603.06432": {
+"title": "Beyond Sharing Weights for Deep Domain Adaptation",
+"authors": [
+"Artem Rozantsev",
+"Mathieu Salzmann",
+"Pascal Fua"
+],
+"published": "2016-03-21"
+},
+"1604.01151": {
+"title": "Use of Non-Orthogonal Multiple Access in Dual-hop relaying",
+"authors": [
+"Wei Duan",
+"Miaowen Wen",
+"Yier Yan",
+"Zixiang Xiong",
+"Moon Ho Lee"
+],
+"published": "2016-04-05"
+},
+"1506.06726": {
+"title": "Skip-Thought Vectors",
+"authors": [
+"Ryan Kiros",
+"Yukun Zhu",
+"Ruslan Salakhutdinov",
+"Richard S. Zemel",
+"Antonio Torralba",
+"Raquel Urtasun",
+"Sanja Fidler"
+],
+"published": "2015-06-22"
+},
+"1506.08909": {
+"title": "The Ubuntu Dialogue Corpus: A Large Dataset for Research in Unstructured Multi-Turn Dialogue Systems",
+"authors": [
+"Ryan Lowe",
+"Nissan Pow",
+"Iulian Serban",
+"Joelle Pineau"
+],
+"published": "2015-06-30"
+},
+"0803.1718": {
+"title": "Approximation and learning by greedy algorithms",
+"authors": [
+"Andrew R. Barron",
+"Albert Cohen",
+"Wolfgang Dahmen",
+"Ronald A. DeVore"
+],
+"published": "2008-03-12"
+},
+"1411.4028": {
+"title": "A Quantum Approximate Optimization Algorithm",
+"authors": [
+"Edward Farhi",
+"Jeffrey Goldstone",
+"Sam Gutmann"
+],
+"published": "2014-11-14"
+},
+"1605.09332": {
+"title": "Parametric Exponential Linear Unit for Deep Convolutional Neural Networks",
+"authors": [
+"Ludovic Trottier",
+"Philippe Gigu\u00e8re",
+"Brahim Chaib-draa"
+],
+"published": "2016-05-30"
+},
+"1410.3422": {
+"title": "Achieving Secrecy Capacity of the Wiretap Channel and Broadcast Channel with a Confidential Component",
+"authors": [
+"Talha Cihad Gulcu",
+"Alexander Barg"
+],
+"published": "2014-10-13"
+},
+"1502.00195": {
+"title": "Sensor Deployment for Air Pollution Monitoring Using Public Transportation System",
+"authors": [
+"James J. Q. Yu",
+"Victor O. K. Li",
+"Albert Y. S. Lam"
+],
+"published": "2015-02-01"
+},
+"1507.07992": {
+"title": "Hybrid approaches for multiple-species stochastic reaction-diffusion models",
+"authors": [
+"Fabian Spill",
+"Pilar Guerrero",
+"Tomas Alarcon",
+"Philip K. Maini",
+"Helen Byrne"
+],
+"published": "2015-07-29"
+},
+"1607.01855": {
+"title": "Iterative Multi-domain Regularized Deep Learning for Anatomical Structure Detection and Segmentation from Ultrasound Images",
+"authors": [
+"Hao Chen",
+"Yefeng Zheng",
+"Jin-Hyeong Park",
+"Pheng-Ann Heng",
+"S. Kevin Zhou"
+],
+"published": "2016-07-07"
+},
+"1606.04450": {
+"title": "Multiple Human Tracking in RGB-D Data: A Survey",
+"authors": [
+"Massimo Camplani",
+"Adeline Paiement",
+"Majid Mirmehdi",
+"Dima Damen",
+"Sion Hannuna",
+"Tilo Burghardt",
+"Lili Tao"
+],
+"published": "2016-06-14"
+},
+"1704.06065": {
+"title": "End-to-End Unsupervised Deformable Image Registration with a Convolutional Neural Network",
+"authors": [
+"Bob D. de Vos",
+"Floris F. Berendsen",
+"Max A. Viergever",
+"Marius Staring",
+"Ivana I\u0161gum"
+],
+"published": "2017-04-20"
+},
+"1703.10200": {
+"title": "Learning High Dynamic Range from Outdoor Panoramas",
+"authors": [
+"Jinsong Zhang",
+"Jean-Fran\u00e7ois Lalonde"
+],
+"published": "2017-03-29"
+},
+"1709.03410": {
+"title": "One-Shot Learning for Semantic Segmentation",
+"authors": [
+"Amirreza Shaban",
+"Shray Bansal",
+"Zhen Liu",
+"Irfan Essa",
+"Byron Boots"
+],
+"published": "2017-09-11"
+},
+"1708.03985": {
+"title": "AffectNet: A Database for Facial Expression, Valence, and Arousal Computing in the Wild",
+"authors": [
+"Ali Mollahosseini",
+"Behzad Hasani",
+"Mohammad H. Mahoor"
+],
+"published": "2017-08-14"
+},
+"1709.07322": {
+"title": "Playing for Benchmarks",
+"authors": [
+"Stephan R. Richter",
+"Zeeshan Hayder",
+"Vladlen Koltun"
+],
+"published": "2017-09-21"
+},
+"1708.07747": {
+"title": "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms",
+"authors": [
+"Han Xiao",
+"Kashif Rasul",
+"Roland Vollgraf"
+],
+"published": "2017-08-25"
+},
+"1711.05225": {
+"title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+"authors": [
+"Pranav Rajpurkar",
+"Jeremy Irvin",
+"Kaylie Zhu",
+"Brandon Yang",
+"Hershel Mehta",
+"Tony Duan",
+"Daisy Ding",
+"Aarti Bagul",
+"Curtis Langlotz",
+"Katie Shpanskaya",
+"Matthew P. Lungren",
+"Andrew Y. Ng"
+],
+"published": "2017-11-14"
+},
+"1611.04678": {
+"title": "Machine Learning of Accurate Energy-Conserving Molecular Force Fields",
+"authors": [
+"Stefan Chmiela",
+"Alexandre Tkatchenko",
+"Huziel E. Sauceda",
+"Igor Poltavsky",
+"Kristof T. Sch\u00fctt",
+"Klaus-Robert M\u00fcller"
+],
+"published": "2016-11-15"
+},
+"1705.06950": {
+"title": "The Kinetics Human Action Video Dataset",
+"authors": [
+"Will Kay",
+"Joao Carreira",
+"Karen Simonyan",
+"Brian Zhang",
+"Chloe Hillier",
+"Sudheendra Vijayanarasimhan",
+"Fabio Viola",
+"Tim Green",
+"Trevor Back",
+"Paul Natsev",
+"Mustafa Suleyman",
+"Andrew Zisserman"
+],
+"published": "2017-05-19"
+},
+"1705.08421": {
+"title": "AVA: A Video Dataset of Spatio-temporally Localized Atomic Visual Actions",
+"authors": [
+"Chunhui Gu",
+"Chen Sun",
+"David A. Ross",
+"Carl Vondrick",
+"Caroline Pantofaru",
+"Yeqing Li",
+"Sudheendra Vijayanarasimhan",
+"George Toderici",
+"Susanna Ricco",
+"Rahul Sukthankar",
+"Cordelia Schmid",
+"Jitendra Malik"
+],
+"published": "2017-05-23"
+},
+"1612.08242": {
+"title": "YOLO9000: Better, Faster, Stronger",
+"authors": [
+"Joseph Redmon",
+"Ali Farhadi"
+],
+"published": "2016-12-25"
+},
+"1703.04105": {
+"title": "Combining Residual Networks with LSTMs for Lipreading",
+"authors": [
+"Themos Stafylakis",
+"Georgios Tzimiropoulos"
+],
+"published": "2017-03-12"
+},
+"1708.07469": {
+"title": "DGM: A deep learning algorithm for solving partial differential equations",
+"authors": [
+"Justin Sirignano",
+"Konstantinos Spiliopoulos"
+],
+"published": "2017-08-24"
+},
+"1711.06373": {
+"title": "Thoracic Disease Identification and Localization with Limited Supervision",
+"authors": [
+"Zhe Li",
+"Chong Wang",
+"Mei Han",
+"Yuan Xue",
+"Wei Wei",
+"Li-Jia Li",
+"Li Fei-Fei"
+],
+"published": "2017-11-17"
+},
+"1710.10669": {
+"title": "Wideband Channel Estimation for Hybrid Beamforming Millimeter Wave Communication Systems with Low-Resolution ADCs",
+"authors": [
+"Junmo Sung",
+"Jinseok Choi",
+"Brian L. Evans"
+],
+"published": "2017-10-29"
+},
+"1711.08447": {
+"title": "VITON: An Image-based Virtual Try-on Network",
+"authors": [
+"Xintong Han",
+"Zuxuan Wu",
+"Zhe Wu",
+"Ruichi Yu",
+"Larry S. Davis"
+],
+"published": "2017-11-22"
+},
+"1711.02173": {
+"title": "Synthetic and Natural Noise Both Break Neural Machine Translation",
+"authors": [
+"Yonatan Belinkov",
+"Yonatan Bisk"
+],
+"published": "2017-11-06"
+},
+"1704.00616": {
+"title": "Chained Multi-stream Networks Exploiting Pose, Motion, and Appearance for Action Classification and Detection",
+"authors": [
+"Mohammadreza Zolfaghari",
+"Gabriel L. Oliveira",
+"Nima Sedaghat",
+"Thomas Brox"
+],
+"published": "2017-04-03"
+},
+"1706.00511": {
+"title": "Temporal correlation detection using computational phase-change memory",
+"authors": [
+"Abu Sebastian",
+"Tomas Tuma",
+"Nikolaos Papandreou",
+"Manuel Le Gallo",
+"Lukas Kull",
+"Thomas Parnell",
+"Evangelos Eleftheriou"
+],
+"published": "2017-06-01"
+},
+"1606.05250": {
+"title": "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+"authors": [
+"Pranav Rajpurkar",
+"Jian Zhang",
+"Konstantin Lopyrev",
+"Percy Liang"
+],
+"published": "2016-06-16"
+},
+"1702.08423": {
+"title": "Age Progression/Regression by Conditional Adversarial Autoencoder",
+"authors": [
+"Zhifei Zhang",
+"Yang Song",
+"Hairong Qi"
+],
+"published": "2017-02-27"
+},
+"1704.07483": {
+"title": "Continuously Differentiable Exponential Linear Units",
+"authors": [
+"Jonathan T. Barron"
+],
+"published": "2017-04-24"
+},
+"1703.06376": {
+"title": "Recent Advances in Features Extraction and Description Algorithms: A Comprehensive Survey",
+"authors": [
+"Ehab Salahat",
+"Murad Qasaimeh"
+],
+"published": "2017-03-19"
+},
+"1704.04497": {
+"title": "TGIF-QA: Toward Spatio-Temporal Reasoning in Visual Question Answering",
+"authors": [
+"Yunseok Jang",
+"Yale Song",
+"Youngjae Yu",
+"Youngjin Kim",
+"Gunhee Kim"
+],
+"published": "2017-04-14"
+},
+"1611.07308": {
+"title": "Variational Graph Auto-Encoders",
+"authors": [
+"Thomas N. Kipf",
+"Max Welling"
+],
+"published": "2016-11-21"
+},
+"1610.00696": {
+"title": "Deep Visual Foresight for Planning Robot Motion",
+"authors": [
+"Chelsea Finn",
+"Sergey Levine"
+],
+"published": "2016-10-03"
+},
+"1707.01476": {
+"title": "Convolutional 2D Knowledge Graph Embeddings",
+"authors": [
+"Tim Dettmers",
+"Pasquale Minervini",
+"Pontus Stenetorp",
+"Sebastian Riedel"
+],
+"published": "2017-07-05"
+},
+"1707.06484": {
+"title": "Deep Layer Aggregation",
+"authors": [
+"Fisher Yu",
+"Dequan Wang",
+"Evan Shelhamer",
+"Trevor Darrell"
+],
+"published": "2017-07-20"
+},
+"1707.06887": {
+"title": "A Distributional Perspective on Reinforcement Learning",
+"authors": [
+"Marc G. Bellemare",
+"Will Dabney",
+"R\u00e9mi Munos"
+],
+"published": "2017-07-21"
+},
+"1709.07326": {
+"title": "AffordanceNet: An End-to-End Deep Learning Approach for Object Affordance Detection",
+"authors": [
+"Thanh-Toan Do",
+"Anh Nguyen",
+"Ian Reid"
+],
+"published": "2017-09-21"
+},
+"1703.02118": {
+"title": "Computing in Memory with Spin-Transfer Torque Magnetic RAM",
+"authors": [
+"Shubham Jain",
+"Ashish Ranjan",
+"Kaushik Roy",
+"Anand Raghunathan"
+],
+"published": "2017-03-06"
+},
+"1702.04405": {
+"title": "ScanNet: Richly-annotated 3D Reconstructions of Indoor Scenes",
+"authors": [
+"Angela Dai",
+"Angel X. Chang",
+"Manolis Savva",
+"Maciej Halber",
+"Thomas Funkhouser",
+"Matthias Nie\u00dfner"
+],
+"published": "2017-02-14"
+},
+"1609.07886": {
+"title": "Expansion measurement of Supernova Remnant RX J1713.7-3946",
+"authors": [
+"Naomi Tsuji",
+"Yasunobu Uchiyama"
+],
+"published": "2016-09-26"
+},
+"1708.01311": {
+"title": "Automatic Spatially-aware Fashion Concept Discovery",
+"authors": [
+"Xintong Han",
+"Zuxuan Wu",
+"Phoenix X. Huang",
+"Xiao Zhang",
+"Menglong Zhu",
+"Yuan Li",
+"Yang Zhao",
+"Larry S. Davis"
+],
+"published": "2017-08-03"
+},
+"1706.10295": {
+"title": "Noisy Networks for Exploration",
+"authors": [
+"Meire Fortunato",
+"Mohammad Gheshlaghi Azar",
+"Bilal Piot",
+"Jacob Menick",
+"Ian Osband",
+"Alex Graves",
+"Vlad Mnih",
+"Remi Munos",
+"Demis Hassabis",
+"Olivier Pietquin",
+"Charles Blundell",
+"Shane Legg"
+],
+"published": "2017-06-30"
+},
+"1707.04993": {
+"title": "MoCoGAN: Decomposing Motion and Content for Video Generation",
+"authors": [
+"Sergey Tulyakov",
+"Ming-Yu Liu",
+"Xiaodong Yang",
+"Jan Kautz"
+],
+"published": "2017-07-17"
+},
+"1609.04499": {
+"title": "On the Security of Millimeter Wave Vehicular Communication Systems using Random Antenna Subsets",
+"authors": [
+"Mohammed E. Eltayeb",
+"Junil Choi",
+"Tareq Y. Al-Naffouri",
+"Robert W. Heath"
+],
+"published": "2016-09-15"
+},
+"1611.05539": {
+"title": "Fog Computing: A Taxonomy, Survey and Future Directions",
+"authors": [
+"Redowan Mahmud",
+"Ramamohanarao Kotagiri",
+"Rajkumar Buyya"
+],
+"published": "2016-11-17"
+},
+"1705.01320": {
+"title": "Formal Verification of Piece-Wise Linear Feed-Forward Neural Networks",
+"authors": [
+"Ruediger Ehlers"
+],
+"published": "2017-05-03"
+},
+"1704.05698": {
+"title": "Automatic Segmentation of the Left Ventricle in Cardiac CT Angiography Using Convolutional Neural Network",
+"authors": [
+"Majd Zreik",
+"Tim Leiner",
+"Bob D. de Vos",
+"Robbert W. van Hamersvelt",
+"Max A. Viergever",
+"Ivana Isgum"
+],
+"published": "2017-04-19"
+},
+"1711.10305": {
+"title": "Learning Spatio-Temporal Representation with Pseudo-3D Residual Networks",
+"authors": [
+"Zhaofan Qiu",
+"Ting Yao",
+"Tao Mei"
+],
+"published": "2017-11-28"
+},
+"1711.07280": {
+"title": "Vision-and-Language Navigation: Interpreting visually-grounded navigation instructions in real environments",
+"authors": [
+"Peter Anderson",
+"Qi Wu",
+"Damien Teney",
+"Jake Bruce",
+"Mark Johnson",
+"Niko S\u00fcnderhauf",
+"Ian Reid",
+"Stephen Gould",
+"Anton van den Hengel"
+],
+"published": "2017-11-20"
+},
+"1711.11017": {
+"title": "HoME: a Household Multimodal Environment",
+"authors": [
+"Simon Brodeur",
+"Ethan Perez",
+"Ankesh Anand",
+"Florian Golemo",
+"Luca Celotti",
+"Florian Strub",
+"Jean Rouat",
+"Hugo Larochelle",
+"Aaron Courville"
+],
+"published": "2017-11-29"
+},
+"1710.10000": {
+"title": "PoseTrack: A Benchmark for Human Pose Estimation and Tracking",
+"authors": [
+"Mykhaylo Andriluka",
+"Umar Iqbal",
+"Eldar Insafutdinov",
+"Leonid Pishchulin",
+"Anton Milan",
+"Juergen Gall",
+"Bernt Schiele"
+],
+"published": "2017-10-27"
+},
+"1610.01983": {
+"title": "Driving in the Matrix: Can Virtual Worlds Replace Human-Generated Annotations for Real World Tasks?",
+"authors": [
+"Matthew Johnson-Roberson",
+"Charles Barto",
+"Rounak Mehta",
+"Sharath Nittur Sridhar",
+"Karl Rosaen",
+"Ram Vasudevan"
+],
+"published": "2016-10-06"
+},
+"1612.05362": {
+"title": "Medical Image Synthesis with Context-Aware Generative Adversarial Networks",
+"authors": [
+"Dong Nie",
+"Roger Trullo",
+"Caroline Petitjean",
+"Su Ruan",
+"Dinggang Shen"
+],
+"published": "2016-12-16"
+},
+"1612.03975": {
+"title": "ConceptNet 5.5: An Open Multilingual Graph of General Knowledge",
+"authors": [
+"Robyn Speer",
+"Joshua Chin",
+"Catherine Havasi"
+],
+"published": "2016-12-12"
+},
+"1709.00029": {
+"title": "EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification",
+"authors": [
+"Patrick Helber",
+"Benjamin Bischke",
+"Andreas Dengel",
+"Damian Borth"
+],
+"published": "2017-08-31"
+},
+"1703.00121": {
+"title": "Remote Sensing Image Scene Classification: Benchmark and State of the Art",
+"authors": [
+"Gong Cheng",
+"Junwei Han",
+"Xiaoqiang Lu"
+],
+"published": "2017-03-01"
+},
+"1709.04875": {
+"title": "Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting",
+"authors": [
+"Bing Yu",
+"Haoteng Yin",
+"Zhanxing Zhu"
+],
+"published": "2017-09-14"
+},
+"1712.00032": {
+"title": "Paris-Lille-3D: a large and high-quality ground truth urban point cloud dataset for automatic segmentation and classification",
+"authors": [
+"Xavier Roynard",
+"Jean-Emmanuel Deschaud",
+"Fran\u00e7ois Goulette"
+],
+"published": "2017-11-30"
+},
+"1711.05073": {
+"title": "DuReader: a Chinese Machine Reading Comprehension Dataset from Real-world Applications",
+"authors": [
+"Wei He",
+"Kai Liu",
+"Jing Liu",
+"Yajuan Lyu",
+"Shiqi Zhao",
+"Xinyan Xiao",
+"Yuan Liu",
+"Yizhong Wang",
+"Hua Wu",
+"Qiaoqiao She",
+"Xuan Liu",
+"Tian Wu",
+"Haifeng Wang"
+],
+"published": "2017-11-14"
+},
+"1712.00321": {
+"title": "Semi-Adversarial Networks: Convolutional Autoencoders for Imparting Privacy to Face Images",
+"authors": [
+"Vahid Mirjalili",
+"Sebastian Raschka",
+"Anoop Namboodiri",
+"Arun Ross"
+],
+"published": "2017-12-01"
+},
+"1705.00462": {
+"title": "Spectrum Monitoring for Radar Bands using Deep Convolutional Neural Networks",
+"authors": [
+"Ahmed Selim",
+"Francisco Paisana",
+"Jerome A. Arokkiam",
+"Yi Zhang",
+"Linda Doyle",
+"Luiz A. DaSilva"
+],
+"published": "2017-05-01"
+},
+"1607.02504": {
+"title": "Fast Predictive Image Registration",
+"authors": [
+"Xiao Yang",
+"Roland Kwitt",
+"Marc Niethammer"
+],
+"published": "2016-07-08"
+},
+"1607.00653": {
+"title": "node2vec: Scalable Feature Learning for Networks",
+"authors": [
+"Aditya Grover",
+"Jure Leskovec"
+],
+"published": "2016-07-03"
+},
+"1607.06275": {
+"title": "Dataset and Neural Recurrent Sequence Labeling Model for Open-Domain Factoid Question Answering",
+"authors": [
+"Peng Li",
+"Wei Li",
+"Zhengyan He",
+"Xuguang Wang",
+"Ying Cao",
+"Jie Zhou",
+"Wei Xu"
+],
+"published": "2016-07-21"
+},
+"1607.05074": {
+"title": "Deep Active Contours",
+"authors": [
+"Christian Rupprecht",
+"Elizabeth Huaroc",
+"Maximilian Baust",
+"Nassir Navab"
+],
+"published": "2016-07-18"
+},
+"1608.02192": {
+"title": "Playing for Data: Ground Truth from Computer Games",
+"authors": [
+"Stephan R. Richter",
+"Vibhav Vineet",
+"Stefan Roth",
+"Vladlen Koltun"
+],
+"published": "2016-08-07"
+},
+"1612.06890": {
+"title": "CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning",
+"authors": [
+"Justin Johnson",
+"Bharath Hariharan",
+"Laurens van der Maaten",
+"Li Fei-Fei",
+"C. Lawrence Zitnick",
+"Ross Girshick"
+],
+"published": "2016-12-20"
+},
+"1610.02735": {
+"title": "Channel Estimation in Broadband Millimeter Wave MIMO Systems with Few-Bit ADCs",
+"authors": [
+"Jianhua Mo",
+"Philip Schniter",
+"Robert W. Heath"
+],
+"published": "2016-10-09"
+},
+"1611.05358": {
+"title": "Lip Reading Sentences in the Wild",
+"authors": [
+"Joon Son Chung",
+"Andrew Senior",
+"Oriol Vinyals",
+"Andrew Zisserman"
+],
+"published": "2016-11-16"
+},
+"1611.04033": {
+"title": "1.5 billion words Arabic Corpus",
+"authors": [
+"Ibrahim Abu El-khair"
+],
+"published": "2016-11-12"
+},
+"1612.04844": {
+"title": "The More You Know: Using Knowledge Graphs for Image Classification",
+"authors": [
+"Kenneth Marino",
+"Ruslan Salakhutdinov",
+"Abhinav Gupta"
+],
+"published": "2016-12-14"
+},
+"1610.09736": {
+"title": "A deep convolutional neural network using directional wavelets for low-dose X-ray CT reconstruction",
+"authors": [
+"Eunhee Kang",
+"Junhong Min",
+"Jong Chul Ye"
+],
+"published": "2016-10-31"
+},
+"1710.09412": {
+"title": "mixup: Beyond Empirical Risk Minimization",
+"authors": [
+"Hongyi Zhang",
+"Moustapha Cisse",
+"Yann N. Dauphin",
+"David Lopez-Paz"
+],
+"published": "2017-10-25"
+},
+"1710.11222": {
+"title": "Dependability in Edge Computing",
+"authors": [
+"Paul Wood",
+"Heng Zhang",
+"Muhammad-Bilal Siddiqui",
+"Saurabh Bagchi"
+],
+"published": "2017-10-11"
+},
+"1710.07480": {
+"title": "HDR image reconstruction from a single exposure using deep CNNs",
+"authors": [
+"Gabriel Eilertsen",
+"Joel Kronander",
+"Gyorgy Denes",
+"Rafa\u0142 K. Mantiuk",
+"Jonas Unger"
+],
+"published": "2017-10-20"
+},
+"1702.01135": {
+"title": "Reluplex: An Efficient SMT Solver for Verifying Deep Neural Networks",
+"authors": [
+"Guy Katz",
+"Clark Barrett",
+"David Dill",
+"Kyle Julian",
+"Mykel Kochenderfer"
+],
+"published": "2017-02-03"
+},
+"1703.00737": {
+"title": "Wireless Interference Identification with Convolutional Neural Networks",
+"authors": [
+"Malte Schmidt",
+"Dimitri Block",
+"Uwe Meier"
+],
+"published": "2017-03-02"
+},
+"1711.06475": {
+"title": "AI Challenger : A Large-scale Dataset for Going Deeper in Image Understanding",
+"authors": [
+"Jiahong Wu",
+"He Zheng",
+"Bo Zhao",
+"Yixin Li",
+"Baoming Yan",
+"Rui Liang",
+"Wenjia Wang",
+"Shipei Zhou",
+"Guosen Lin",
+"Yanwei Fu",
+"Yizhou Wang",
+"Yonggang Wang"
+],
+"published": "2017-11-17"
+},
+"1708.06248": {
+"title": "GraphR: Accelerating Graph Processing Using ReRAM",
+"authors": [
+"Linghao Song",
+"Youwei Zhuo",
+"Xuehai Qian",
+"Hai Li",
+"Yiran Chen"
+],
+"published": "2017-08-21"
+},
+"1612.08989": {
+"title": "Shamela: A Large-Scale Historical Arabic Corpus",
+"authors": [
+"Yonatan Belinkov",
+"Alexander Magidow",
+"Maxim Romanov",
+"Avi Shmidman",
+"Moshe Koppel"
+],
+"published": "2016-12-28"
+},
+"1612.01939": {
+"title": "Correlation Alignment for Unsupervised Domain Adaptation",
+"authors": [
+"Baochen Sun",
+"Jiashi Feng",
+"Kate Saenko"
+],
+"published": "2016-12-06"
+},
+"1612.03801": {
+"title": "DeepMind Lab",
+"authors": [
+"Charles Beattie",
+"Joel Z. Leibo",
+"Denis Teplyashin",
+"Tom Ward",
+"Marcus Wainwright",
+"Heinrich K\u00fcttler",
+"Andrew Lefrancq",
+"Simon Green",
+"V\u00edctor Vald\u00e9s",
+"Amir Sadik",
+"Julian Schrittwieser",
+"Keith Anderson",
+"Sarah York",
+"Max Cant",
+"Adam Cain",
+"Adrian Bolton",
+"Stephen Gaffney",
+"Helen King",
+"Demis Hassabis",
+"Shane Legg",
+"Stig Petersen"
+],
+"published": "2016-12-12"
+},
+"1611.07571": {
+"title": "Quad-networks: unsupervised learning to rank for interest point detection",
+"authors": [
+"Nikolay Savinov",
+"Akihito Seki",
+"Lubor Ladicky",
+"Torsten Sattler",
+"Marc Pollefeys"
+],
+"published": "2016-11-22"
+},
+"1612.00837": {
+"title": "Making the V in VQA Matter: Elevating the Role of Image Understanding in Visual Question Answering",
+"authors": [
+"Yash Goyal",
+"Tejas Khot",
+"Douglas Summers-Stay",
+"Dhruv Batra",
+"Devi Parikh"
+],
+"published": "2016-12-02"
+},
+"1611.09830": {
+"title": "NewsQA: A Machine Comprehension Dataset",
+"authors": [
+"Adam Trischler",
+"Tong Wang",
+"Xingdi Yuan",
+"Justin Harris",
+"Alessandro Sordoni",
+"Philip Bachman",
+"Kaheer Suleman"
+],
+"published": "2016-11-29"
+},
+"1808.01974": {
+"title": "A Survey on Deep Transfer Learning",
+"authors": [
+"Chuanqi Tan",
+"Fuchun Sun",
+"Tao Kong",
+"Wenchang Zhang",
+"Chao Yang",
+"Chunfang Liu"
+],
+"published": "2018-08-06"
+},
+"1808.07047": {
+"title": "A distributed simulation framework for quantum networks and channels",
+"authors": [
+"Ben Bartlett"
+],
+"published": "2018-08-21"
+},
+"1901.08746": {
+"title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+"authors": [
+"Jinhyuk Lee",
+"Wonjin Yoon",
+"Sungdong Kim",
+"Donghyeon Kim",
+"Sunkyu Kim",
+"Chan Ho So",
+"Jaewoo Kang"
+],
+"published": "2019-01-25"
+},
+"1812.05271": {
+"title": "TextBugger: Generating Adversarial Text Against Real-world Applications",
+"authors": [
+"Jinfeng Li",
+"Shouling Ji",
+"Tianyu Du",
+"Bo Li",
+"Ting Wang"
+],
+"published": "2018-12-13"
+},
+"1903.03215": {
+"title": "Unsupervised Domain Adaptation using Feature-Whitening and Consensus Loss",
+"authors": [
+"Subhankar Roy",
+"Aliaksandr Siarohin",
+"Enver Sangineto",
+"Samuel Rota Bulo",
+"Nicu Sebe",
+"Elisa Ricci"
+],
+"published": "2019-03-07"
+},
+"1805.10724": {
+"title": "RetainVis: Visual Analytics with Interpretable and Interactive Recurrent Neural Networks on Electronic Medical Records",
+"authors": [
+"Bum Chul Kwon",
+"Min-Je Choi",
+"Joanne Taery Kim",
+"Edward Choi",
+"Young Bin Kim",
+"Soonwook Kwon",
+"Jimeng Sun",
+"Jaegul Choo"
+],
+"published": "2018-05-28"
+},
+"1811.00347": {
+"title": "How2: A Large-scale Dataset for Multimodal Language Understanding",
+"authors": [
+"Ramon Sanabria",
+"Ozan Caglayan",
+"Shruti Palaskar",
+"Desmond Elliott",
+"Lo\u00efc Barrault",
+"Lucia Specia",
+"Florian Metze"
+],
+"published": "2018-11-01"
+},
+"1904.00325": {
+"title": "ImageGCN: Multi-Relational Image Graph Convolutional Networks for Disease Identification with Chest X-rays",
+"authors": [
+"Chengsheng Mao",
+"Liang Yao",
+"Yuan Luo"
+],
+"published": "2019-03-31"
+},
+"1904.04536": {
+"title": "Graphonomy: Universal Human Parsing via Graph Transfer Learning",
+"authors": [
+"Ke Gong",
+"Yiming Gao",
+"Xiaodan Liang",
+"Xiaohui Shen",
+"Meng Wang",
+"Liang Lin"
+],
+"published": "2019-04-09"
+},
+"1712.03987": {
+"title": "End-to-end Learning from Spectrum Data: A Deep Learning approach for Wireless Signal Identification in Spectrum Monitoring applications",
+"authors": [
+"Merima Kulin",
+"Tarik Kazaz",
+"Ingrid Moerman",
+"Eli de Poorter"
+],
+"published": "2017-12-11"
+},
+"1712.05474": {
+"title": "AI2-THOR: An Interactive 3D Environment for Visual AI",
+"authors": [
+"Eric Kolve",
+"Roozbeh Mottaghi",
+"Winson Han",
+"Eli VanderBilt",
+"Luca Weihs",
+"Alvaro Herrasti",
+"Matt Deitke",
+"Kiana Ehsani",
+"Daniel Gordon",
+"Yuke Zhu",
+"Aniruddha Kembhavi",
+"Abhinav Gupta",
+"Ali Farhadi"
+],
+"published": "2017-12-14"
+},
+"1801.00349": {
+"title": "A General Framework for Adversarial Examples with Objectives",
+"authors": [
+"Mahmood Sharif",
+"Sruti Bhagavatula",
+"Lujo Bauer",
+"Michael K. Reiter"
+],
+"published": "2017-12-31"
+},
+"1801.09086": {
+"title": "A Generative Approach to Zero-Shot and Few-Shot Action Recognition",
+"authors": [
+"Ashish Mishra",
+"Vinay Kumar Verma",
+"M Shiva Krishna Reddy",
+"Arulkumar S",
+"Piyush Rai",
+"Anurag Mittal"
+],
+"published": "2018-01-27"
+},
+"1801.04354": {
+"title": "Black-box Generation of Adversarial Text Sequences to Evade Deep Learning Classifiers",
+"authors": [
+"Ji Gao",
+"Jack Lanchantin",
+"Mary Lou Soffa",
+"Yanjun Qi"
+],
+"published": "2018-01-13"
+},
+"1809.00065": {
+"title": "MULDEF: Multi-model-based Defense Against Adversarial Examples for Neural Networks",
+"authors": [
+"Siwakorn Srisakaokul",
+"Yuhao Zhang",
+"Zexuan Zhong",
+"Wei Yang",
+"Tao Xie",
+"Bo Li"
+],
+"published": "2018-08-31"
+},
+"1809.02208": {
+"title": "Assessing Gender Bias in Machine Translation -- A Case Study with Google Translate",
+"authors": [
+"Marcelo O. R. Prates",
+"Pedro H. C. Avelar",
+"Luis Lamb"
+],
+"published": "2018-09-06"
+},
+"1809.05996": {
+"title": "Devil in the Details: Towards Accurate Single and Multiple Human Parsing",
+"authors": [
+"Tao Ruan",
+"Ting Liu",
+"Zilong Huang",
+"Yunchao Wei",
+"Shikui Wei",
+"Yao Zhao",
+"Thomas Huang"
+],
+"published": "2018-09-17"
+},
+"1812.00324": {
+"title": "CrowdPose: Efficient Crowded Scenes Pose Estimation and A New Benchmark",
+"authors": [
+"Jiefeng Li",
+"Can Wang",
+"Hao Zhu",
+"Yihuan Mao",
+"Hao-Shu Fang",
+"Cewu Lu"
+],
+"published": "2018-12-02"
+},
+"1903.02428": {
+"title": "Fast Graph Representation Learning with PyTorch Geometric",
+"authors": [
+"Matthias Fey",
+"Jan Eric Lenssen"
+],
+"published": "2019-03-06"
+},
+"1812.09755": {
+"title": "Learning when to Communicate at Scale in Multiagent Cooperative and Competitive Tasks",
+"authors": [
+"Amanpreet Singh",
+"Tushar Jain",
+"Sainbayar Sukhbaatar"
+],
+"published": "2018-12-23"
+},
+"1812.04948": {
+"title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+"authors": [
+"Tero Karras",
+"Samuli Laine",
+"Timo Aila"
+],
+"published": "2018-12-12"
+},
+"1902.00334": {
+"title": "SensitiveNets: Learning Agnostic Representations with Application to Face Images",
+"authors": [
+"Aythami Morales",
+"Julian Fierrez",
+"Ruben Vera-Rodriguez",
+"Ruben Tolosana"
+],
+"published": "2019-02-01"
+},
+"1904.04272": {
+"title": "SoDeep: a Sorting Deep net to learn ranking loss surrogates",
+"authors": [
+"Martin Engilberge",
+"Louis Chevallier",
+"Patrick P\u00e9rez",
+"Matthieu Cord"
+],
+"published": "2019-04-08"
+},
+"1805.05633": {
+"title": "A Deeply-Recursive Convolutional Network for Crowd Counting",
+"authors": [
+"Xinghao Ding",
+"Zhirui Lin",
+"Fujin He",
+"Yu Wang",
+"Yue Huang"
+],
+"published": "2018-05-15"
+},
+"1802.05365": {
+"title": "Deep contextualized word representations",
+"authors": [
+"Matthew E. Peters",
+"Mark Neumann",
+"Mohit Iyyer",
+"Matt Gardner",
+"Christopher Clark",
+"Kenton Lee",
+"Luke Zettlemoyer"
+],
+"published": "2018-02-15"
+},
+"1801.07883": {
+"title": "Deep Learning for Sentiment Analysis : A Survey",
+"authors": [
+"Lei Zhang",
+"Shuai Wang",
+"Bing Liu"
+],
+"published": "2018-01-24"
+},
+"1805.00123": {
+"title": "CrowdHuman: A Benchmark for Detecting Human in a Crowd",
+"authors": [
+"Shuai Shao",
+"Zijian Zhao",
+"Boxun Li",
+"Tete Xiao",
+"Gang Yu",
+"Xiangyu Zhang",
+"Jian Sun"
+],
+"published": "2018-04-30"
+},
+"1807.03058": {
+"title": "ChestNet: A Deep Neural Network for Classification of Thoracic Diseases on Chest Radiography",
+"authors": [
+"Hongyu Wang",
+"Yong Xia"
+],
+"published": "2018-07-09"
+},
+"1812.09359": {
+"title": "NeuroX: A Toolkit for Analyzing Individual Neurons in Neural Networks",
+"authors": [
+"Fahim Dalvi",
+"Avery Nortonsmith",
+"D. Anthony Bau",
+"Yonatan Belinkov",
+"Hassan Sajjad",
+"Nadir Durrani",
+"James Glass"
+],
+"published": "2018-12-21"
+},
+"1808.07713": {
+"title": "Adversarial Attacks on Deep-Learning Based Radio Signal Classification",
+"authors": [
+"Meysam Sadeghi",
+"Erik G. Larsson"
+],
+"published": "2018-08-23"
+},
+"1811.05320": {
+"title": "T-GCN: A Temporal Graph ConvolutionalNetwork for Traffic Prediction",
+"authors": [
+"Ling Zhao",
+"Yujiao Song",
+"Chao Zhang",
+"Yu Liu",
+"Pu Wang",
+"Tao Lin",
+"Min Deng",
+"Haifeng Li"
+],
+"published": "2018-11-12"
+},
+"1812.01528": {
+"title": "LSCP: Locally Selective Combination in Parallel Outlier Ensembles",
+"authors": [
+"Yue Zhao",
+"Zain Nasrullah",
+"Maciej K. Hryniewicki",
+"Zheng Li"
+],
+"published": "2018-12-04"
+},
+"1811.09655": {
+"title": "Unsupervised brain lesion segmentation from MRI using a convolutional autoencoder",
+"authors": [
+"Hans E. Atlason",
+"Askell Love",
+"Sigurdur Sigurdsson",
+"Vilmundur Gudnason",
+"Lotta M. Ellingsen"
+],
+"published": "2018-11-23"
+},
+"1803.03243": {
+"title": "Domain Adaptive Faster R-CNN for Object Detection in the Wild",
+"authors": [
+"Yuhua Chen",
+"Wen Li",
+"Christos Sakaridis",
+"Dengxin Dai",
+"Luc Van Gool"
+],
+"published": "2018-03-08"
+},
+"1801.04381": {
+"title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+"authors": [
+"Mark Sandler",
+"Andrew Howard",
+"Menglong Zhu",
+"Andrey Zhmoginov",
+"Liang-Chieh Chen"
+],
+"published": "2018-01-13"
+},
+"1804.08333": {
+"title": "Client Selection for Federated Learning with Heterogeneous Resources in Mobile Edge",
+"authors": [
+"Takayuki Nishio",
+"Ryo Yonetani"
+],
+"published": "2018-04-23"
+},
+"1803.07728": {
+"title": "Unsupervised Representation Learning by Predicting Image Rotations",
+"authors": [
+"Spyros Gidaris",
+"Praveer Singh",
+"Nikos Komodakis"
+],
+"published": "2018-03-21"
+},
+"1804.05868": {
+"title": "Universal Dependency Parsing for Hindi-English Code-switching",
+"authors": [
+"Irshad Ahmad Bhat",
+"Riyaz Ahmad Bhat",
+"Manish Shrivastava",
+"Dipti Misra Sharma"
+],
+"published": "2018-04-16"
+},
+"1802.06424": {
+"title": "End-to-end Audiovisual Speech Recognition",
+"authors": [
+"Stavros Petridis",
+"Themos Stafylakis",
+"Pingchuan Ma",
+"Feipeng Cai",
+"Georgios Tzimiropoulos",
+"Maja Pantic"
+],
+"published": "2018-02-18"
+},
+"1903.02827": {
+"title": "Weakly Supervised Complementary Parts Models for Fine-Grained Image Classification from the Bottom Up",
+"authors": [
+"Weifeng Ge",
+"Xiangru Lin",
+"Yizhou Yu"
+],
+"published": "2019-03-07"
+},
+"1805.06201": {
+"title": "Contextual Augmentation: Data Augmentation by Words with Paradigmatic Relations",
+"authors": [
+"Sosuke Kobayashi"
+],
+"published": "2018-05-16"
+},
+"1810.07058": {
+"title": "ShieldScatter: Improving IoT Security with Backscatter Assistance",
+"authors": [
+"Zhiqing Luo",
+"Wei Wang",
+"Jun Qu",
+"Tao Jiang",
+"Qian Zhang"
+],
+"published": "2018-10-16"
+},
+"1904.04925": {
+"title": "Gait Recognition via Disentangled Representation Learning",
+"authors": [
+"Ziyuan Zhang",
+"Luan Tran",
+"Xi Yin",
+"Yousef Atoum",
+"Xiaoming Liu",
+"Jian Wan",
+"Nanxin Wang"
+],
+"published": "2019-04-09"
+},
+"1901.09247": {
+"title": "Spectrum Data Poisoning with Adversarial Deep Learning",
+"authors": [
+"Yi Shi",
+"Tugba Erpek",
+"Yalin E. Sagduyu",
+"Jason H. Li"
+],
+"published": "2019-01-26"
+},
+"1810.00319": {
+"title": "Modeling Uncertainty with Hedged Instance Embedding",
+"authors": [
+"Seong Joon Oh",
+"Kevin Murphy",
+"Jiyan Pan",
+"Joseph Roth",
+"Florian Schroff",
+"Andrew Gallagher"
+],
+"published": "2018-09-30"
+},
+"1807.11936": {
+"title": "Gender Privacy: An Ensemble of Semi Adversarial Networks for Confounding Arbitrary Gender Classifiers",
+"authors": [
+"Vahid Mirjalili",
+"Sebastian Raschka",
+"Arun Ross"
+],
+"published": "2018-07-31"
+},
+"1808.01050": {
+"title": "Composition Loss for Counting, Density Map Estimation and Localization in Dense Crowds",
+"authors": [
+"Haroon Idrees",
+"Muhmmad Tayyab",
+"Kishan Athrey",
+"Dong Zhang",
+"Somaya Al-Maadeed",
+"Nasir Rajpoot",
+"Mubarak Shah"
+],
+"published": "2018-08-02"
+},
+"1807.09937": {
+"title": "HiDDeN: Hiding Data With Deep Networks",
+"authors": [
+"Jiren Zhu",
+"Russell Kaplan",
+"Justin Johnson",
+"Li Fei-Fei"
+],
+"published": "2018-07-26"
+},
+"1903.11027": {
+"title": "nuScenes: A multimodal dataset for autonomous driving",
+"authors": [
+"Holger Caesar",
+"Varun Bankiti",
+"Alex H. Lang",
+"Sourabh Vora",
+"Venice Erin Liong",
+"Qiang Xu",
+"Anush Krishnan",
+"Yu Pan",
+"Giancarlo Baldan",
+"Oscar Beijbom"
+],
+"published": "2019-03-26"
+},
+"1901.03543": {
+"title": "Mitigating Jamming Attacks Using Energy Harvesting",
+"authors": [
+"Gada Rezgui",
+"E. Veronica Belmega",
+"Arsenia Chorti"
+],
+"published": "2019-01-11"
+},
+"1901.00484": {
+"title": "Action2Vec: A Crossmodal Embedding Approach to Action Learning",
+"authors": [
+"Meera Hahn",
+"Andrew Silva",
+"James M. Rehg"
+],
+"published": "2019-01-02"
+},
+"1902.11026": {
+"title": "Towards Multi-pose Guided Virtual Try-on Network",
+"authors": [
+"Haoye Dong",
+"Xiaodan Liang",
+"Bochao Wang",
+"Hanjiang Lai",
+"Jia Zhu",
+"Jian Yin"
+],
+"published": "2019-02-28"
+},
+"1904.01538": {
+"title": "Spatial Attentive Single-Image Deraining with a High Quality Real Rain Dataset",
+"authors": [
+"Tianyu Wang",
+"Xin Yang",
+"Ke Xu",
+"Shaozhe Chen",
+"Qiang Zhang",
+"Rynson Lau"
+],
+"published": "2019-04-02"
+},
+"1901.06228": {
+"title": "On-line Application Autotuning Exploiting Ensemble Models",
+"authors": [
+"Tomas Martinovic",
+"Davide Gadioli",
+"Gianluca Palermo",
+"Cristina Silvano"
+],
+"published": "2019-01-18"
+},
+"1804.11109": {
+"title": "Demand-Weighted Completeness Prediction for a Knowledge Base",
+"authors": [
+"Andrew Hopkinson",
+"Amit Gurdasani",
+"Dave Palfrey",
+"Arpit Mittal"
+],
+"published": "2018-04-30"
+},
+"1712.06113": {
+"title": "SchNet - a deep learning architecture for molecules and materials",
+"authors": [
+"Kristof T. Sch\u00fctt",
+"Huziel E. Sauceda",
+"Pieter-Jan Kindermans",
+"Alexandre Tkatchenko",
+"Klaus-Robert M\u00fcller"
+],
+"published": "2017-12-17"
+},
+"1712.07557": {
+"title": "Differentially Private Federated Learning: A Client Level Perspective",
+"authors": [
+"Robin C. Geyer",
+"Tassilo Klein",
+"Moin Nabi"
+],
+"published": "2017-12-20"
+},
+"1803.01761": {
+"title": "Large-Scale Study of Perceptual Video Quality",
+"authors": [
+"Zeina Sinno",
+"Alan C. Bovik"
+],
+"published": "2018-03-05"
+},
+"1804.11326": {
+"title": "Supervised learning with quantum enhanced feature spaces",
+"authors": [
+"Vojtech Havlicek",
+"Antonio D. C\u00f3rcoles",
+"Kristan Temme",
+"Aram W. Harrow",
+"Abhinav Kandala",
+"Jerry M. Chow",
+"Jay M. Gambetta"
+],
+"published": "2018-04-30"
+},
+"1804.04488": {
+"title": "Deep Autoencoding Models for Unsupervised Anomaly Segmentation in Brain MR Images",
+"authors": [
+"Christoph Baur",
+"Benedikt Wiestler",
+"Shadi Albarqouni",
+"Nassir Navab"
+],
+"published": "2018-04-12"
+},
+"1807.00504": {
+"title": "Deep Reasoning with Knowledge Graph for Social Relationship Understanding",
+"authors": [
+"Zhouxia Wang",
+"Tianshui Chen",
+"Jimmy Ren",
+"Weihao Yu",
+"Hui Cheng",
+"Liang Lin"
+],
+"published": "2018-07-02"
+},
+"1805.09843": {
+"title": "Baseline Needs More Love: On Simple Word-Embedding-Based Models and Associated Pooling Mechanisms",
+"authors": [
+"Dinghan Shen",
+"Guoyin Wang",
+"Wenlin Wang",
+"Martin Renqiang Min",
+"Qinliang Su",
+"Yizhe Zhang",
+"Chunyuan Li",
+"Ricardo Henao",
+"Lawrence Carin"
+],
+"published": "2018-05-24"
+},
+"1805.12114": {
+"title": "Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models",
+"authors": [
+"Kurtland Chua",
+"Roberto Calandra",
+"Rowan McAllister",
+"Sergey Levine"
+],
+"published": "2018-05-30"
+},
+"1811.06186": {
+"title": "GaitSet: Regarding Gait as a Set for Cross-View Gait Recognition",
+"authors": [
+"Hanqing Chao",
+"Yiwei He",
+"Junping Zhang",
+"Jianfeng Feng"
+],
+"published": "2018-11-15"
+},
+"1809.08098": {
+"title": "Efficient Formal Safety Analysis of Neural Networks",
+"authors": [
+"Shiqi Wang",
+"Kexin Pei",
+"Justin Whitehouse",
+"Junfeng Yang",
+"Suman Jana"
+],
+"published": "2018-09-19"
+},
+"1902.08034": {
+"title": "Mitigation of Adversarial Examples in RF Deep Classifiers Utilizing AutoEncoder Pre-training",
+"authors": [
+"Silvija Kokalj-Filipovic",
+"Rob Miller",
+"Nicholas Chang",
+"Chi Leung Lau"
+],
+"published": "2019-02-16"
+},
+"1902.06515": {
+"title": "Grids versus Graphs: Partitioning Space for Improved Taxi Demand-Supply Forecasts",
+"authors": [
+"Neema Davis",
+"Gaurav Raina",
+"Krishna Jagannathan"
+],
+"published": "2019-02-18"
+},
+"1806.03822": {
+"title": "Know What You Don't Know: Unanswerable Questions for SQuAD",
+"authors": [
+"Pranav Rajpurkar",
+"Robin Jia",
+"Percy Liang"
+],
+"published": "2018-06-11"
+},
+"1903.08558": {
+"title": "Single Image Deraining: A Comprehensive Benchmark Analysis",
+"authors": [
+"Siyuan Li",
+"Iago Breno Araujo",
+"Wenqi Ren",
+"Zhangyang Wang",
+"Eric K. Tokuda",
+"Roberto Hirata Junior",
+"Roberto Cesar-Junior",
+"Jiawan Zhang",
+"Xiaojie Guo",
+"Xiaochun Cao"
+],
+"published": "2019-03-20"
+},
+"1903.01864": {
+"title": "Frustum ConvNet: Sliding Frustums to Aggregate Local Point-Wise Features for Amodal 3D Object Detection",
+"authors": [
+"Zhixin Wang",
+"Kui Jia"
+],
+"published": "2019-03-05"
+},
+"1901.08113": {
+"title": "Unveiling the potential of Graph Neural Networks for network modeling and optimization in SDN",
+"authors": [
+"Krzysztof Rusek",
+"Jos\u00e9 Su\u00e1rez-Varela",
+"Albert Mestres",
+"Pere Barlet-Ros",
+"Albert Cabellos-Aparicio"
+],
+"published": "2019-01-23"
+},
+"1801.07145": {
+"title": "E-swish: Adjusting Activations to Different Network Depths",
+"authors": [
+"Eric Alcaide"
+],
+"published": "2018-01-22"
+},
+"1801.06277": {
+"title": "Deep Chain HDRI: Reconstructing a High Dynamic Range Image from a Single Low Dynamic Range Image",
+"authors": [
+"Siyeong Lee",
+"Gwon Hwan An",
+"Suk-Ju Kang"
+],
+"published": "2018-01-19"
+},
+"1802.01290": {
+"title": "Deep Learning-based Channel Estimation for Beamspace mmWave Massive MIMO Systems",
+"authors": [
+"Hengtao He",
+"Chao-Kai Wen",
+"Shi Jin",
+"Geoffrey Ye Li"
+],
+"published": "2018-02-05"
+},
+"1803.04683": {
+"title": "Invisible Mask: Practical Attacks on Face Recognition with Infrared",
+"authors": [
+"Zhe Zhou",
+"Di Tang",
+"Xiaofeng Wang",
+"Weili Han",
+"Xiangyu Liu",
+"Kehuan Zhang"
+],
+"published": "2018-03-13"
+},
+"1804.00607": {
+"title": "MegaDepth: Learning Single-View Depth Prediction from Internet Photos",
+"authors": [
+"Zhengqi Li",
+"Noah Snavely"
+],
+"published": "2018-04-02"
+},
+"1803.07703": {
+"title": "Weakly Supervised Medical Diagnosis and Localization from Multiple Resolutions",
+"authors": [
+"Li Yao",
+"Jordan Prosky",
+"Eric Poblenz",
+"Ben Covington",
+"Kevin Lyman"
+],
+"published": "2018-03-21"
+},
+"1811.10830": {
+"title": "From Recognition to Cognition: Visual Commonsense Reasoning",
+"authors": [
+"Rowan Zellers",
+"Yonatan Bisk",
+"Ali Farhadi",
+"Yejin Choi"
+],
+"published": "2018-11-27"
+},
+"1802.03041": {
+"title": "Detection of Adversarial Training Examples in Poisoning Attacks through Anomaly Detection",
+"authors": [
+"Andrea Paudice",
+"Luis Mu\u00f1oz-Gonz\u00e1lez",
+"Andras Gyorgy",
+"Emil C. Lupu"
+],
+"published": "2018-02-08"
+},
+"1810.11187": {
+"title": "TarMAC: Targeted Multi-Agent Communication",
+"authors": [
+"Abhishek Das",
+"Th\u00e9ophile Gervet",
+"Joshua Romoff",
+"Dhruv Batra",
+"Devi Parikh",
+"Michael Rabbat",
+"Joelle Pineau"
+],
+"published": "2018-10-26"
+},
+"1905.02244": {
+"title": "Searching for MobileNetV3",
+"authors": [
+"Andrew Howard",
+"Mark Sandler",
+"Grace Chu",
+"Liang-Chieh Chen",
+"Bo Chen",
+"Mingxing Tan",
+"Weijun Wang",
+"Yukun Zhu",
+"Ruoming Pang",
+"Vijay Vasudevan",
+"Quoc V. Le",
+"Hartwig Adam"
+],
+"published": "2019-05-06"
+},
+"1904.11176": {
+"title": "Deep SR-ITM: Joint Learning of Super-Resolution and Inverse Tone-Mapping for 4K UHD HDR Applications",
+"authors": [
+"Soo Ye Kim",
+"Jihyong Oh",
+"Munchurl Kim"
+],
+"published": "2019-04-25"
+},
+"1912.11370": {
+"title": "Big Transfer (BiT): General Visual Representation Learning",
+"authors": [
+"Alexander Kolesnikov",
+"Lucas Beyer",
+"Xiaohua Zhai",
+"Joan Puigcerver",
+"Jessica Yung",
+"Sylvain Gelly",
+"Neil Houlsby"
+],
+"published": "2019-12-24"
+},
+"1905.10709": {
+"title": "Demand Forecasting from Spatiotemporal Data with Graph Networks and Temporal-Guided Embedding",
+"authors": [
+"Doyup Lee",
+"Suehun Jung",
+"Yeongjae Cheon",
+"Dongil Kim",
+"Seungil You"
+],
+"published": "2019-05-26"
+},
+"1905.10989": {
+"title": "Commonsense Properties from Query Logs and Question Answering Forums",
+"authors": [
+"Julien Romero",
+"Simon Razniewski",
+"Koninika Pal",
+"Jeff Z. Pan",
+"Archit Sakhadeo",
+"Gerhard Weikum"
+],
+"published": "2019-05-27"
+},
+"1905.11684": {
+"title": "On Measuring Gender Bias in Translation of Gender-neutral Pronouns",
+"authors": [
+"Won Ik Cho",
+"Ji Won Kim",
+"Seok Min Kim",
+"Nam Soo Kim"
+],
+"published": "2019-05-28"
+},
+"1912.11976": {
+"title": "HoMM: Higher-order Moment Matching for Unsupervised Domain Adaptation",
+"authors": [
+"Chao Chen",
+"Zhihang Fu",
+"Zhihong Chen",
+"Sheng Jin",
+"Zhaowei Cheng",
+"Xinyu Jin",
+"Xian-Sheng Hua"
+],
+"published": "2019-12-27"
+},
+"2001.04580": {
+"title": "Distortion Agnostic Deep Watermarking",
+"authors": [
+"Xiyang Luo",
+"Ruohan Zhan",
+"Huiwen Chang",
+"Feng Yang",
+"Peyman Milanfar"
+],
+"published": "2020-01-14"
+},
+"1910.08854": {
+"title": "The Deepfake Detection Challenge (DFDC) Preview Dataset",
+"authors": [
+"Brian Dolhansky",
+"Russ Howes",
+"Ben Pflaum",
+"Nicole Baram",
+"Cristian Canton Ferrer"
+],
+"published": "2019-10-19"
+},
+"1909.12962": {
+"title": "Celeb-DF: A Large-scale Challenging Dataset for DeepFake Forensics",
+"authors": [
+"Yuezun Li",
+"Xin Yang",
+"Pu Sun",
+"Honggang Qi",
+"Siwei Lyu"
+],
+"published": "2019-09-27"
+},
+"1909.13006": {
+"title": "Part of speech tagging for code switched data",
+"authors": [
+"Fahad AlGhamdi",
+"Giovanni Molina",
+"Mona Diab",
+"Thamar Solorio",
+"Abdelati Hawwari",
+"Victor Soto",
+"Julia Hirschberg"
+],
+"published": "2019-09-28"
+},
+"1907.09021": {
+"title": "TARN: Temporal Attentive Relation Network for Few-Shot and Zero-Shot Action Recognition",
+"authors": [
+"Mina Bishay",
+"Georgios Zoumpourlis",
+"Ioannis Patras"
+],
+"published": "2019-07-21"
+},
+"1910.01108": {
+"title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+"authors": [
+"Victor Sanh",
+"Lysandre Debut",
+"Julien Chaumond",
+"Thomas Wolf"
+],
+"published": "2019-10-02"
+},
+"1906.08237": {
+"title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+"authors": [
+"Zhilin Yang",
+"Zihang Dai",
+"Yiming Yang",
+"Jaime Carbonell",
+"Ruslan Salakhutdinov",
+"Quoc V. Le"
+],
+"published": "2019-06-19"
+},
+"1907.11484": {
+"title": "Multi-level Domain Adaptive learning for Cross-Domain Detection",
+"authors": [
+"Rongchang Xie",
+"Fei Yu",
+"Jiachao Wang",
+"Yizhou Wang",
+"Li Zhang"
+],
+"published": "2019-07-26"
+},
+"1907.13098": {
+"title": "Making Sense of Vision and Touch: Learning Multimodal Representations for Contact-Rich Tasks",
+"authors": [
+"Michelle A. Lee",
+"Yuke Zhu",
+"Peter Zachares",
+"Matthew Tan",
+"Krishnan Srinivasan",
+"Silvio Savarese",
+"Li Fei-Fei",
+"Animesh Garg",
+"Jeannette Bohg"
+],
+"published": "2019-07-28"
+},
+"1911.08415": {
+"title": "GMAN: A Graph Multi-Attention Network for Traffic Prediction",
+"authors": [
+"Chuanpan Zheng",
+"Xiaoliang Fan",
+"Cheng Wang",
+"Jianzhong Qi"
+],
+"published": "2019-11-11"
+},
+"1911.11966": {
+"title": "A Survey of Mobile Edge Computing in the Industrial Internet",
+"authors": [
+"Zhuo Li",
+"Xu Zhou",
+"Yifang Qin"
+],
+"published": "2019-11-27"
+},
+"1906.00076": {
+"title": "IoT Network Security from the Perspective of Adversarial Deep Learning",
+"authors": [
+"Yalin E. Sagduyu",
+"Yi Shi",
+"Tugba Erpek"
+],
+"published": "2019-05-31"
+},
+"1906.00591": {
+"title": "Evaluating Gender Bias in Machine Translation",
+"authors": [
+"Gabriel Stanovsky",
+"Noah A. Smith",
+"Luke Zettlemoyer"
+],
+"published": "2019-06-03"
+},
+"1912.11211": {
+"title": "Algorithmic Extremism: Examining YouTube's Rabbit Hole of Radicalization",
+"authors": [
+"Mark Ledwich",
+"Anna Zaitsev"
+],
+"published": "2019-12-24"
+},
+"1908.01718": {
+"title": "Discovery of Bias and Strategic Behavior in Crowdsourced Performance Assessment",
+"authors": [
+"Yifei Huang",
+"Matt Shum",
+"Xi Wu",
+"Jason Zezhong Xiao"
+],
+"published": "2019-08-05"
+},
+"1909.04412": {
+"title": "Cross-X Learning for Fine-Grained Visual Categorization",
+"authors": [
+"Wei Luo",
+"Xitong Yang",
+"Xianjie Mo",
+"Yuheng Lu",
+"Larry S. Davis",
+"Jun Li",
+"Jian Yang",
+"Ser-Nam Lim"
+],
+"published": "2019-09-10"
+},
+"1905.12256": {
+"title": "DDP-GCN: Multi-Graph Convolutional Network for Spatiotemporal Traffic Forecasting",
+"authors": [
+"Kyungeun Lee",
+"Wonjong Rhee"
+],
+"published": "2019-05-29"
+},
+"1904.07850": {
+"title": "Objects as Points",
+"authors": [
+"Xingyi Zhou",
+"Dequan Wang",
+"Philipp Kr\u00e4henb\u00fchl"
+],
+"published": "2019-04-16"
+},
+"1908.07836": {
+"title": "PubLayNet: largest dataset ever for document layout analysis",
+"authors": [
+"Xu Zhong",
+"Jianbin Tang",
+"Antonio Jimeno Yepes"
+],
+"published": "2019-08-16"
+},
+"1910.09155": {
+"title": "Modulo: Drive-by Sensing at City-scale on the Cheap",
+"authors": [
+"Dhruv Agarwal",
+"Srinivasan Iyengar",
+"Manohar Swaminathan"
+],
+"published": "2019-10-21"
+},
+"1910.12840": {
+"title": "Evaluating the Factual Consistency of Abstractive Text Summarization",
+"authors": [
+"Wojciech Kry\u015bci\u0144ski",
+"Bryan McCann",
+"Caiming Xiong",
+"Richard Socher"
+],
+"published": "2019-10-28"
+},
+"1911.01218": {
+"title": "Semi-Supervised Medical Image Segmentation via Learning Consistency under Transformations",
+"authors": [
+"Gerda Bortsova",
+"Florian Dubost",
+"Laurens Hogeweg",
+"Ioannis Katramados",
+"Marleen de Bruijne"
+],
+"published": "2019-11-04"
+},
+"1909.11942": {
+"title": "ALBERT: A Lite BERT for Self-supervised Learning of Language Representations",
+"authors": [
+"Zhenzhong Lan",
+"Mingda Chen",
+"Sebastian Goodman",
+"Kevin Gimpel",
+"Piyush Sharma",
+"Radu Soricut"
+],
+"published": "2019-09-26"
+},
+"1905.11946": {
+"title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+"authors": [
+"Mingxing Tan",
+"Quoc V. Le"
+],
+"published": "2019-05-28"
+},
+"1905.08054": {
+"title": "Deep Learning for Interference Identification: Band, Training SNR, and Sample Selection",
+"authors": [
+"Xiwen Zhang",
+"Tolunay Seyfi",
+"Shengtai Ju",
+"Sharan Ramjee",
+"Aly El Gamal",
+"Yonina C. Eldar"
+],
+"published": "2019-05-16"
+},
+"1910.01442": {
+"title": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+"authors": [
+"Kexin Yi",
+"Chuang Gan",
+"Yunzhu Li",
+"Pushmeet Kohli",
+"Jiajun Wu",
+"Antonio Torralba",
+"Joshua B. Tenenbaum"
+],
+"published": "2019-10-03"
+},
+"1909.08848": {
+"title": "Biometric Face Presentation Attack Detection with Multi-Channel Convolutional Neural Network",
+"authors": [
+"Anjith George",
+"Zohreh Mostaani",
+"David Geissenbuhler",
+"Olegs Nikisins",
+"Andre Anjos",
+"Sebastien Marcel"
+],
+"published": "2019-09-19"
+},
+"1910.06837": {
+"title": "Reliable Federated Learning for Mobile Networks",
+"authors": [
+"Jiawen Kang",
+"Zehui Xiong",
+"Dusit Niyato",
+"Yuze Zou",
+"Yang Zhang",
+"Mohsen Guizani"
+],
+"published": "2019-10-14"
+},
+"1910.09103": {
+"title": "Predicting origin-destination ride-sourcing demand with a spatio-temporal encoder-decoder residual multi-graph convolutional network",
+"authors": [
+"Jintao Ke",
+"Xiaoran Qin",
+"Hai Yang",
+"Zhengfei Zheng",
+"Zheng Zhu",
+"Jieping Ye"
+],
+"published": "2019-10-17"
+},
+"1911.10692": {
+"title": "Mitigate Bias in Face Recognition using Skewness-Aware Reinforcement Learning",
+"authors": [
+"Mei Wang",
+"Weihong Deng"
+],
+"published": "2019-11-25"
+},
+"1910.06278": {
+"title": "Distribution-Aware Coordinate Representation for Human Pose Estimation",
+"authors": [
+"Feng Zhang",
+"Xiatian Zhu",
+"Hanbin Dai",
+"Mao Ye",
+"Ce Zhu"
+],
+"published": "2019-10-14"
+},
+"1911.00359": {
+"title": "CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data",
+"authors": [
+"Guillaume Wenzek",
+"Marie-Anne Lachaux",
+"Alexis Conneau",
+"Vishrav Chaudhary",
+"Francisco Guzm\u00e1n",
+"Armand Joulin",
+"Edouard Grave"
+],
+"published": "2019-11-01"
+},
+"1904.08653": {
+"title": "Fooling automated surveillance cameras: adversarial patches to attack person detection",
+"authors": [
+"Simen Thys",
+"Wiebe Van Ranst",
+"Toon Goedem\u00e9"
+],
+"published": "2019-04-18"
+},
+"1908.06849": {
+"title": "Vehicular Edge Computing and Networking: A Survey",
+"authors": [
+"Lei Liu",
+"Chen Chen",
+"Qingqi Pei",
+"Sabita Maharjan",
+"Yan Zhang"
+],
+"published": "2019-07-25"
+},
+"1907.11692": {
+"title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+"authors": [
+"Yinhan Liu",
+"Myle Ott",
+"Naman Goyal",
+"Jingfei Du",
+"Mandar Joshi",
+"Danqi Chen",
+"Omer Levy",
+"Mike Lewis",
+"Luke Zettlemoyer",
+"Veselin Stoyanov"
+],
+"published": "2019-07-26"
+},
+"1907.10292": {
+"title": "Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?",
+"authors": [
+"Yunus Can Bilge",
+"Nazli Ikizler-Cinbis",
+"Ramazan Gokberk Cinbis"
+],
+"published": "2019-07-24"
+},
+"1909.03051": {
+"title": "On Learning Disentangled Representations for Gait Recognition",
+"authors": [
+"Ziyuan Zhang",
+"Luan Tran",
+"Feng Liu",
+"Xiaoming Liu"
+],
+"published": "2019-09-05"
+},
+"1909.06146": {
+"title": "PubMedQA: A Dataset for Biomedical Research Question Answering",
+"authors": [
+"Qiao Jin",
+"Bhuwan Dhingra",
+"Zhengping Liu",
+"William W. Cohen",
+"Xinghua Lu"
+],
+"published": "2019-09-13"
+},
+"1906.02871": {
+"title": "Graph Embedding based Wireless Link Scheduling with Few Training Samples",
+"authors": [
+"Mengyuan Lee",
+"Guanding Yu",
+"Geoffrey Ye Li"
+],
+"published": "2019-06-07"
+},
+"1912.00873": {
+"title": "Variational Physics-Informed Neural Networks For Solving Partial Differential Equations",
+"authors": [
+"E. Kharazmi",
+"Z. Zhang",
+"G. E. Karniadakis"
+],
+"published": "2019-11-27"
+},
+"2002.01407": {
+"title": "Koopman-based Control of a Soft Continuum Manipulator Under Variable Loading Conditions",
+"authors": [
+"Daniel Bruder",
+"Xun Fu",
+"R. Brent Gillespie",
+"C. David Remy",
+"Ram Vasudevan"
+],
+"published": "2020-02-04"
+},
+"1908.06109": {
+"title": "RIO: 3D Object Instance Re-Localization in Changing Indoor Environments",
+"authors": [
+"Johanna Wald",
+"Armen Avetisyan",
+"Nassir Navab",
+"Federico Tombari",
+"Matthias Nie\u00dfner"
+],
+"published": "2019-08-16"
+},
+"1908.06287": {
+"title": "Scheduling Policies for Federated Learning in Wireless Networks",
+"authors": [
+"Howard H. Yang",
+"Zuozhu Liu",
+"Tony Q. S. Quek",
+"H. Vincent Poor"
+],
+"published": "2019-08-17"
+},
+"1912.06430": {
+"title": "End-to-End Learning of Visual Representations from Uncurated Instructional Videos",
+"authors": [
+"Antoine Miech",
+"Jean-Baptiste Alayrac",
+"Lucas Smaira",
+"Ivan Laptev",
+"Josef Sivic",
+"Andrew Zisserman"
+],
+"published": "2019-12-13"
+},
+"1912.07515": {
+"title": "Learning a Neural Solver for Multiple Object Tracking",
+"authors": [
+"Guillem Bras\u00f3",
+"Laura Leal-Taix\u00e9"
+],
+"published": "2019-12-16"
+},
+"1910.11960": {
+"title": "Data Augmentation for Skin Lesion using Self-Attention based Progressive Generative Adversarial Network",
+"authors": [
+"Ibrahim Saad Ali",
+"Mamdouh Farouk Mohamed",
+"Yousef Bassyouni Mahdy"
+],
+"published": "2019-10-25"
+},
+"1911.00222": {
+"title": "Federated Learning with Differential Privacy: Algorithms and Performance Analysis",
+"authors": [
+"Kang Wei",
+"Jun Li",
+"Ming Ding",
+"Chuan Ma",
+"Howard H. Yang",
+"Farokhi Farhad",
+"Shi Jin",
+"Tony Q. S. Quek",
+"H. Vincent Poor"
+],
+"published": "2019-11-01"
+},
+"1911.00500": {
+"title": "Adversarial Deep Learning for Over-the-Air Spectrum Poisoning Attacks",
+"authors": [
+"Yalin E. Sagduyu",
+"Yi Shi",
+"Tugba Erpek"
+],
+"published": "2019-11-01"
+},
+"1911.07963": {
+"title": "Can You Really Backdoor Federated Learning?",
+"authors": [
+"Ziteng Sun",
+"Peter Kairouz",
+"Ananda Theertha Suresh",
+"H. Brendan McMahan"
+],
+"published": "2019-11-18"
+},
+"2001.08702": {
+"title": "Lipreading using Temporal Convolutional Networks",
+"authors": [
+"Brais Martinez",
+"Pingchuan Ma",
+"Stavros Petridis",
+"Maja Pantic"
+],
+"published": "2020-01-23"
+},
+"1905.02540": {
+"title": "Learning Spatio-Temporal Features with Two-Stream Deep 3D CNNs for Lipreading",
+"authors": [
+"Xinshuo Weng",
+"Kris Kitani"
+],
+"published": "2019-05-04"
+},
+"1905.00080": {
+"title": "AdaNet: A Scalable and Flexible Framework for Automatically Learning Ensembles",
+"authors": [
+"Charles Weill",
+"Javier Gonzalvo",
+"Vitaly Kuznetsov",
+"Scott Yang",
+"Scott Yak",
+"Hanna Mazzawi",
+"Eugen Hotaj",
+"Ghassen Jerfel",
+"Vladimir Macko",
+"Ben Adlam",
+"Mehryar Mohri",
+"Corinna Cortes"
+],
+"published": "2019-04-30"
+},
+"1906.00121": {
+"title": "Graph WaveNet for Deep Spatial-Temporal Graph Modeling",
+"authors": [
+"Zonghan Wu",
+"Shirui Pan",
+"Guodong Long",
+"Jing Jiang",
+"Chengqi Zhang"
+],
+"published": "2019-05-31"
+},
+"1909.12224": {
+"title": "Liquid Warping GAN: A Unified Framework for Human Motion Imitation, Appearance Transfer and Novel View Synthesis",
+"authors": [
+"Wen Liu",
+"Zhixin Piao",
+"Jie Min",
+"Wenhan Luo",
+"Lin Ma",
+"Shenghua Gao"
+],
+"published": "2019-09-26"
+},
+"1910.09139": {
+"title": "DwNet: Dense warp-based network for pose-guided human video generation",
+"authors": [
+"Polina Zablotskaia",
+"Aliaksandr Siarohin",
+"Bo Zhao",
+"Leonid Sigal"
+],
+"published": "2019-10-21"
+},
+"1909.01315": {
+"title": "Deep Graph Library: A Graph-Centric, Highly-Performant Package for Graph Neural Networks",
+"authors": [
+"Minjie Wang",
+"Da Zheng",
+"Zihao Ye",
+"Quan Gan",
+"Mufei Li",
+"Xiang Song",
+"Jinjing Zhou",
+"Chao Ma",
+"Lingfan Yu",
+"Yu Gai",
+"Tianjun Xiao",
+"Tong He",
+"George Karypis",
+"Jinyang Li",
+"Zheng Zhang"
+],
+"published": "2019-09-03"
+},
+"1905.05316": {
+"title": "Wireless Edge Computing with Latency and Reliability Guarantees",
+"authors": [
+"Mohammed S. Elbamby",
+"Cristina Perfecto",
+"Chen-Feng Liu",
+"Jihong Park",
+"Sumudu Samarakoon",
+"Xianfu Chen",
+"Mehdi Bennis"
+],
+"published": "2019-05-13"
+},
+"1908.08705": {
+"title": "AdvHat: Real-world adversarial attack on ArcFace Face ID system",
+"authors": [
+"Stepan Komkov",
+"Aleksandr Petiushko"
+],
+"published": "2019-08-23"
+},
+"2001.07641": {
+"title": "Deceptive AI Explanations: Creation and Detection",
+"authors": [
+"Johannes Schneider",
+"Christian Meske",
+"Michalis Vlachos"
+],
+"published": "2020-01-21"
+},
+"1905.01430": {
+"title": "When Attackers Meet AI: Learning-empowered Attacks in Cooperative Spectrum Sensing",
+"authors": [
+"Zhengping Luo",
+"Shangqing Zhao",
+"Zhuo Lu",
+"Jie Xu",
+"Yalin E. Sagduyu"
+],
+"published": "2019-05-04"
+},
+"1905.13538": {
+"title": "FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents",
+"authors": [
+"Guillaume Jaume",
+"Hazim Kemal Ekenel",
+"Jean-Philippe Thiran"
+],
+"published": "2019-05-27"
+},
+"1907.04809": {
+"title": "Variational Autoencoders and Nonlinear ICA: A Unifying Framework",
+"authors": [
+"Ilyes Khemakhem",
+"Diederik P. Kingma",
+"Ricardo Pio Monti",
+"Aapo Hyv\u00e4rinen"
+],
+"published": "2019-07-10"
+},
+"1906.04138": {
+"title": "Named Entity Recognition on Code-Switched Data: Overview of the CALCS 2018 Shared Task",
+"authors": [
+"Gustavo Aguilar",
+"Fahad AlGhamdi",
+"Victor Soto",
+"Mona Diab",
+"Julia Hirschberg",
+"Thamar Solorio"
+],
+"published": "2019-06-10"
+},
+"1906.06195": {
+"title": "R2D2: Repeatable and Reliable Detector and Descriptor",
+"authors": [
+"Jerome Revaud",
+"Philippe Weinzaepfel",
+"C\u00e9sar De Souza",
+"Noe Pion",
+"Gabriela Csurka",
+"Yohann Cabon",
+"Martin Humenberger"
+],
+"published": "2019-06-14"
+},
+"1906.05572": {
+"title": "Proactive Human-Machine Conversation with Explicit Conversation Goals",
+"authors": [
+"Wenquan Wu",
+"Zhen Guo",
+"Xiangyang Zhou",
+"Hua Wu",
+"Xiyuan Zhang",
+"Rongzhong Lian",
+"Haifeng Wang"
+],
+"published": "2019-06-13"
+},
+"1909.01066": {
+"title": "Language Models as Knowledge Bases?",
+"authors": [
+"Fabio Petroni",
+"Tim Rockt\u00e4schel",
+"Patrick Lewis",
+"Anton Bakhtin",
+"Yuxiang Wu",
+"Alexander H. Miller",
+"Sebastian Riedel"
+],
+"published": "2019-09-03"
+},
+"1908.05913": {
+"title": "Context-Aware Emotion Recognition Networks",
+"authors": [
+"Jiyoung Lee",
+"Seungryong Kim",
+"Sunok Kim",
+"Jungin Park",
+"Kwanghoon Sohn"
+],
+"published": "2019-08-16"
+},
+"1912.07538": {
+"title": "Towards Causal VQA: Revealing and Reducing Spurious Correlations by Invariant and Covariant Semantic Editing",
+"authors": [
+"Vedika Agarwal",
+"Rakshith Shetty",
+"Mario Fritz"
+],
+"published": "2019-12-16"
+},
+"1908.04616": {
+"title": "Revisiting Point Cloud Classification: A New Benchmark Dataset and Classification Model on Real-World Data",
+"authors": [
+"Mikaela Angelina Uy",
+"Quang-Hieu Pham",
+"Binh-Son Hua",
+"Duc Thanh Nguyen",
+"Sai-Kit Yeung"
+],
+"published": "2019-08-13"
+},
+"1910.14648": {
+"title": "Age-Based Scheduling Policy for Federated Learning in Mobile Edge Networks",
+"authors": [
+"Howard H. Yang",
+"Ahmed Arafa",
+"Tony Q. S. Quek",
+"H. Vincent Poor"
+],
+"published": "2019-10-31"
+},
+"2001.01046": {
+"title": "Adversarial-Learned Loss for Domain Adaptation",
+"authors": [
+"Minghao Chen",
+"Shuai Zhao",
+"Haifeng Liu",
+"Deng Cai"
+],
+"published": "2020-01-04"
+},
+"1909.05088": {
+"title": "Getting Gender Right in Neural Machine Translation",
+"authors": [
+"Eva Vanmassenhove",
+"Christian Hardmeier",
+"Andy Way"
+],
+"published": "2019-09-11"
+},
+"1906.09529": {
+"title": "Learning Activation Functions: A new paradigm for understanding Neural Networks",
+"authors": [
+"Mohit Goyal",
+"Rajan Goyal",
+"Brejesh Lall"
+],
+"published": "2019-06-23"
+},
+"2007.02210": {
+"title": "A Case for Lifetime Reliability-Aware Neuromorphic Computing",
+"authors": [
+"Shihao Song",
+"Anup Das"
+],
+"published": "2020-07-04"
+},
+"2010.13058": {
+"title": "Adaptive Federated Learning and Digital Twin for Industrial Internet of Things",
+"authors": [
+"Wen Sun",
+"Shiyu Lei",
+"Lu Wang",
+"Zhiqiang Liu",
+"Yan Zhang"
+],
+"published": "2020-10-25"
+},
+"2010.12472": {
+"title": "HateBERT: Retraining BERT for Abusive Language Detection in English",
+"authors": [
+"Tommaso Caselli",
+"Valerio Basile",
+"Jelena Mitrovi\u0107",
+"Michael Granitzer"
+],
+"published": "2020-10-23"
+},
+"2007.01434": {
+"title": "In Search of Lost Domain Generalization",
+"authors": [
+"Ishaan Gulrajani",
+"David Lopez-Paz"
+],
+"published": "2020-07-02"
+},
+"2002.06353": {
+"title": "UniVL: A Unified Video and Language Pre-Training Model for Multimodal Understanding and Generation",
+"authors": [
+"Huaishao Luo",
+"Lei Ji",
+"Botian Shi",
+"Haoyang Huang",
+"Nan Duan",
+"Tianrui Li",
+"Jason Li",
+"Taroon Bharti",
+"Ming Zhou"
+],
+"published": "2020-02-15"
+},
+"2010.13387": {
+"title": "Check Mate: Prioritizing User Generated Multi-Media Content for Fact-Checking",
+"authors": [
+"Tarunima Prabhakar",
+"Anushree Gupta",
+"Kruttika Nadig",
+"Denny George"
+],
+"published": "2020-10-26"
+},
+"2009.03015": {
+"title": "Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+"authors": [
+"Sahar Abdelnabi",
+"Mario Fritz"
+],
+"published": "2020-09-07"
+},
+"2005.11735": {
+"title": "Robust Spatial-spread Deep Neural Image Watermarking",
+"authors": [
+"Marcin Plata",
+"Piotr Syga"
+],
+"published": "2020-05-24"
+},
+"2003.10849": {
+"title": "Automatic Detection of Coronavirus Disease (COVID-19) Using X-ray Images and Deep Convolutional Neural Networks",
+"authors": [
+"Ali Narin",
+"Ceren Kaya",
+"Ziynet Pamuk"
+],
+"published": "2020-03-24"
+},
+"2007.12626": {
+"title": "SummEval: Re-evaluating Summarization Evaluation",
+"authors": [
+"Alexander R. Fabbri",
+"Wojciech Kry\u015bci\u0144ski",
+"Bryan McCann",
+"Caiming Xiong",
+"Richard Socher",
+"Dragomir Radev"
+],
+"published": "2020-07-24"
+},
+"2004.05150": {
+"title": "Longformer: The Long-Document Transformer",
+"authors": [
+"Iz Beltagy",
+"Matthew E. Peters",
+"Arman Cohan"
+],
+"published": "2020-04-10"
+},
+"2003.11617": {
+"title": "Covid-19: Automatic detection from X-Ray images utilizing Transfer Learning with Convolutional Neural Networks",
+"authors": [
+"Ioannis D. Apostolopoulos",
+"Tzani Bessiana"
+],
+"published": "2020-03-25"
+},
+"2005.00031": {
+"title": "Unsupervised Lesion Detection via Image Restoration with a Normative Prior",
+"authors": [
+"Xiaoran Chen",
+"Suhang You",
+"Kerem Can Tezcan",
+"Ender Konukoglu"
+],
+"published": "2020-04-30"
+},
+"2004.14065": {
+"title": "Automatically Identifying Gender Issues in Machine Translation using Perturbations",
+"authors": [
+"Hila Gonen",
+"Kellie Webster"
+],
+"published": "2020-04-29"
+},
+"2006.06202": {
+"title": "A Monolingual Approach to Contextualized Word Embeddings for Mid-Resource Languages",
+"authors": [
+"Pedro Javier Ortiz Su\u00e1rez",
+"Laurent Romary",
+"Beno\u00eet Sagot"
+],
+"published": "2020-06-11"
+},
+"2004.04100": {
+"title": "KdConv: A Chinese Multi-domain Dialogue Dataset Towards Multi-turn Knowledge-driven Conversation",
+"authors": [
+"Hao Zhou",
+"Chujie Zheng",
+"Kaili Huang",
+"Minlie Huang",
+"Xiaoyan Zhu"
+],
+"published": "2020-04-08"
+},
+"2008.11359": {
+"title": "FeatGraph: A Flexible and Efficient Backend for Graph Neural Network Systems",
+"authors": [
+"Yuwei Hu",
+"Zihao Ye",
+"Minjie Wang",
+"Jiali Yu",
+"Da Zheng",
+"Mu Li",
+"Zheng Zhang",
+"Zhiru Zhang",
+"Yida Wang"
+],
+"published": "2020-08-26"
+},
+"2009.00784": {
+"title": "CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object Detection",
+"authors": [
+"Su Pang",
+"Daniel Morris",
+"Hayder Radha"
+],
+"published": "2020-09-02"
+},
+"2009.08018": {
+"title": "Multi-modal Summarization for Video-containing Documents",
+"authors": [
+"Xiyan Fu",
+"Jun Wang",
+"Zhenglu Yang"
+],
+"published": "2020-09-17"
+},
+"2006.14576": {
+"title": "Over-the-Air Membership Inference Attacks as Privacy Threats for Deep Learning-based Wireless Signal Classifiers",
+"authors": [
+"Yi Shi",
+"Kemal Davaslioglu",
+"Yalin E. Sagduyu"
+],
+"published": "2020-06-25"
+},
+"2002.08886": {
+"title": "Spatio-Temporal Coverage Enhancement in Drive-By Sensing Through Utility-Aware Mobile Agent Selection",
+"authors": [
+"Navid Hashemi Tonekaboni",
+"Lakshmish Ramaswamy",
+"Deepak Mishra",
+"Sorush Omidvar"
+],
+"published": "2020-02-14"
+},
+"2004.01179": {
+"title": "Single-Image HDR Reconstruction by Learning to Reverse the Camera Pipeline",
+"authors": [
+"Yu-Lun Liu",
+"Wei-Sheng Lai",
+"Yu-Sheng Chen",
+"Yi-Lung Kao",
+"Ming-Hsuan Yang",
+"Yung-Yu Chuang",
+"Jia-Bin Huang"
+],
+"published": "2020-04-02"
+},
+"2002.04025": {
+"title": "Can Graph Neural Networks Count Substructures?",
+"authors": [
+"Zhengdao Chen",
+"Lei Chen",
+"Soledad Villar",
+"Joan Bruna"
+],
+"published": "2020-02-10"
+},
+"2005.01431": {
+"title": "Correlating Edge, Pose with Parsing",
+"authors": [
+"Ziwei Zhang",
+"Chi Su",
+"Liang Zheng",
+"Xiaodong Xie"
+],
+"published": "2020-05-04"
+},
+"2004.10998": {
+"title": "Cross-ethnicity Face Anti-spoofing Recognition Challenge: A Review",
+"authors": [
+"Ajian Liu",
+"Xuan Li",
+"Jun Wan",
+"Sergio Escalera",
+"Hugo Jair Escalante",
+"Meysam Madadi",
+"Yi Jin",
+"Zhuoyuan Wu",
+"Xiaogang Yu",
+"Zichang Tan",
+"Qi Yuan",
+"Ruikun Yang",
+"Benjia Zhou",
+"Guodong Guo",
+"Stan Z. Li"
+],
+"published": "2020-04-23"
+},
+"2005.00687": {
+"title": "Open Graph Benchmark: Datasets for Machine Learning on Graphs",
+"authors": [
+"Weihua Hu",
+"Matthias Fey",
+"Marinka Zitnik",
+"Yuxiao Dong",
+"Hongyu Ren",
+"Bowen Liu",
+"Michele Catasta",
+"Jure Leskovec"
+],
+"published": "2020-05-02"
+},
+"2010.11784": {
+"title": "Self-Alignment Pretraining for Biomedical Entity Representations",
+"authors": [
+"Fangyu Liu",
+"Ehsan Shareghi",
+"Zaiqiao Meng",
+"Marco Basaldella",
+"Nigel Collier"
+],
+"published": "2020-10-22"
+},
+"2010.09076": {
+"title": "RADIATE: A Radar Dataset for Automotive Perception in Bad Weather",
+"authors": [
+"Marcel Sheeny",
+"Emanuele De Pellegrin",
+"Saptarshi Mukherjee",
+"Alireza Ahrabian",
+"Sen Wang",
+"Andrew Wallace"
+],
+"published": "2020-10-18"
+},
+"2010.02609": {
+"title": "Position-Aware Tagging for Aspect Sentiment Triplet Extraction",
+"authors": [
+"Lu Xu",
+"Hao Li",
+"Wei Lu",
+"Lidong Bing"
+],
+"published": "2020-10-06"
+},
+"2003.05037": {
+"title": "Rapid AI Development Cycle for the Coronavirus (COVID-19) Pandemic: Initial Results for Automated Detection & Patient Monitoring using Deep Learning CT Image Analysis",
+"authors": [
+"Ophir Gozes",
+"Maayan Frid-Adar",
+"Hayit Greenspan",
+"Patrick D. Browning",
+"Huangqi Zhang",
+"Wenbin Ji",
+"Adam Bernheim",
+"Eliot Siegel"
+],
+"published": "2020-03-10"
+},
+"2009.12672": {
+"title": "Reliability-Performance Trade-offs in Neuromorphic Computing",
+"authors": [
+"Twisha Titirsha",
+"Anup Das"
+],
+"published": "2020-09-26"
+},
+"2009.13081": {
+"title": "What Disease does this Patient Have? A Large-scale Open Domain Question Answering Dataset from Medical Exams",
+"authors": [
+"Di Jin",
+"Eileen Pan",
+"Nassim Oufattole",
+"Wei-Hung Weng",
+"Hanyi Fang",
+"Peter Szolovits"
+],
+"published": "2020-09-28"
+},
+"2010.09926": {
+"title": "Explainable Automated Fact-Checking for Public Health Claims",
+"authors": [
+"Neema Kotonya",
+"Francesca Toni"
+],
+"published": "2020-10-19"
+},
+"2002.02400": {
+"title": "Over-the-Air Adversarial Attacks on Deep Learning Based Modulation Classifier over Wireless Channels",
+"authors": [
+"Brian Kim",
+"Yalin E. Sagduyu",
+"Kemal Davaslioglu",
+"Tugba Erpek",
+"Sennur Ulukus"
+],
+"published": "2020-02-05"
+},
+"2002.03665": {
+"title": "AnomalyDAE: Dual autoencoder for anomaly detection on attributed networks",
+"authors": [
+"Haoyi Fan",
+"Fengbin Zhang",
+"Zuoyong Li"
+],
+"published": "2020-02-10"
+},
+"2004.14974": {
+"title": "Fact or Fiction: Verifying Scientific Claims",
+"authors": [
+"David Wadden",
+"Shanchuan Lin",
+"Kyle Lo",
+"Lucy Lu Wang",
+"Madeleine van Zuylen",
+"Arman Cohan",
+"Hannaneh Hajishirzi"
+],
+"published": "2020-04-30"
+},
+"2003.10275": {
+"title": "Cross-domain Object Detection through Coarse-to-Fine Feature Adaptation",
+"authors": [
+"Yangtao Zheng",
+"Di Huang",
+"Songtao Liu",
+"Yunhong Wang"
+],
+"published": "2020-03-23"
+},
+"2004.10934": {
+"title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+"authors": [
+"Alexey Bochkovskiy",
+"Chien-Yao Wang",
+"Hong-Yuan Mark Liao"
+],
+"published": "2020-04-23"
+},
+"2004.03548": {
+"title": "Temporal Pyramid Network for Action Recognition",
+"authors": [
+"Ceyuan Yang",
+"Yinghao Xu",
+"Jianping Shi",
+"Bo Dai",
+"Bolei Zhou"
+],
+"published": "2020-04-07"
+},
+"2006.05731": {
+"title": "On the Origin of the Gamma-Ray Emission toward SNR CTB 37A with $Fermi$-LAT",
+"authors": [
+"Soheila Abdollahi",
+"Jean ballet",
+"Yasushi Fukazawa",
+"Hideaki Katagiri",
+"Benjamin Condon"
+],
+"published": "2020-06-10"
+},
+"2006.03921": {
+"title": "Robust watermarking with double detector-discriminator approach",
+"authors": [
+"Marcin Plata",
+"Piotr Syga"
+],
+"published": "2020-06-06"
+},
+"2010.10391": {
+"title": "UmlsBERT: Clinical Domain Knowledge Augmentation of Contextual Embeddings Using the Unified Medical Language System Metathesaurus",
+"authors": [
+"George Michalopoulos",
+"Yuanxin Wang",
+"Hussam Kaka",
+"Helen Chen",
+"Alexander Wong"
+],
+"published": "2020-10-20"
+},
+"2010.04159": {
+"title": "Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+"authors": [
+"Xizhou Zhu",
+"Weijie Su",
+"Lewei Lu",
+"Bin Li",
+"Xiaogang Wang",
+"Jifeng Dai"
+],
+"published": "2020-10-08"
+},
+"2003.00982": {
+"title": "Benchmarking Graph Neural Networks",
+"authors": [
+"Vijay Prakash Dwivedi",
+"Chaitanya K. Joshi",
+"Anh Tuan Luu",
+"Thomas Laurent",
+"Yoshua Bengio",
+"Xavier Bresson"
+],
+"published": "2020-03-02"
+},
+"2005.13699": {
+"title": "HAWC J2227+610 and its association with G106.3+2.7, a new potential Galactic PeVatron",
+"authors": [
+"A. Albert",
+"R. Alfaro",
+"C. Alvarez",
+"J. R. Angeles Camacho",
+"J. C. Arteaga-Vel\u00e1zquez",
+"K. P. Arunbabu",
+"D. Avila Rojas",
+"H. A. Ayala Solares",
+"V. Baghmanyan",
+"E. Belmont-Moreno",
+"S. Y. BenZvi",
+"C. Brisbois",
+"K. S. Caballero-Mora",
+"T. Capistr\u00e1n",
+"A. Carrami\u00f1ana",
+"S. Casanova",
+"U. Cotti",
+"J. Cotzomi",
+"S. Couti\u00f1o de Le\u00f3n",
+"E. De la Fuente",
+"L. Diaz-Cruz",
+"B. L. Dingus",
+"M. A. DuVernois",
+"J. C. D\u00edaz-V\u00e9lez",
+"R. W. Ellsworth",
+"K. Engel",
+"C. Espinoza",
+"K. L. Fan",
+"K. Fang",
+"M. Fern\u00e1ndez Alonso",
+"H. Fleischhack",
+"N. Fraija",
+"A. Galv\u00e1n-G\u00e1mez",
+"D. Garcia",
+"J. A. Garc\u00eda-Gonz\u00e1lez",
+"F. Garfias",
+"G. Giacinti",
+"M. M. Gonz\u00e1lez",
+"J. A. Goodman",
+"J. P. Harding",
+"S. Hernandez",
+"J. Hinton",
+"B. Hona",
+"D. Huang",
+"F. Hueyotl-Zahuantitla",
+"P. H\u00fcntemeyer",
+"A. Iriarte",
+"A. Jardin-Blicq",
+"V. Joshi",
+"W. H. Lee",
+"H. Le\u00f3n Vargas",
+"J. T. Linnemann",
+"A. L. Longinotti",
+"G. Luis-Raya",
+"J. Lundeen",
+"K. Malone",
+"S. S. Marinelli",
+"O. Martinez",
+"I. Martinez-Castellanos",
+"J. Mart\u00ednez-Castro",
+"J. A. Matthews",
+"P. Miranda-Romagnoli",
+"J. A. Morales-Soto",
+"E. Moreno",
+"M. Mostaf\u00e1",
+"A. Nayerhoda",
+"L. Nellen",
+"M. Newbold",
+"M. U. Nisa",
+"R. Noriega-Papaqui",
+"N. Omodei",
+"A. Peisker",
+"Y. P\u00e9rez Araujo",
+"E. G. P\u00e9rez-P\u00e9rez",
+"C. D. Rho",
+"D. Rosa-Gonz\u00e1lez",
+"E. Ruiz-Velasco",
+"H. Salazar",
+"F. Salesa Greus",
+"A. Sandoval",
+"M. Schneider",
+"H. Schoorlemmer",
+"J. Serna Franco",
+"G. Sinnis",
+"A. J. Smith",
+"R. W. Springer",
+"P. Surajbali",
+"E. Tabachnick",
+"M. Tanner",
+"O. Tibolla",
+"K. Tollefson",
+"I. Torres",
+"R. Torres-Escobedo",
+"F. Ure\u00f1a-Mena",
+"L. Villase\u00f1or",
+"T. Weisgarber",
+"A. Zepeda",
+"H. Zhou",
+"C. de Le\u00f3n",
+"J. D. \u00c1lvarez"
+],
+"published": "2020-05-27"
+},
+"2002.12275": {
+"title": "Subjective Quality Assessment for YouTube UGC Dataset",
+"authors": [
+"Joong Gon Yim",
+"Yilin Wang",
+"Neil Birkbeck",
+"Balu Adsumilli"
+],
+"published": "2020-02-27"
+},
+"2003.07599": {
+"title": "Time-Weighted Coverage of Integrated Aerial and Ground Networks for Post-Disaster Communications",
+"authors": [
+"Xiaoli Xu",
+"Yong Zeng"
+],
+"published": "2020-03-17"
+},
+"2005.09784": {
+"title": "Images and Misinformation in Political Groups: Evidence from WhatsApp in India",
+"authors": [
+"Kiran Garimella",
+"Dean Eckles"
+],
+"published": "2020-05-19"
+},
+"2006.02587": {
+"title": "XGNN: Towards Model-Level Explanations of Graph Neural Networks",
+"authors": [
+"Hao Yuan",
+"Jiliang Tang",
+"Xia Hu",
+"Shuiwang Ji"
+],
+"published": "2020-06-03"
+},
+"2010.04041": {
+"title": "Catch Me if I Can: Detecting Strategic Behaviour in Peer Assessment",
+"authors": [
+"Ivan Stelmakh",
+"Nihar B. Shah",
+"Aarti Singh"
+],
+"published": "2020-10-08"
+},
+"2010.05406": {
+"title": "VMSMO: Learning to Generate Multimodal Summary for Video-based News Articles",
+"authors": [
+"Mingzhe Li",
+"Xiuying Chen",
+"Shen Gao",
+"Zhangming Chan",
+"Dongyan Zhao",
+"Rui Yan"
+],
+"published": "2020-10-12"
+},
+"2008.04859": {
+"title": "BREEDS: Benchmarks for Subpopulation Shift",
+"authors": [
+"Shibani Santurkar",
+"Dimitris Tsipras",
+"Aleksander Madry"
+],
+"published": "2020-08-11"
+},
+"2007.11457": {
+"title": "Learning One Class Representations for Face Presentation Attack Detection using Multi-channel Convolutional Neural Networks",
+"authors": [
+"Anjith George",
+"Sebastien Marcel"
+],
+"published": "2020-07-22"
+},
+"2011.01538": {
+"title": "Penetrating RF Fingerprinting-based Authentication with a Generative Adversarial Attack",
+"authors": [
+"Samurdhi Karunaratne",
+"Enes Krijestorac",
+"Danijela Cabric"
+],
+"published": "2020-11-03"
+},
+"2010.00400": {
+"title": "DeepFakesON-Phys: DeepFakes Detection based on Heart Rate Estimation",
+"authors": [
+"Javier Hernandez-Ortega",
+"Ruben Tolosana",
+"Julian Fierrez",
+"Aythami Morales"
+],
+"published": "2020-10-01"
+},
+"2007.08432": {
+"title": "Data Poisoning Attacks Against Federated Learning Systems",
+"authors": [
+"Vale Tolpegin",
+"Stacey Truex",
+"Mehmet Emre Gursoy",
+"Ling Liu"
+],
+"published": "2020-07-16"
+},
+"2006.08063": {
+"title": "Gradient Estimation with Stochastic Softmax Tricks",
+"authors": [
+"Max B. Paulus",
+"Dami Choi",
+"Daniel Tarlow",
+"Andreas Krause",
+"Chris J. Maddison"
+],
+"published": "2020-06-15"
+},
+"2004.05718": {
+"title": "Principal Neighbourhood Aggregation for Graph Nets",
+"authors": [
+"Gabriele Corso",
+"Luca Cavalleri",
+"Dominique Beaini",
+"Pietro Li\u00f2",
+"Petar Veli\u010dkovi\u0107"
+],
+"published": "2020-04-12"
+},
+"2010.14925": {
+"title": "MedMNIST Classification Decathlon: A Lightweight AutoML Benchmark for Medical Image Analysis",
+"authors": [
+"Jiancheng Yang",
+"Rui Shi",
+"Bingbing Ni"
+],
+"published": "2020-10-28"
+},
+"2006.16628": {
+"title": "Beamspace Channel Estimation for Wideband Millimeter-Wave MIMO: A Model-Driven Unsupervised Learning Approach",
+"authors": [
+"Hengtao He",
+"Rui Wang",
+"Weijie Jin",
+"Shi Jin",
+"Chao-Kai Wen",
+"Geoffrey Ye Li"
+],
+"published": "2020-06-30"
+},
+"2011.02167": {
+"title": "BaFFLe: Backdoor detection via Feedback-based Federated Learning",
+"authors": [
+"Sebastien Andreina",
+"Giorgia Azzurra Marson",
+"Helen M\u00f6llering",
+"Ghassan Karame"
+],
+"published": "2020-11-04"
+},
+"2003.06534": {
+"title": "Towards Causality-Aware Inferring: A Sequential Discriminative Approach for Medical Diagnosis",
+"authors": [
+"Junfan Lin",
+"Keze Wang",
+"Ziliang Chen",
+"Xiaodan Liang",
+"Liang Lin"
+],
+"published": "2020-03-14"
+},
+"2010.09435": {
+"title": "An Introduction to Electrocatalyst Design using Machine Learning for Renewable Energy Storage",
+"authors": [
+"C. Lawrence Zitnick",
+"Lowik Chanussot",
+"Abhishek Das",
+"Siddharth Goyal",
+"Javier Heras-Domingo",
+"Caleb Ho",
+"Weihua Hu",
+"Thibaut Lavril",
+"Aini Palizhati",
+"Morgane Riviere",
+"Muhammed Shuaibi",
+"Anuroop Sriram",
+"Kevin Tran",
+"Brandon Wood",
+"Junwoong Yoon",
+"Devi Parikh",
+"Zachary Ulissi"
+],
+"published": "2020-10-14"
+},
+"2009.12000": {
+"title": "SeQUeNCe: A Customizable Discrete-Event Simulator of Quantum Networks",
+"authors": [
+"Xiaoliang Wu",
+"Alexander Kolar",
+"Joaquin Chung",
+"Dong Jin",
+"Tian Zhong",
+"Rajkumar Kettimuthu",
+"Martin Suchara"
+],
+"published": "2020-09-25"
+},
+"2010.03093": {
+"title": "WikiLingua: A New Benchmark Dataset for Cross-Lingual Abstractive Summarization",
+"authors": [
+"Faisal Ladhak",
+"Esin Durmus",
+"Claire Cardie",
+"Kathleen McKeown"
+],
+"published": "2020-10-07"
+},
+"2011.00597": {
+"title": "COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning",
+"authors": [
+"Simon Ging",
+"Mohammadreza Zolfaghari",
+"Hamed Pirsiavash",
+"Thomas Brox"
+],
+"published": "2020-11-01"
+},
+"2009.05240": {
+"title": "Graph Neural Network based Service Function Chaining for Automatic Network Control",
+"authors": [
+"DongNyeong Heo",
+"Stanislav Lange",
+"Hee-Gon Kim",
+"Heeyoul Choi"
+],
+"published": "2020-09-11"
+},
+"2009.07964": {
+"title": "Tasty Burgers, Soggy Fries: Probing Aspect Robustness in Aspect-Based Sentiment Analysis",
+"authors": [
+"Xiaoyu Xing",
+"Zhijing Jin",
+"Di Jin",
+"Bingning Wang",
+"Qi Zhang",
+"Xuanjing Huang"
+],
+"published": "2020-09-16"
+},
+"2005.00661": {
+"title": "On Faithfulness and Factuality in Abstractive Summarization",
+"authors": [
+"Joshua Maynez",
+"Shashi Narayan",
+"Bernd Bohnet",
+"Ryan McDonald"
+],
+"published": "2020-05-02"
+},
+"2002.05262": {
+"title": "HAN-ECG: An Interpretable Atrial Fibrillation Detection Model Using Hierarchical Attention Networks",
+"authors": [
+"Sajad Mousavi",
+"Fatemeh Afghah",
+"U. Rajendra Acharya"
+],
+"published": "2020-02-12"
+},
+"2003.12012": {
+"title": "TRACER: A Framework for Facilitating Accurate and Interpretable Analytics for High Stakes Applications",
+"authors": [
+"Kaiping Zheng",
+"Shaofeng Cai",
+"Horng Ruey Chua",
+"Wei Wang",
+"Kee Yuan Ngiam",
+"Beng Chin Ooi"
+],
+"published": "2020-03-24"
+},
+"2003.07820": {
+"title": "Overview of the TREC 2019 deep learning track",
+"authors": [
+"Nick Craswell",
+"Bhaskar Mitra",
+"Emine Yilmaz",
+"Daniel Campos",
+"Ellen M. Voorhees"
+],
+"published": "2020-03-17"
+},
+"2003.11055": {
+"title": "COVIDX-Net: A Framework of Deep Learning Classifiers to Diagnose COVID-19 in X-Ray Images",
+"authors": [
+"Ezz El-Din Hemdan",
+"Marwa A. Shouman",
+"Mohamed Esmail Karar"
+],
+"published": "2020-03-24"
+},
+"2007.13559": {
+"title": "MADGAN: unsupervised Medical Anomaly Detection GAN using multiple adjacent brain MRI slice reconstruction",
+"authors": [
+"Changhee Han",
+"Leonardo Rundo",
+"Kohei Murao",
+"Tomoyuki Noguchi",
+"Yuki Shimahara",
+"Zoltan Adam Milacski",
+"Saori Koshino",
+"Evis Sala",
+"Hideki Nakayama",
+"Shinichi Satoh"
+],
+"published": "2020-07-24"
+},
+"2010.01179": {
+"title": "The Surprising Power of Graph Neural Networks with Random Node Initialization",
+"authors": [
+"Ralph Abboud",
+"\u0130smail \u0130lkan Ceylan",
+"Martin Grohe",
+"Thomas Lukasiewicz"
+],
+"published": "2020-10-02"
+},
+"2010.11929": {
+"title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+"authors": [
+"Alexey Dosovitskiy",
+"Lucas Beyer",
+"Alexander Kolesnikov",
+"Dirk Weissenborn",
+"Xiaohua Zhai",
+"Thomas Unterthiner",
+"Mostafa Dehghani",
+"Matthias Minderer",
+"Georg Heigold",
+"Sylvain Gelly",
+"Jakob Uszkoreit",
+"Neil Houlsby"
+],
+"published": "2020-10-22"
+},
+"2003.06397": {
+"title": "QuNetSim: A Software Framework for Quantum Networks",
+"authors": [
+"Stephen DiAdamo",
+"Janis N\u00f6tzel",
+"Benjamin Zanger",
+"Mehmet Mert Be\u015fe"
+],
+"published": "2020-03-13"
+},
+"2010.06100": {
+"title": "Invariant Representation Learning for Infant Pose Estimation with Small Data",
+"authors": [
+"Xiaofei Huang",
+"Nihang Fu",
+"Shuangjun Liu",
+"Sarah Ostadabbas"
+],
+"published": "2020-10-13"
+},
+"2006.13256": {
+"title": "Rescaling Egocentric Vision",
+"authors": [
+"Dima Damen",
+"Hazel Doughty",
+"Giovanni Maria Farinella",
+"Antonino Furnari",
+"Evangelos Kazakos",
+"Jian Ma",
+"Davide Moltisanti",
+"Jonathan Munro",
+"Toby Perrett",
+"Will Price",
+"Michael Wray"
+],
+"published": "2020-06-23"
+},
+"2004.06165": {
+"title": "Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks",
+"authors": [
+"Xiujun Li",
+"Xi Yin",
+"Chunyuan Li",
+"Pengchuan Zhang",
+"Xiaowei Hu",
+"Lei Zhang",
+"Lijuan Wang",
+"Houdong Hu",
+"Li Dong",
+"Furu Wei",
+"Yejin Choi",
+"Jianfeng Gao"
+],
+"published": "2020-04-13"
+},
+"2104.01027": {
+"title": "Robust wav2vec 2.0: Analyzing Domain Shift in Self-Supervised Pre-Training",
+"authors": [
+"Wei-Ning Hsu",
+"Anuroop Sriram",
+"Alexei Baevski",
+"Tatiana Likhomanenko",
+"Qiantong Xu",
+"Vineel Pratap",
+"Jacob Kahn",
+"Ann Lee",
+"Ronan Collobert",
+"Gabriel Synnaeve",
+"Michael Auli"
+],
+"published": "2021-04-02"
+},
+"2011.13544": {
+"title": "Patch-VQ: 'Patching Up' the Video Quality Problem",
+"authors": [
+"Zhenqiang Ying",
+"Maniratnam Mandal",
+"Deepti Ghadiyaram",
+"Alan Bovik"
+],
+"published": "2020-11-27"
+},
+"2012.02160": {
+"title": "Channel Effects on Surrogate Models of Adversarial Attacks against Wireless Signal Classifiers",
+"authors": [
+"Brian Kim",
+"Yalin E. Sagduyu",
+"Tugba Erpek",
+"Kemal Davaslioglu",
+"Sennur Ulukus"
+],
+"published": "2020-12-03"
+},
+"2012.04035": {
+"title": "ATOM3D: Tasks On Molecules in Three Dimensions",
+"authors": [
+"Raphael J. L. Townshend",
+"Martin V\u00f6gele",
+"Patricia Suriana",
+"Alexander Derry",
+"Alexander Powers",
+"Yianni Laloudakis",
+"Sidhika Balachandar",
+"Bowen Jing",
+"Brandon Anderson",
+"Stephan Eismann",
+"Risi Kondor",
+"Russ B. Altman",
+"Ron O. Dror"
+],
+"published": "2020-12-07"
+},
+"2105.08276": {
+"title": "NExT-QA:Next Phase of Question-Answering to Explaining Temporal Actions",
+"authors": [
+"Junbin Xiao",
+"Xindi Shang",
+"Angela Yao",
+"Tat-Seng Chua"
+],
+"published": "2021-05-18"
+},
+"2102.09094": {
+"title": "Quiz-Style Question Generation for News Stories",
+"authors": [
+"Adam D. Lelkes",
+"Vinh Q. Tran",
+"Cong Yu"
+],
+"published": "2021-02-18"
+},
+"2104.06643": {
+"title": "Generative Causal Explanations for Graph Neural Networks",
+"authors": [
+"Wanyu Lin",
+"Hao Lan",
+"Baochun Li"
+],
+"published": "2021-04-14"
+},
+"2103.15538": {
+"title": "SUTD-TrafficQA: A Question Answering Benchmark and an Efficient Network for Video Reasoning over Traffic Events",
+"authors": [
+"Li Xu",
+"He Huang",
+"Jun Liu"
+],
+"published": "2021-03-29"
+},
+"2102.00719": {
+"title": "Video Transformer Network",
+"authors": [
+"Daniel Neimark",
+"Omri Bar",
+"Maya Zohar",
+"Dotan Asselmann"
+],
+"published": "2021-02-01"
+},
+"2011.07939": {
+"title": "Modeling, Reduction, and Control of a Helically Actuated Inertial Soft Robotic Arm via the Koopman Operator",
+"authors": [
+"David A. Haggerty",
+"Michael J. Banks",
+"Patrick C. Curtis",
+"Igor Mezi\u0107",
+"Elliot W. Hawkes"
+],
+"published": "2020-11-16"
+},
+"2012.08080": {
+"title": "Coupled Layer-wise Graph Convolution for Transportation Demand Prediction",
+"authors": [
+"Junchen Ye",
+"Leilei Sun",
+"Bowen Du",
+"Yanjie Fu",
+"Hui Xiong"
+],
+"published": "2020-12-15"
+},
+"2104.11747": {
+"title": "Learnable Online Graph Representations for 3D Multi-Object Tracking",
+"authors": [
+"Jan-Nico Zaech",
+"Dengxin Dai",
+"Alexander Liniger",
+"Martin Danelljan",
+"Luc Van Gool"
+],
+"published": "2021-04-23"
+},
+"2106.06947": {
+"title": "Graph Neural Network-Based Anomaly Detection in Multivariate Time Series",
+"authors": [
+"Ailin Deng",
+"Bryan Hooi"
+],
+"published": "2021-06-13"
+},
+"2108.04602": {
+"title": "Joint Multi-Object Detection and Tracking with Camera-LiDAR Fusion for Autonomous Driving",
+"authors": [
+"Kemiao Huang",
+"Qi Hao"
+],
+"published": "2021-08-10"
+},
+"2109.09209": {
+"title": "CLIFF: Contrastive Learning for Improving Faithfulness and Factuality in Abstractive Summarization",
+"authors": [
+"Shuyang Cao",
+"Lu Wang"
+],
+"published": "2021-09-19"
+},
+"2103.16178": {
+"title": "Learnable Graph Matching: Incorporating Graph Partitioning with Deep Feature Learning for Multiple Object Tracking",
+"authors": [
+"Jiawei He",
+"Zehao Huang",
+"Naiyan Wang",
+"Zhaoxiang Zhang"
+],
+"published": "2021-03-30"
+},
+"2104.13346": {
+"title": "Understanding Factuality in Abstractive Summarization with FRANK: A Benchmark for Factuality Metrics",
+"authors": [
+"Artidoro Pagnoni",
+"Vidhisha Balachandran",
+"Yulia Tsvetkov"
+],
+"published": "2021-04-27"
+},
+"2103.07889": {
+"title": "Learning a Proposal Classifier for Multiple Object Tracking",
+"authors": [
+"Peng Dai",
+"Renliang Weng",
+"Wongun Choi",
+"Changshui Zhang",
+"Zhangping He",
+"Wei Ding"
+],
+"published": "2021-03-14"
+},
+"2104.13756": {
+"title": "Distributional Gaussian Process Layers for Outlier Detection in Image Segmentation",
+"authors": [
+"Sebastian G. Popescu",
+"David J. Sharp",
+"James H. Cole",
+"Konstantinos Kamnitsas",
+"Ben Glocker"
+],
+"published": "2021-04-28"
+},
+"2012.10047": {
+"title": "On the eigenvector bias of Fourier feature networks: From regression to solving multi-scale PDEs with physics-informed neural networks",
+"authors": [
+"Sifan Wang",
+"Hanwen Wang",
+"Paris Perdikaris"
+],
+"published": "2020-12-18"
+},
+"2105.15203": {
+"title": "SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers",
+"authors": [
+"Enze Xie",
+"Wenhai Wang",
+"Zhiding Yu",
+"Anima Anandkumar",
+"Jose M. Alvarez",
+"Ping Luo"
+],
+"published": "2021-05-31"
+},
+"2106.00245": {
+"title": "Adversarial VQA: A New Benchmark for Evaluating the Robustness of VQA Models",
+"authors": [
+"Linjie Li",
+"Jie Lei",
+"Zhe Gan",
+"Jingjing Liu"
+],
+"published": "2021-06-01"
+},
+"2106.04319": {
+"title": "Breaking the Limits of Message Passing Graph Neural Networks",
+"authors": [
+"Muhammet Balcilar",
+"Pierre H\u00e9roux",
+"Benoit Ga\u00fcz\u00e8re",
+"Pascal Vasseur",
+"S\u00e9bastien Adam",
+"Paul Honeine"
+],
+"published": "2021-06-08"
+},
+"2104.00650": {
+"title": "Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval",
+"authors": [
+"Max Bain",
+"Arsha Nagrani",
+"G\u00fcl Varol",
+"Andrew Zisserman"
+],
+"published": "2021-04-01"
+},
+"2101.00027": {
+"title": "The Pile: An 800GB Dataset of Diverse Text for Language Modeling",
+"authors": [
+"Leo Gao",
+"Stella Biderman",
+"Sid Black",
+"Laurence Golding",
+"Travis Hoppe",
+"Charles Foster",
+"Jason Phang",
+"Horace He",
+"Anish Thite",
+"Noa Nabeshima",
+"Shawn Presser",
+"Connor Leahy"
+],
+"published": "2020-12-31"
+},
+"2107.03374": {
+"title": "Evaluating Large Language Models Trained on Code",
+"authors": [
+"Mark Chen",
+"Jerry Tworek",
+"Heewoo Jun",
+"Qiming Yuan",
+"Henrique Ponde de Oliveira Pinto",
+"Jared Kaplan",
+"Harri Edwards",
+"Yuri Burda",
+"Nicholas Joseph",
+"Greg Brockman",
+"Alex Ray",
+"Raul Puri",
+"Gretchen Krueger",
+"Michael Petrov",
+"Heidy Khlaaf",
+"Girish Sastry",
+"Pamela Mishkin",
+"Brooke Chan",
+"Scott Gray",
+"Nick Ryder",
+"Mikhail Pavlov",
+"Alethea Power",
+"Lukasz Kaiser",
+"Mohammad Bavarian",
+"Clemens Winter",
+"Philippe Tillet",
+"Felipe Petroski Such",
+"Dave Cummings",
+"Matthias Plappert",
+"Fotios Chantzis",
+"Elizabeth Barnes",
+"Ariel Herbert-Voss",
+"William Hebgen Guss",
+"Alex Nichol",
+"Alex Paino",
+"Nikolas Tezak",
+"Jie Tang",
+"Igor Babuschkin",
+"Suchir Balaji",
+"Shantanu Jain",
+"William Saunders",
+"Christopher Hesse",
+"Andrew N. Carr",
+"Jan Leike",
+"Josh Achiam",
+"Vedant Misra",
+"Evan Morikawa",
+"Alec Radford",
+"Matthew Knight",
+"Miles Brundage",
+"Mira Murati",
+"Katie Mayer",
+"Peter Welinder",
+"Bob McGrew",
+"Dario Amodei",
+"Sam McCandlish",
+"Ilya Sutskever",
+"Wojciech Zaremba"
+],
+"published": "2021-07-07"
+},
+"2104.05463": {
+"title": "Scalable Power Control/Beamforming in Heterogeneous Wireless Networks with Graph Neural Networks",
+"authors": [
+"Xiaochen Zhang",
+"Haitao Zhao",
+"Jun Xiong",
+"Li Zhou",
+"Jibo Wei"
+],
+"published": "2021-04-12"
+},
+"2104.10569": {
+"title": "GraphTheta: A Distributed Graph Neural Network Learning System With Flexible Training Strategy",
+"authors": [
+"Yongchao Liu",
+"Houyi Li",
+"Guowei Zhang",
+"Xintan Zeng",
+"Yongyong Li",
+"Bin Huang",
+"Peng Zhang",
+"Zhao Li",
+"Xiaowei Zhu",
+"Changhua He",
+"Wenguang Chen"
+],
+"published": "2021-04-21"
+},
+"2109.00151": {
+"title": "Asynchronous Federated Learning for Sensor Data with Concept Drift",
+"authors": [
+"Yujing Chen",
+"Zheng Chai",
+"Yue Cheng",
+"Huzefa Rangwala"
+],
+"published": "2021-09-01"
+},
+"2103.07636": {
+"title": "Spatio-temporal Modeling for Large-scale Vehicular Networks Using Graph Convolutional Networks",
+"authors": [
+"Juntong Liu",
+"Yong Xiao",
+"Yingyu Li",
+"Guangming Shiyz",
+"Walid Saad",
+"H. Vincent Poor"
+],
+"published": "2021-03-13"
+},
+"2104.01778": {
+"title": "AST: Audio Spectrogram Transformer",
+"authors": [
+"Yuan Gong",
+"Yu-An Chung",
+"James Glass"
+],
+"published": "2021-04-05"
+},
+"2108.06968": {
+"title": "3D High-Fidelity Mask Face Presentation Attack Detection Challenge",
+"authors": [
+"Ajian Liu",
+"Chenxu Zhao",
+"Zitong Yu",
+"Anyang Su",
+"Xing Liu",
+"Zijian Kong",
+"Jun Wan",
+"Sergio Escalera",
+"Hugo Jair Escalante",
+"Zhen Lei",
+"Guodong Guo"
+],
+"published": "2021-08-16"
+},
+"2108.06029": {
+"title": "Track without Appearance: Learn Box and Tracklet Embedding with Local and Global Motion Patterns for Vehicle Tracking",
+"authors": [
+"Gaoang Wang",
+"Renshu Gu",
+"Zuozhu Liu",
+"Weijie Hu",
+"Mingli Song",
+"Jenq-Neng Hwang"
+],
+"published": "2021-08-13"
+},
+"2101.03705": {
+"title": "FedAR: Activity and Resource-Aware Federated Learning Model for Distributed Mobile Robots",
+"authors": [
+"Ahmed Imteaj",
+"M. Hadi Amini"
+],
+"published": "2021-01-11"
+},
+"2101.02692": {
+"title": "Where2Act: From Pixels to Actions for Articulated 3D Objects",
+"authors": [
+"Kaichun Mo",
+"Leonidas Guibas",
+"Mustafa Mukadam",
+"Abhinav Gupta",
+"Shubham Tulsiani"
+],
+"published": "2021-01-07"
+},
+"2109.13671": {
+"title": "On the Topological Aspects of UAV-Assisted Post-Disaster Wireless Communication Networks",
+"authors": [
+"Maurilio Matracia",
+"Mustafa A. Kishk",
+"Mohamed-Slim Alouini"
+],
+"published": "2021-09-28"
+},
+"2011.14197": {
+"title": "Privacy-Preserving Federated Learning for UAV-Enabled Networks: Learning-Based Joint Scheduling and Resource Management",
+"authors": [
+"Helin Yang",
+"Jun Zhao",
+"Zehui Xiong",
+"Kwok-Yan Lam",
+"Sumei Sun",
+"Liang Xiao"
+],
+"published": "2020-11-28"
+},
+"2011.08406": {
+"title": "Reinforcement Learning of Graph Neural Networks for Service Function Chaining",
+"authors": [
+"DongNyeong Heo",
+"Doyoung Lee",
+"Hee-Gon Kim",
+"Suhyun Park",
+"Heeyoul Choi"
+],
+"published": "2020-11-17"
+},
+"2012.04176": {
+"title": "Multi-modal Visual Tracking: Review and Experimental Comparison",
+"authors": [
+"Pengyu Zhang",
+"Dong Wang",
+"Huchuan Lu"
+],
+"published": "2020-12-08"
+},
+"2109.01134": {
+"title": "Learning to Prompt for Vision-Language Models",
+"authors": [
+"Kaiyang Zhou",
+"Jingkang Yang",
+"Chen Change Loy",
+"Ziwei Liu"
+],
+"published": "2021-09-02"
+},
+"2012.00614": {
+"title": "CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims",
+"authors": [
+"Thomas Diggelmann",
+"Jordan Boyd-Graber",
+"Jannis Bulian",
+"Massimiliano Ciaramita",
+"Markus Leippold"
+],
+"published": "2020-12-01"
+},
+"2101.08750": {
+"title": "The Gospel According to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information",
+"authors": [
+"Antonis Papasavva",
+"Max Aliapoulios",
+"Cameron Ballard",
+"Emiliano De Cristofaro",
+"Gianluca Stringhini",
+"Savvas Zannettou",
+"Jeremy Blackburn"
+],
+"published": "2021-01-21"
+},
+"2012.07042": {
+"title": "Efficient Semi-Supervised Gross Target Volume of Nasopharyngeal Carcinoma Segmentation via Uncertainty Rectified Pyramid Consistency",
+"authors": [
+"Xiangde Luo",
+"Wenjun Liao",
+"Jieneng Chen",
+"Tao Song",
+"Yinan Chen",
+"Shichuan Zhang",
+"Nianyong Chen",
+"Guotai Wang",
+"Shaoting Zhang"
+],
+"published": "2020-12-13"
+},
+"2012.11490": {
+"title": "CSKG: The CommonSense Knowledge Graph",
+"authors": [
+"Filip Ilievski",
+"Pedro Szekely",
+"Bin Zhang"
+],
+"published": "2020-12-21"
+},
+"2109.14084": {
+"title": "VideoCLIP: Contrastive Pre-training for Zero-shot Video-Text Understanding",
+"authors": [
+"Hu Xu",
+"Gargi Ghosh",
+"Po-Yao Huang",
+"Dmytro Okhonko",
+"Armen Aghajanyan",
+"Florian Metze",
+"Luke Zettlemoyer",
+"Christoph Feichtenhofer"
+],
+"published": "2021-09-28"
+},
+"2102.00918": {
+"title": "Robust Adversarial Attacks Against DNN-Based Wireless Communication Systems",
+"authors": [
+"Alireza Bahramali",
+"Milad Nasr",
+"Amir Houmansadr",
+"Dennis Goeckel",
+"Don Towsley"
+],
+"published": "2021-02-01"
+},
+"2102.12642": {
+"title": "CelebA-Spoof Challenge 2020 on Face Anti-Spoofing: Methods and Results",
+"authors": [
+"Yuanhan Zhang",
+"Zhenfei Yin",
+"Jing Shao",
+"Ziwei Liu",
+"Shuo Yang",
+"Yuanjun Xiong",
+"Wei Xia",
+"Yan Xu",
+"Man Luo",
+"Jian Liu",
+"Jianshu Li",
+"Zhijun Chen",
+"Mingyu Guo",
+"Hui Li",
+"Junfu Liu",
+"Pengfei Gao",
+"Tianqi Hong",
+"Hao Han",
+"Shijie Liu",
+"Xinhua Chen",
+"Di Qiu",
+"Cheng Zhen",
+"Dashuang Liang",
+"Yufeng Jin",
+"Zhanlong Hao"
+],
+"published": "2021-02-25"
+},
+"2108.01208": {
+"title": "User-Initiated Repetition-Based Recovery in Multi-Utterance Dialogue Systems",
+"authors": [
+"Hoang Long Nguyen",
+"Vincent Renkens",
+"Joris Pelemans",
+"Srividya Pranavi Potharaju",
+"Anil Kumar Nalamalapu",
+"Murat Akbacak"
+],
+"published": "2021-08-02"
+},
+"2101.11530": {
+"title": "Syntactically Guided Generative Embeddings for Zero-Shot Skeleton Action Recognition",
+"authors": [
+"Pranay Gupta",
+"Divyanshu Sharma",
+"Ravi Kiran Sarvadevabhatla"
+],
+"published": "2021-01-27"
+},
+"2107.00940": {
+"title": "Inverse-Dirichlet Weighting Enables Reliable Training of Physics Informed Neural Networks",
+"authors": [
+"Suryanarayana Maddu",
+"Dominik Sturm",
+"Christian L. M\u007f\u00fcller",
+"Ivo F. Sbalzarini"
+],
+"published": "2021-07-02"
+},
+"2105.03640": {
+"title": "On Guaranteed Optimal Robust Explanations for NLP Models",
+"authors": [
+"Emanuele La Malfa",
+"Agnieszka Zbrzezny",
+"Rhiannon Michelmore",
+"Nicola Paoletti",
+"Marta Kwiatkowska"
+],
+"published": "2021-05-08"
+},
+"2103.06605": {
+"title": "ASAP: A Chinese Review Dataset Towards Aspect Category Sentiment Analysis and Rating Prediction",
+"authors": [
+"Jiahao Bu",
+"Lei Ren",
+"Shuang Zheng",
+"Yang Yang",
+"Jingang Wang",
+"Fuzheng Zhang",
+"Wei Wu"
+],
+"published": "2021-03-11"
+},
+"2104.02253": {
+"title": "Depth Completion with Twin Surface Extrapolation at Occlusion Boundaries",
+"authors": [
+"Saif Imran",
+"Xiaoming Liu",
+"Daniel Morris"
+],
+"published": "2021-04-06"
+},
+"2103.10360": {
+"title": "GLM: General Language Model Pretraining with Autoregressive Blank Infilling",
+"authors": [
+"Zhengxiao Du",
+"Yujie Qian",
+"Xiao Liu",
+"Ming Ding",
+"Jiezhong Qiu",
+"Zhilin Yang",
+"Jie Tang"
+],
+"published": "2021-03-18"
+},
+"2103.16002": {
+"title": "AGQA: A Benchmark for Compositional Spatio-Temporal Reasoning",
+"authors": [
+"Madeleine Grunde-McLaughlin",
+"Ranjay Krishna",
+"Maneesh Agrawala"
+],
+"published": "2021-03-30"
+},
+"2103.16329": {
+"title": "E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT",
+"authors": [
+"Wai Weng Lo",
+"Siamak Layeghy",
+"Mohanad Sarhan",
+"Marcus Gallagher",
+"Marius Portmann"
+],
+"published": "2021-03-30"
+},
+"2102.08981": {
+"title": "Conceptual 12M: Pushing Web-Scale Image-Text Pre-Training To Recognize Long-Tail Visual Concepts",
+"authors": [
+"Soravit Changpinyo",
+"Piyush Sharma",
+"Nan Ding",
+"Radu Soricut"
+],
+"published": "2021-02-17"
+},
+"2012.14610": {
+"title": "UniK-QA: Unified Representations of Structured and Unstructured Knowledge for Open-Domain Question Answering",
+"authors": [
+"Barlas Oguz",
+"Xilun Chen",
+"Vladimir Karpukhin",
+"Stan Peshterliev",
+"Dmytro Okhonko",
+"Michael Schlichtkrull",
+"Sonal Gupta",
+"Yashar Mehdad",
+"Scott Yih"
+],
+"published": "2020-12-29"
+},
+"2011.14244": {
+"title": "Latent Template Induction with Gumbel-CRFs",
+"authors": [
+"Yao Fu",
+"Chuanqi Tan",
+"Bin Bi",
+"Mosha Chen",
+"Yansong Feng",
+"Alexander M. Rush"
+],
+"published": "2020-11-29"
+},
+"2012.12877": {
+"title": "Training data-efficient image transformers & distillation through attention",
+"authors": [
+"Hugo Touvron",
+"Matthieu Cord",
+"Matthijs Douze",
+"Francisco Massa",
+"Alexandre Sablayrolles",
+"Herv\u00e9 J\u00e9gou"
+],
+"published": "2020-12-23"
+},
+"2106.03794": {
+"title": "COVID-Fact: Fact Extraction and Verification of Real-World Claims on COVID-19 Pandemic",
+"authors": [
+"Arkadiy Saakyan",
+"Tuhin Chakrabarty",
+"Smaranda Muresan"
+],
+"published": "2021-06-07"
+},
+"2012.14913": {
+"title": "Transformer Feed-Forward Layers Are Key-Value Memories",
+"authors": [
+"Mor Geva",
+"Roei Schuster",
+"Jonathan Berant",
+"Omer Levy"
+],
+"published": "2020-12-29"
+},
+"2103.14030": {
+"title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+"authors": [
+"Ze Liu",
+"Yutong Lin",
+"Yue Cao",
+"Han Hu",
+"Yixuan Wei",
+"Zheng Zhang",
+"Stephen Lin",
+"Baining Guo"
+],
+"published": "2021-03-25"
+},
+"2103.11879": {
+"title": "Real-time End-to-End Federated Learning: An Automotive Case Study",
+"authors": [
+"Hongyi Zhang",
+"Jan Bosch",
+"Helena Holmstr\u00f6m Olsson"
+],
+"published": "2021-03-22"
+},
+"2104.10344": {
+"title": "Improving Biomedical Pretrained Language Models with Knowledge",
+"authors": [
+"Zheng Yuan",
+"Yijia Liu",
+"Chuanqi Tan",
+"Songfang Huang",
+"Fei Huang"
+],
+"published": "2021-04-21"
+},
+"2104.11178": {
+"title": "VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text",
+"authors": [
+"Hassan Akbari",
+"Liangzhe Yuan",
+"Rui Qian",
+"Wei-Hong Chuang",
+"Shih-Fu Chang",
+"Yin Cui",
+"Boqing Gong"
+],
+"published": "2021-04-22"
+},
+"2103.16397": {
+"title": "3D AffordanceNet: A Benchmark for Visual Object Affordance Understanding",
+"authors": [
+"Shengheng Deng",
+"Xun Xu",
+"Chaozheng Wu",
+"Ke Chen",
+"Kui Jia"
+],
+"published": "2021-03-30"
+},
+"2104.07419": {
+"title": "TransRPPG: Remote Photoplethysmography Transformer for 3D Mask Face Presentation Attack Detection",
+"authors": [
+"Zitong Yu",
+"Xiaobai Li",
+"Pichao Wang",
+"Guoying Zhao"
+],
+"published": "2021-04-15"
+},
+"2104.08773": {
+"title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+"authors": [
+"Swaroop Mishra",
+"Daniel Khashabi",
+"Chitta Baral",
+"Hannaneh Hajishirzi"
+],
+"published": "2021-04-18"
+},
+"2102.12010": {
+"title": "PixSet : An Opportunity for 3D Computer Vision to Go Beyond Point Clouds With a Full-Waveform LiDAR Dataset",
+"authors": [
+"Jean-Luc D\u00e9ziel",
+"Pierre Merriaux",
+"Francis Tremblay",
+"Dave Lessard",
+"Dominique Plourde",
+"Julien Stanguennec",
+"Pierre Goulet",
+"Pierre Olivier"
+],
+"published": "2021-02-24"
+},
+"2103.04813": {
+"title": "Boosting Semi-supervised Image Segmentation with Global and Local Mutual Information Regularization",
+"authors": [
+"Jizong Peng",
+"Marco Pedersoli",
+"Christian Desrosiers"
+],
+"published": "2021-03-08"
+},
+"2101.02656": {
+"title": "Adversarial Machine Learning for 5G Communications Security",
+"authors": [
+"Yalin E. Sagduyu",
+"Tugba Erpek",
+"Yi Shi"
+],
+"published": "2021-01-07"
+},
+"2105.05233": {
+"title": "Diffusion Models Beat GANs on Image Synthesis",
+"authors": [
+"Prafulla Dhariwal",
+"Alex Nichol"
+],
+"published": "2021-05-11"
+},
+"2106.09104": {
+"title": "Improving Inference Lifetime of Neuromorphic Systems via Intelligent Synapse Mapping",
+"authors": [
+"Shihao Song",
+"Twisha Titirsha",
+"Anup Das"
+],
+"published": "2021-06-16"
+},
+"2110.00796": {
+"title": "Aspect Sentiment Quad Prediction as Paraphrase Generation",
+"authors": [
+"Wenxuan Zhang",
+"Yang Deng",
+"Xin Li",
+"Yifei Yuan",
+"Lidong Bing",
+"Wai Lam"
+],
+"published": "2021-10-02"
+},
+"2110.01726": {
+"title": "On-Demand Networking for Ubiquitous Connectivity and Network Resilience: A Network-in-a-Box Solution",
+"authors": [
+"Ki-Hong Park",
+"Mohamed-Slim Alouini",
+"Yunfei Chen"
+],
+"published": "2021-10-04"
+},
+"2012.08510": {
+"title": "GTA: Global Temporal Attention for Video Action Understanding",
+"authors": [
+"Bo He",
+"Xitong Yang",
+"Zuxuan Wu",
+"Hao Chen",
+"Ser-Nam Lim",
+"Abhinav Shrivastava"
+],
+"published": "2020-12-15"
+},
+"2104.07143": {
+"title": "An Interpretability Illusion for BERT",
+"authors": [
+"Tolga Bolukbasi",
+"Adam Pearce",
+"Ann Yuan",
+"Andy Coenen",
+"Emily Reif",
+"Fernanda Vi\u00e9gas",
+"Martin Wattenberg"
+],
+"published": "2021-04-14"
+},
+"2105.09914": {
+"title": "CREAD: Combined Resolution of Ellipses and Anaphora in Dialogues",
+"authors": [
+"Bo-Hsiang Tseng",
+"Shruti Bhargava",
+"Jiarui Lu",
+"Joel Ruben Antony Moniz",
+"Dhivya Piraviperumal",
+"Lin Li",
+"Hong Yu"
+],
+"published": "2021-05-20"
+},
+"2104.02493": {
+"title": "RadarScenes: A Real-World Radar Point Cloud Data Set for Automotive Applications",
+"authors": [
+"Ole Schumann",
+"Markus Hahn",
+"Nicolas Scheiner",
+"Fabio Weishaupt",
+"Julius F. Tilly",
+"J\u00fcrgen Dickmann",
+"Christian W\u00f6hler"
+],
+"published": "2021-04-06"
+},
+"2208.13549": {
+"title": "Learning a General Clause-to-Clause Relationships for Enhancing Emotion-Cause Pair Extraction",
+"authors": [
+"Hang Chen",
+"Xinyu Yang",
+"Xiang Li"
+],
+"published": "2022-08-29"
+},
+"2112.04482": {
+"title": "FLAVA: A Foundational Language And Vision Alignment Model",
+"authors": [
+"Amanpreet Singh",
+"Ronghang Hu",
+"Vedanuj Goswami",
+"Guillaume Couairon",
+"Wojciech Galuba",
+"Marcus Rohrbach",
+"Douwe Kiela"
+],
+"published": "2021-12-08"
+},
+"2201.02873": {
+"title": "LoMar: A Local Defense Against Poisoning Attack on Federated Learning",
+"authors": [
+"Xingyu Li",
+"Zhe Qu",
+"Shangqing Zhao",
+"Bo Tang",
+"Zhuo Lu",
+"Yao Liu"
+],
+"published": "2022-01-08"
+},
+"2303.13283": {
+"title": "Visual-Language Prompt Tuning with Knowledge-guided Context Optimization",
+"authors": [
+"Hantao Yao",
+"Rui Zhang",
+"Changsheng Xu"
+],
+"published": "2023-03-23"
+},
+"2303.15389": {
+"title": "EVA-CLIP: Improved Training Techniques for CLIP at Scale",
+"authors": [
+"Quan Sun",
+"Yuxin Fang",
+"Ledell Wu",
+"Xinlong Wang",
+"Yue Cao"
+],
+"published": "2023-03-27"
+},
+"2212.06726": {
+"title": "Semantic Brain Decoding: from fMRI to conceptually similar image reconstruction of visual stimuli",
+"authors": [
+"Matteo Ferrante",
+"Tommaso Boccato",
+"Nicola Toschi"
+],
+"published": "2022-12-13"
+},
+"2210.07563": {
+"title": "Deep Koopman with Control: Spectral Analysis of Soft Robot Dynamics",
+"authors": [
+"Naoto Komeno",
+"Brendan Michael",
+"Katharina K\u00fcchler",
+"Edgar Anarossi",
+"Takamitsu Matsubara"
+],
+"published": "2022-10-14"
+},
+"2302.07919": {
+"title": "COVID-VTS: Fact Extraction and Verification on Short Video Platforms",
+"authors": [
+"Fuxiao Liu",
+"Yaser Yacoob",
+"Abhinav Shrivastava"
+],
+"published": "2023-02-15"
+},
+"2304.07987": {
+"title": "Chinese Open Instruction Generalist: A Preliminary Release",
+"authors": [
+"Ge Zhang",
+"Yemin Shi",
+"Ruibo Liu",
+"Ruibin Yuan",
+"Yizhi Li",
+"Siwei Dong",
+"Yu Shu",
+"Zhaoqun Li",
+"Zekun Wang",
+"Chenghua Lin",
+"Wenhao Huang",
+"Jie Fu"
+],
+"published": "2023-04-17"
+},
+"2202.12100": {
+"title": "DeepFusionMOT: A 3D Multi-Object Tracking Framework Based on Camera-LiDAR Fusion with Deep Association",
+"authors": [
+"Xiyang Wang",
+"Chunyun Fu",
+"Zhankun Li",
+"Ying Lai",
+"Jiawei He"
+],
+"published": "2022-02-24"
+},
+"2110.05069": {
+"title": "Efficient Training of Audio Transformers with Patchout",
+"authors": [
+"Khaled Koutini",
+"Jan Schl\u00fcter",
+"Hamid Eghbal-zadeh",
+"Gerhard Widmer"
+],
+"published": "2021-10-11"
+},
+"2301.10226": {
+"title": "A Watermark for Large Language Models",
+"authors": [
+"John Kirchenbauer",
+"Jonas Geiping",
+"Yuxin Wen",
+"Jonathan Katz",
+"Ian Miers",
+"Tom Goldstein"
+],
+"published": "2023-01-24"
+},
+"2202.01279": {
+"title": "PromptSource: An Integrated Development Environment and Repository for Natural Language Prompts",
+"authors": [
+"Stephen H. Bach",
+"Victor Sanh",
+"Zheng-Xin Yong",
+"Albert Webson",
+"Colin Raffel",
+"Nihal V. Nayak",
+"Abheesht Sharma",
+"Taewoon Kim",
+"M Saiful Bari",
+"Thibault Fevry",
+"Zaid Alyafeai",
+"Manan Dey",
+"Andrea Santilli",
+"Zhiqing Sun",
+"Srulik Ben-David",
+"Canwen Xu",
+"Gunjan Chhablani",
+"Han Wang",
+"Jason Alan Fries",
+"Maged S. Al-shaibani",
+"Shanya Sharma",
+"Urmish Thakker",
+"Khalid Almubarak",
+"Xiangru Tang",
+"Dragomir Radev",
+"Mike Tian-Jian Jiang",
+"Alexander M. Rush"
+],
+"published": "2022-02-02"
+},
+"2204.06031": {
+"title": "A Review on Language Models as Knowledge Bases",
+"authors": [
+"Badr AlKhamissi",
+"Millicent Li",
+"Asli Celikyilmaz",
+"Mona Diab",
+"Marjan Ghazvininejad"
+],
+"published": "2022-04-12"
+},
+"2201.08277": {
+"title": "NaijaSenti: A Nigerian Twitter Sentiment Corpus for Multilingual Sentiment Analysis",
+"authors": [
+"Shamsuddeen Hassan Muhammad",
+"David Ifeoluwa Adelani",
+"Sebastian Ruder",
+"Ibrahim Said Ahmad",
+"Idris Abdulmumin",
+"Bello Shehu Bello",
+"Monojit Choudhury",
+"Chris Chinenye Emezue",
+"Saheed Salahudeen Abdullahi",
+"Anuoluwapo Aremu",
+"Alipio Jeorge",
+"Pavel Brazdil"
+],
+"published": "2022-01-20"
+},
+"2202.04206": {
+"title": "Covariate-informed Representation Learning to Prevent Posterior Collapse of iVAE",
+"authors": [
+"Young-geun Kim",
+"Ying Liu",
+"Xuexin Wei"
+],
+"published": "2022-02-09"
+},
+"2205.05131": {
+"title": "UL2: Unifying Language Learning Paradigms",
+"authors": [
+"Yi Tay",
+"Mostafa Dehghani",
+"Vinh Q. Tran",
+"Xavier Garcia",
+"Jason Wei",
+"Xuezhi Wang",
+"Hyung Won Chung",
+"Siamak Shakeri",
+"Dara Bahri",
+"Tal Schuster",
+"Huaixiu Steven Zheng",
+"Denny Zhou",
+"Neil Houlsby",
+"Donald Metzler"
+],
+"published": "2022-05-10"
+},
+"2204.00598": {
+"title": "Socratic Models: Composing Zero-Shot Multimodal Reasoning with Language",
+"authors": [
+"Andy Zeng",
+"Maria Attarian",
+"Brian Ichter",
+"Krzysztof Choromanski",
+"Adrian Wong",
+"Stefan Welker",
+"Federico Tombari",
+"Aveek Purohit",
+"Michael Ryoo",
+"Vikas Sindhwani",
+"Johnny Lee",
+"Vincent Vanhoucke",
+"Pete Florence"
+],
+"published": "2022-04-01"
+},
+"2203.10168": {
+"title": "Boreas: A Multi-Season Autonomous Driving Dataset",
+"authors": [
+"Keenan Burnett",
+"David J. Yoon",
+"Yuchen Wu",
+"Andrew Zou Li",
+"Haowei Zhang",
+"Shichen Lu",
+"Jingxing Qian",
+"Wei-Kang Tseng",
+"Andrew Lambert",
+"Keith Y. K. Leung",
+"Angela P. Schoellig",
+"Timothy D. Barfoot"
+],
+"published": "2022-03-18"
+},
+"2205.14772": {
+"title": "Unfooling Perturbation-Based Post Hoc Explainers",
+"authors": [
+"Zachariah Carmichael",
+"Walter J Scheirer"
+],
+"published": "2022-05-29"
+},
+"2211.03622": {
+"title": "Do Users Write More Insecure Code with AI Assistants?",
+"authors": [
+"Neil Perry",
+"Megha Srivastava",
+"Deepak Kumar",
+"Dan Boneh"
+],
+"published": "2022-11-07"
+},
+"2205.07249": {
+"title": "Pocket2Mol: Efficient Molecular Sampling Based on 3D Protein Pockets",
+"authors": [
+"Xingang Peng",
+"Shitong Luo",
+"Jiaqi Guan",
+"Qi Xie",
+"Jian Peng",
+"Jianzhu Ma"
+],
+"published": "2022-05-15"
+},
+"2205.12698": {
+"title": "Empathic Conversations: A Multi-level Dataset of Contextualized Conversations",
+"authors": [
+"Damilola Omitaomu",
+"Shabnam Tafreshi",
+"Tingting Liu",
+"Sven Buechel",
+"Chris Callison-Burch",
+"Johannes Eichstaedt",
+"Lyle Ungar",
+"Jo\u00e3o Sedoc"
+],
+"published": "2022-05-25"
+},
+"2111.02114": {
+"title": "LAION-400M: Open Dataset of CLIP-Filtered 400 Million Image-Text Pairs",
+"authors": [
+"Christoph Schuhmann",
+"Richard Vencu",
+"Romain Beaumont",
+"Robert Kaczmarczyk",
+"Clayton Mullis",
+"Aarush Katta",
+"Theo Coombes",
+"Jenia Jitsev",
+"Aran Komatsuzaki"
+],
+"published": "2021-11-03"
+},
+"2111.09676": {
+"title": "Radar Aided 6G Beam Prediction: Deep Learning Algorithms and Real-World Demonstration",
+"authors": [
+"Umut Demirhan",
+"Ahmed Alkhateeb"
+],
+"published": "2021-11-18"
+},
+"2111.12256": {
+"title": "ACD-EDMD: Analytical Construction for Dictionaries of Lifting Functions in Koopman Operator-based Nonlinear Robotic Systems",
+"authors": [
+"Lu Shi",
+"Konstantinos Karydis"
+],
+"published": "2021-11-24"
+},
+"2110.15200": {
+"title": "Generating 3D Molecules Conditional on Receptor Binding Sites with Deep Generative Models",
+"authors": [
+"Matthew Ragoza",
+"Tomohide Masuda",
+"David Ryan Koes"
+],
+"published": "2021-10-28"
+},
+"2110.12010": {
+"title": "ClimateBert: A Pretrained Language Model for Climate-Related Text",
+"authors": [
+"Nicolas Webersinke",
+"Mathias Kraus",
+"Julia Anna Bingler",
+"Markus Leippold"
+],
+"published": "2021-10-22"
+},
+"2201.07207": {
+"title": "Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents",
+"authors": [
+"Wenlong Huang",
+"Pieter Abbeel",
+"Deepak Pathak",
+"Igor Mordatch"
+],
+"published": "2022-01-18"
+},
+"2205.12617": {
+"title": "DisinfoMeme: A Multimodal Dataset for Detecting Meme Intentionally Spreading Out Disinformation",
+"authors": [
+"Jingnong Qu",
+"Liunian Harold Li",
+"Jieyu Zhao",
+"Sunipa Dev",
+"Kai-Wei Chang"
+],
+"published": "2022-05-25"
+},
+"2209.07924": {
+"title": "GNNInterpreter: A Probabilistic Generative Model-Level Explanation for Graph Neural Networks",
+"authors": [
+"Xiaoqi Wang",
+"Han-Wei Shen"
+],
+"published": "2022-09-15"
+},
+"2209.08773": {
+"title": "CATER: Intellectual Property Protection on Text Generation APIs via Conditional Watermarks",
+"authors": [
+"Xuanli He",
+"Qiongkai Xu",
+"Yi Zeng",
+"Lingjuan Lyu",
+"Fangzhao Wu",
+"Jiwei Li",
+"Ruoxi Jia"
+],
+"published": "2022-09-19"
+},
+"2201.04657": {
+"title": "Deep Learning-based Link Configuration for Radar-aided Multiuser mmWave Vehicle-to-Infrastructure Communication",
+"authors": [
+"Andrew Graff",
+"Yun Chen",
+"Nuria Gonz\u00e1lez-Prelcic",
+"Takayuki Shimizu"
+],
+"published": "2022-01-12"
+},
+"2204.01691": {
+"title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+"authors": [
+"Michael Ahn",
+"Anthony Brohan",
+"Noah Brown",
+"Yevgen Chebotar",
+"Omar Cortes",
+"Byron David",
+"Chelsea Finn",
+"Chuyuan Fu",
+"Keerthana Gopalakrishnan",
+"Karol Hausman",
+"Alex Herzog",
+"Daniel Ho",
+"Jasmine Hsu",
+"Julian Ibarz",
+"Brian Ichter",
+"Alex Irpan",
+"Eric Jang",
+"Rosario Jauregui Ruano",
+"Kyle Jeffrey",
+"Sally Jesmonth",
+"Nikhil J Joshi",
+"Ryan Julian",
+"Dmitry Kalashnikov",
+"Yuheng Kuang",
+"Kuang-Huei Lee",
+"Sergey Levine",
+"Yao Lu",
+"Linda Luu",
+"Carolina Parada",
+"Peter Pastor",
+"Jornell Quiambao",
+"Kanishka Rao",
+"Jarek Rettinghouse",
+"Diego Reyes",
+"Pierre Sermanet",
+"Nicolas Sievers",
+"Clayton Tan",
+"Alexander Toshev",
+"Vincent Vanhoucke",
+"Fei Xia",
+"Ted Xiao",
+"Peng Xu",
+"Sichun Xu",
+"Mengyuan Yan",
+"Andy Zeng"
+],
+"published": "2022-04-04"
+},
+"2207.04674": {
+"title": "CAMS: An Annotated Corpus for Causal Analysis of Mental Health Issues in Social Media Posts",
+"authors": [
+"Muskan Garg",
+"Chandni Saxena",
+"Veena Krishnan",
+"Ruchi Joshi",
+"Sriparna Saha",
+"Vijay Mago",
+"Bonnie J Dorr"
+],
+"published": "2022-07-11"
+},
+"2207.12647": {
+"title": "Cross-Modal Causal Relational Reasoning for Event-Level Visual Question Answering",
+"authors": [
+"Yang Liu",
+"Guanbin Li",
+"Liang Lin"
+],
+"published": "2022-07-26"
+},
+"2111.14297": {
+"title": "Data Augmentation For Medical MR Image Using Generative Adversarial Networks",
+"authors": [
+"Panjian Huang",
+"Xu Liu",
+"Yongzhen Huang"
+],
+"published": "2021-11-29"
+},
+"2207.09209": {
+"title": "FLDetector: Defending Federated Learning Against Model Poisoning Attacks via Detecting Malicious Clients",
+"authors": [
+"Zaixi Zhang",
+"Xiaoyu Cao",
+"Jinyuan Jia",
+"Neil Zhenqiang Gong"
+],
+"published": "2022-07-19"
+},
+"2209.11302": {
+"title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
+"authors": [
+"Ishika Singh",
+"Valts Blukis",
+"Arsalan Mousavian",
+"Ankit Goyal",
+"Danfei Xu",
+"Jonathan Tremblay",
+"Dieter Fox",
+"Jesse Thomason",
+"Animesh Garg"
+],
+"published": "2022-09-22"
+},
+"2212.09058": {
+"title": "BEATs: Audio Pre-Training with Acoustic Tokenizers",
+"authors": [
+"Sanyuan Chen",
+"Yu Wu",
+"Chengyi Wang",
+"Shujie Liu",
+"Daniel Tompkins",
+"Zhuo Chen",
+"Furu Wei"
+],
+"published": "2022-12-18"
+},
+"2211.12142": {
+"title": "Coreference Resolution through a seq2seq Transition-Based System",
+"authors": [
+"Bernd Bohnet",
+"Chris Alberti",
+"Michael Collins"
+],
+"published": "2022-11-22"
+},
+"2304.07060": {
+"title": "DCFace: Synthetic Face Generation with Dual Condition Diffusion Model",
+"authors": [
+"Minchul Kim",
+"Feng Liu",
+"Anil Jain",
+"Xiaoming Liu"
+],
+"published": "2023-04-14"
+},
+"2210.03117": {
+"title": "MaPLe: Multi-modal Prompt Learning",
+"authors": [
+"Muhammad Uzair Khattak",
+"Hanoona Rasheed",
+"Muhammad Maaz",
+"Salman Khan",
+"Fahad Shahbaz Khan"
+],
+"published": "2022-10-06"
+},
+"2210.06334": {
+"title": "A Self-attention Guided Multi-scale Gradient GAN for Diversified X-ray Image Synthesis",
+"authors": [
+"Muhammad Muneeb Saad",
+"Mubashir Husain Rehmani",
+"Ruairi O'Reilly"
+],
+"published": "2022-10-09"
+},
+"2202.11684": {
+"title": "MuMiN: A Large-Scale Multilingual Multimodal Fact-Checked Misinformation Social Network Dataset",
+"authors": [
+"Dan Saattrup Nielsen",
+"Ryan McConville"
+],
+"published": "2022-02-23"
+},
+"2204.12768": {
+"title": "Masked Spectrogram Prediction For Self-Supervised Audio Pre-Training",
+"authors": [
+"Dading Chong",
+"Helin Wang",
+"Peilin Zhou",
+"Qingcheng Zeng"
+],
+"published": "2022-04-27"
+},
+"2205.06200": {
+"title": "Conversational DevBots for Secure Programming: An Empirical Study on SKF Chatbot",
+"authors": [
+"Catherine Tony",
+"Mohana Balasubramanian",
+"Nicol\u00e1s E. D\u00edaz Ferreyra",
+"Riccardo Scandariato"
+],
+"published": "2022-05-12"
+},
+"2204.12164": {
+"title": "CoVERT: A Corpus of Fact-checked Biomedical COVID-19 Tweets",
+"authors": [
+"Isabelle Mohr",
+"Amelie W\u00fchrl",
+"Roman Klinger"
+],
+"published": "2022-04-26"
+},
+"2206.00364": {
+"title": "Elucidating the Design Space of Diffusion-Based Generative Models",
+"authors": [
+"Tero Karras",
+"Miika Aittala",
+"Timo Aila",
+"Samuli Laine"
+],
+"published": "2022-06-01"
+},
+"2212.03191": {
+"title": "InternVideo: General Video Foundation Models via Generative and Discriminative Learning",
+"authors": [
+"Yi Wang",
+"Kunchang Li",
+"Yizhuo Li",
+"Yinan He",
+"Bingkun Huang",
+"Zhiyu Zhao",
+"Hongjie Zhang",
+"Jilan Xu",
+"Yi Liu",
+"Zun Wang",
+"Sen Xing",
+"Guo Chen",
+"Junting Pan",
+"Jiashuo Yu",
+"Yali Wang",
+"Limin Wang",
+"Yu Qiao"
+],
+"published": "2022-12-06"
+},
+"2212.09689": {
+"title": "Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor",
+"authors": [
+"Or Honovich",
+"Thomas Scialom",
+"Omer Levy",
+"Timo Schick"
+],
+"published": "2022-12-19"
+},
+"2203.06768": {
+"title": "Probabilistically Robust Recourse: Navigating the Trade-offs between Costs and Robustness in Algorithmic Recourse",
+"authors": [
+"Martin Pawelczyk",
+"Teresa Datta",
+"Johannes van-den-Heuvel",
+"Gjergji Kasneci",
+"Himabindu Lakkaraju"
+],
+"published": "2022-03-13"
+},
+"2203.05557": {
+"title": "Conditional Prompt Learning for Vision-Language Models",
+"authors": [
+"Kaiyang Zhou",
+"Jingkang Yang",
+"Chen Change Loy",
+"Ziwei Liu"
+],
+"published": "2022-03-10"
+},
+"2303.03052": {
+"title": "Masked Images Are Counterfactual Samples for Robust Fine-tuning",
+"authors": [
+"Yao Xiao",
+"Ziyi Tang",
+"Pengxu Wei",
+"Cong Liu",
+"Liang Lin"
+],
+"published": "2023-03-06"
+},
+"2303.02448": {
+"title": "DAG Matters! GFlowNets Enhanced Explainer For Graph Neural Networks",
+"authors": [
+"Wenqian Li",
+"Yinchuan Li",
+"Zhigang Li",
+"Jianye Hao",
+"Yan Pang"
+],
+"published": "2023-03-04"
+},
+"2110.11286": {
+"title": "One-Shot Transfer Learning of Physics-Informed Neural Networks",
+"authors": [
+"Shaan Desai",
+"Marios Mattheakis",
+"Hayden Joy",
+"Pavlos Protopapas",
+"Stephen Roberts"
+],
+"published": "2021-10-21"
+},
+"2201.03731": {
+"title": "Graph Neural Network Aided Expectation Propagation Detector for MU-MIMO Systems",
+"authors": [
+"Alva Kosasih",
+"Vincent Onasis",
+"Wibowo Hardjawana",
+"Vera Miloslavskaya",
+"Victor Andrean",
+"Jenq-Shiou Leuy",
+"Branka Vucetic"
+],
+"published": "2022-01-11"
+},
+"2203.09121": {
+"title": "DRAG: Dynamic Region-Aware GCN for Privacy-Leaking Image Detection",
+"authors": [
+"Guang Yang",
+"Juan Cao",
+"Qiang Sheng",
+"Peng Qi",
+"Xirong Li",
+"Jintao Li"
+],
+"published": "2022-03-17"
+},
+"2204.09410": {
+"title": "Generating 3D Molecules for Target Protein Binding",
+"authors": [
+"Meng Liu",
+"Youzhi Luo",
+"Kanji Uchino",
+"Koji Maruhashi",
+"Shuiwang Ji"
+],
+"published": "2022-04-19"
+},
+"2202.12076": {
+"title": "Phrase-Based Affordance Detection via Cyclic Bilateral Interaction",
+"authors": [
+"Liangsheng Lu",
+"Wei Zhai",
+"Hongchen Luo",
+"Yu Kang",
+"Yang Cao"
+],
+"published": "2022-02-24"
+},
+"2302.13971": {
+"title": "LLaMA: Open and Efficient Foundation Language Models",
+"authors": [
+"Hugo Touvron",
+"Thibaut Lavril",
+"Gautier Izacard",
+"Xavier Martinet",
+"Marie-Anne Lachaux",
+"Timoth\u00e9e Lacroix",
+"Baptiste Rozi\u00e8re",
+"Naman Goyal",
+"Eric Hambro",
+"Faisal Azhar",
+"Aurelien Rodriguez",
+"Armand Joulin",
+"Edouard Grave",
+"Guillaume Lample"
+],
+"published": "2023-02-27"
+},
+"2304.06845": {
+"title": "SemEval-2023 Task 12: Sentiment Analysis for African Languages (AfriSenti-SemEval)",
+"authors": [
+"Shamsuddeen Hassan Muhammad",
+"Idris Abdulmumin",
+"Seid Muhie Yimam",
+"David Ifeoluwa Adelani",
+"Ibrahim Sa'id Ahmad",
+"Nedjma Ousidhoum",
+"Abinew Ayele",
+"Saif M. Mohammad",
+"Meriem Beloucif",
+"Sebastian Ruder"
+],
+"published": "2023-04-13"
+},
+"2202.00677": {
+"title": "An Embarrassingly Simple Consistency Regularization Method for Semi-Supervised Medical Image Segmentation",
+"authors": [
+"Hritam Basak",
+"Rajarshi Bhattacharya",
+"Rukhshanda Hussain",
+"Agniv Chatterjee"
+],
+"published": "2022-02-01"
+},
+"2205.01917": {
+"title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+"authors": [
+"Jiahui Yu",
+"Zirui Wang",
+"Vijay Vasudevan",
+"Legg Yeung",
+"Mojtaba Seyedhosseini",
+"Yonghui Wu"
+],
+"published": "2022-05-04"
+},
+"2303.05334": {
+"title": "Natural scene reconstruction from fMRI signals using generative latent diffusion",
+"authors": [
+"Furkan Ozcelik",
+"Rufin VanRullen"
+],
+"published": "2023-03-09"
+},
+"2208.08758": {
+"title": "Understanding Interpersonal Conflict Types and their Impact on Perception Classification",
+"authors": [
+"Charles Welch",
+"Joan Plepi",
+"B\u00e9la Neuendorf",
+"Lucie Flek"
+],
+"published": "2022-08-18"
+},
+"2302.03679": {
+"title": "How Reliable is Your Regression Model's Uncertainty Under Real-World Distribution Shifts?",
+"authors": [
+"Fredrik K. Gustafsson",
+"Martin Danelljan",
+"Thomas B. Sch\u00f6n"
+],
+"published": "2023-02-07"
+},
+"2210.08430": {
+"title": "Explainable Causal Analysis of Mental Health on Social Media Data",
+"authors": [
+"Chandni Saxena",
+"Muskan Garg",
+"Gunjan Ansari"
+],
+"published": "2022-10-16"
+},
+"2205.09113": {
+"title": "Masked Autoencoders As Spatiotemporal Learners",
+"authors": [
+"Christoph Feichtenhofer",
+"Haoqi Fan",
+"Yanghao Li",
+"Kaiming He"
+],
+"published": "2022-05-18"
+},
+"2205.01089": {
+"title": "ComPhy: Compositional Physical Reasoning of Objects and Events from Videos",
+"authors": [
+"Zhenfang Chen",
+"Kexin Yi",
+"Yunzhu Li",
+"Mingyu Ding",
+"Antonio Torralba",
+"Joshua B. Tenenbaum",
+"Chuang Gan"
+],
+"published": "2022-05-02"
+},
+"2202.05599": {
+"title": "ClidSum: A Benchmark Dataset for Cross-Lingual Dialogue Summarization",
+"authors": [
+"Jiaan Wang",
+"Fandong Meng",
+"Ziyao Lu",
+"Duo Zheng",
+"Zhixu Li",
+"Jianfeng Qu",
+"Jie Zhou"
+],
+"published": "2022-02-11"
+},
+"2206.10707": {
+"title": "Online Modeling and Control of Soft Multi-fingered Grippers via Koopman Operator Theory",
+"authors": [
+"Lu Shi",
+"Caio Mucchiani",
+"Konstantinos Karydis"
+],
+"published": "2022-06-21"
+},
+"2203.07378": {
+"title": "Dawn of the transformer era in speech emotion recognition: closing the valence gap",
+"authors": [
+"Johannes Wagner",
+"Andreas Triantafyllopoulos",
+"Hagen Wierstorf",
+"Maximilian Schmitt",
+"Felix Burkhardt",
+"Florian Eyben",
+"Bj\u00f6rn W. Schuller"
+],
+"published": "2022-03-14"
+},
+"2111.14173": {
+"title": "CDGNet: Class Distribution Guided Network for Human Parsing",
+"authors": [
+"Kunliang Liu",
+"Ouk Choi",
+"Jianming Wang",
+"Wonjun Hwang"
+],
+"published": "2021-11-28"
+},
+"2111.08527": {
+"title": "Radar Aided mmWave Vehicle-to-InfrastructureLink Configuration Using Deep Learning",
+"authors": [
+"Yun Chen",
+"Andrew Graff",
+"Nuria Gonz\u00e1lez-Prelcic",
+"Takayuki Shimizu"
+],
+"published": "2021-11-16"
+},
+"2110.08935": {
+"title": "InfAnFace: Bridging the infant-adult domain gap in facial landmark estimation in the wild",
+"authors": [
+"Michael Wan",
+"Shaotong Zhu",
+"Lingfei Luan",
+"Gulati Prateek",
+"Xiaofei Huang",
+"Rebecca Schwartz-Mette",
+"Marie Hayes",
+"Emily Zimmerman",
+"Sarah Ostadabbas"
+],
+"published": "2021-10-17"
+},
+"2111.09823": {
+"title": "NetQASM -- A low-level instruction set architecture for hybrid quantum-classical programs in a quantum internet",
+"authors": [
+"Axel Dahlberg",
+"Bart van der Vecht",
+"Carlo Delle Donne",
+"Matthew Skrzypczyk",
+"Ingmar te Raa",
+"Wojciech Kozlowski",
+"Stephanie Wehner"
+],
+"published": "2021-11-18"
+},
+"2204.07705": {
+"title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+"authors": [
+"Yizhong Wang",
+"Swaroop Mishra",
+"Pegah Alipoormolabashi",
+"Yeganeh Kordi",
+"Amirreza Mirzaei",
+"Anjana Arunkumar",
+"Arjun Ashok",
+"Arut Selvan Dhanasekaran",
+"Atharva Naik",
+"David Stap",
+"Eshaan Pathak",
+"Giannis Karamanolakis",
+"Haizhi Gary Lai",
+"Ishan Purohit",
+"Ishani Mondal",
+"Jacob Anderson",
+"Kirby Kuznia",
+"Krima Doshi",
+"Maitreya Patel",
+"Kuntal Kumar Pal",
+"Mehrad Moradshahi",
+"Mihir Parmar",
+"Mirali Purohit",
+"Neeraj Varshney",
+"Phani Rohitha Kaza",
+"Pulkit Verma",
+"Ravsehaj Singh Puri",
+"Rushang Karia",
+"Shailaja Keyur Sampat",
+"Savan Doshi",
+"Siddhartha Mishra",
+"Sujan Reddy",
+"Sumanta Patro",
+"Tanay Dixit",
+"Xudong Shen",
+"Chitta Baral",
+"Yejin Choi",
+"Noah A. Smith",
+"Hannaneh Hajishirzi",
+"Daniel Khashabi"
+],
+"published": "2022-04-16"
+},
+"2112.03558": {
+"title": "Graph Neural Controlled Differential Equations for Traffic Forecasting",
+"authors": [
+"Jeongwhan Choi",
+"Hwangyong Choi",
+"Jeehyun Hwang",
+"Noseong Park"
+],
+"published": "2021-12-07"
+},
+"2210.08402": {
+"title": "LAION-5B: An open large-scale dataset for training next generation image-text models",
+"authors": [
+"Christoph Schuhmann",
+"Romain Beaumont",
+"Richard Vencu",
+"Cade Gordon",
+"Ross Wightman",
+"Mehdi Cherti",
+"Theo Coombes",
+"Aarush Katta",
+"Clayton Mullis",
+"Mitchell Wortsman",
+"Patrick Schramowski",
+"Srivatsa Kundurthy",
+"Katherine Crowson",
+"Ludwig Schmidt",
+"Robert Kaczmarczyk",
+"Jenia Jitsev"
+],
+"published": "2022-10-16"
+},
+"2305.04224": {
+"title": "Visual Causal Scene Refinement for Video Question Answering",
+"authors": [
+"Yushen Wei",
+"Yang Liu",
+"Hong Yan",
+"Guanbin Li",
+"Liang Lin"
+],
+"published": "2023-05-07"
+},
+"2305.17225": {
+"title": "Causal Component Analysis",
+"authors": [
+"Liang Wendong",
+"Armin Keki\u0107",
+"Julius von K\u00fcgelgen",
+"Simon Buchholz",
+"Michel Besserve",
+"Luigi Gresele",
+"Bernhard Sch\u00f6lkopf"
+],
+"published": "2023-05-26"
+},
+"2310.19812": {
+"title": "Brain decoding: toward real-time reconstruction of visual perception",
+"authors": [
+"Yohann Benchetrit",
+"Hubert Banville",
+"Jean-R\u00e9mi King"
+],
+"published": "2023-10-18"
+},
+"2305.19962": {
+"title": "GANDiffFace: Controllable Generation of Synthetic Datasets for Face Recognition with Realistic Variations",
+"authors": [
+"Pietro Melzi",
+"Christian Rathgeb",
+"Ruben Tolosana",
+"Ruben Vera-Rodriguez",
+"Dominik Lawatsch",
+"Florian Domin",
+"Maxim Schaubert"
+],
+"published": "2023-05-31"
+},
+"2306.00542": {
+"title": "Nonparametric Identifiability of Causal Representations from Unknown Interventions",
+"authors": [
+"Julius von K\u00fcgelgen",
+"Michel Besserve",
+"Liang Wendong",
+"Luigi Gresele",
+"Armin Keki\u0107",
+"Elias Bareinboim",
+"David M. Blei",
+"Bernhard Sch\u00f6lkopf"
+],
+"published": "2023-06-01"
+},
+"cond-mat/0402423": {
+"title": "Hybrid method for simulating front propagation in reaction-diffusion systems",
+"authors": [
+"Esteban Moro"
+],
+"published": "2004-02-16"
+},
+"cs/0411003": {
+"title": "Applications of LDPC Codes to the Wiretap Channel",
+"authors": [
+"Andrew Thangaraj",
+"Souvik Dihidar",
+"A. R. Calderbank",
+"Steven McLaughlin",
+"Jean-Marc Merolla"
+],
+"published": "2004-11-02"
+},
+"cs/0506075": {
+"title": "Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales",
+"authors": [
+"Bo Pang",
+"Lillian Lee"
+],
+"published": "2005-06-17"
+},
+"2310.16046": {
+"title": "A Unified, Scalable Framework for Neural Population Decoding",
+"authors": [
+"Mehdi Azabou",
+"Vinam Arora",
+"Venkataramana Ganesh",
+"Ximeng Mao",
+"Santosh Nachimuthu",
+"Michael J. Mendelson",
+"Blake Richards",
+"Matthew G. Perich",
+"Guillaume Lajoie",
+"Eva L. Dyer"
+],
+"published": "2023-10-24"
+},
+"2306.07298": {
+"title": "Referring to Screen Texts with Voice Assistants",
+"authors": [
+"Shruti Bhargava",
+"Anand Dhoot",
+"Ing-Marie Jonsson",
+"Hoang Long Nguyen",
+"Alkesh Patel",
+"Hong Yu",
+"Vincent Renkens"
+],
+"published": "2023-06-10"
+},
+"quant-ph/9703054": {
+"title": "Simulation of Many-Body Fermi Systems on a Universal Quantum Computer",
+"authors": [
+"Daniel S. Abrams",
+"Seth Lloyd"
+],
+"published": "1997-03-28"
+},
+"cs/0409058": {
+"title": "A Sentimental Education: Sentiment Analysis Using Subjectivity Summarization Based on Minimum Cuts",
+"authors": [
+"Bo Pang",
+"Lillian Lee"
+],
+"published": "2004-09-29"
+}
+}

@@ -1,0 +1,191 @@
+{
+ "task_id": "D08",
+ "tabid": "e89a702e-0c3e-4cb0-9044-d7748444e7e2",
+ "caption": "Comparison of Defense Strategies",
+ "table": {
+  "Defense Type": {
+   "220546077": [
+    "Anomaly Detection"
+   ],
+   "245837821": [
+    "Anomaly Detection"
+   ],
+   "226246047": [
+    "Robust Aggregation"
+   ],
+   "250698889": [
+    "Robust Aggregation"
+   ],
+   "208157929": [
+    "Perturbation Mechanism"
+   ]
+  },
+  "Attack Type": {
+   "220546077": [
+    "Data Poisoning"
+   ],
+   "245837821": [
+    "Data Poisoning"
+   ],
+   "226246047": [
+    "Model Poisoning"
+   ],
+   "250698889": [
+    "Model Poisoning"
+   ],
+   "208157929": [
+    "Model Poisoning"
+   ]
+  },
+  "Defense Target": {
+   "220546077": [
+    "Label Flipping"
+   ],
+   "245837821": [
+    "Label Flipping"
+   ],
+   "226246047": [
+    "Backdoor Attacks"
+   ],
+   "250698889": [
+    "Untargeted Attacks"
+   ],
+   "208157929": [
+    "Backdoor Attacks"
+   ]
+  },
+  "Training Time Defenses": {
+   "220546077": [
+    "Yes"
+   ],
+   "245837821": [
+    "Yes"
+   ],
+   "226246047": [
+    "No"
+   ],
+   "250698889": [
+    "Yes"
+   ],
+   "208157929": [
+    "Yes"
+   ]
+  },
+  "Secure Aggregation": {
+   "220546077": [
+    "No"
+   ],
+   "245837821": [
+    "No"
+   ],
+   "226246047": [
+    "Yes"
+   ],
+   "250698889": [
+    "Yes"
+   ],
+   "208157929": [
+    "Yes"
+   ]
+  },
+  "Effect on Benign Clients": {
+   "220546077": [
+    "No"
+   ],
+   "245837821": [
+    "No"
+   ],
+   "226246047": [
+    "No"
+   ],
+   "250698889": [
+    "Yes"
+   ],
+   "208157929": [
+    "Yes"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2007.08432",
+   "title": "Data Poisoning Attacks Against Federated Learning Systems",
+   "authors": [
+    "Vale Tolpegin",
+    "Stacey Truex",
+    "Mehmet Emre Gursoy",
+    "Ling Liu"
+   ],
+   "published": "2020-07-16",
+   "s2_corpus_id": 220546077
+  },
+  {
+   "arxiv_id": "2201.02873",
+   "title": "LoMar: A Local Defense Against Poisoning Attack on Federated Learning",
+   "authors": [
+    "Xingyu Li",
+    "Zhe Qu",
+    "Shangqing Zhao",
+    "Bo Tang",
+    "Zhuo Lu",
+    "Yao Liu"
+   ],
+   "published": "2022-01-08",
+   "s2_corpus_id": 245837821
+  },
+  {
+   "arxiv_id": "2011.02167",
+   "title": "BaFFLe: Backdoor detection via Feedback-based Federated Learning",
+   "authors": [
+    "Sebastien Andreina",
+    "Giorgia Azzurra Marson",
+    "Helen Möllering",
+    "Ghassan Karame"
+   ],
+   "published": "2020-11-04",
+   "s2_corpus_id": 226246047
+  },
+  {
+   "arxiv_id": "2207.09209",
+   "title": "FLDetector: Defending Federated Learning Against Model Poisoning Attacks via Detecting Malicious Clients",
+   "authors": [
+    "Zaixi Zhang",
+    "Xiaoyu Cao",
+    "Jinyuan Jia",
+    "Neil Zhenqiang Gong"
+   ],
+   "published": "2022-07-19",
+   "s2_corpus_id": 250698889
+  },
+  {
+   "arxiv_id": "1911.07963",
+   "title": "Can You Really Backdoor Federated Learning?",
+   "authors": [
+    "Ziteng Sun",
+    "Peter Kairouz",
+    "Ananda Theertha Suresh",
+    "H. Brendan McMahan"
+   ],
+   "published": "2019-11-18",
+   "s2_corpus_id": 208157929
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Comparison and Evaluation of Defense Strategies",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Table {{table:e89a702e-0c3e-4cb0-9044-d7748444e7e2}}  illustrates the comparison of defense strategies by employing a number of aspects discussed below.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 6,
+     "end": 52,
+     "text": "{{table:e89a702e-0c3e-4cb0-9044-d7748444e7e2}}",
+     "ref_id": "e89a702e-0c3e-4cb0-9044-d7748444e7e2"
+    }
+   ]
+  }
+ ]
+}

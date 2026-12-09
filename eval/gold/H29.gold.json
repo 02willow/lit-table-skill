@@ -1,0 +1,165 @@
+{
+ "task_id": "H29",
+ "tabid": "edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2",
+ "caption": "Previous Deep Learning-Based WSI Works",
+ "table": {
+  "Model": {
+   "7466378": [
+    "CNN"
+   ],
+   "5038784": [
+    "CNN"
+   ],
+   "159041318": [
+    "CNN/ LSTM"
+   ],
+   "86088": [
+    "CNN"
+   ]
+  },
+  "Standards": {
+   "7466378": [
+    "WLAN, LTE, Radar"
+   ],
+   "5038784": [
+    "WiFi, Bluetooth, Zigbee"
+   ],
+   "159041318": [
+    "WiFi, Bluetooth, Zigbee"
+   ],
+   "86088": [
+    "WiFi, Bluetooth, Zigbee"
+   ]
+  },
+  "Signal Generation": {
+   "7466378": [
+    "Synthetic"
+   ],
+   "5038784": [
+    "Synthetic"
+   ],
+   "159041318": [
+    "OTW"
+   ],
+   "86088": [
+    "OTW"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1705.00462",
+   "title": "Spectrum Monitoring for Radar Bands using Deep Convolutional Neural Networks",
+   "authors": [
+    "Ahmed Selim",
+    "Francisco Paisana",
+    "Jerome A. Arokkiam",
+    "Yi Zhang",
+    "Linda Doyle",
+    "Luiz A. DaSilva"
+   ],
+   "published": "2017-05-01",
+   "s2_corpus_id": 7466378
+  },
+  {
+   "arxiv_id": "1712.03987",
+   "title": "End-to-end Learning from Spectrum Data: A Deep Learning approach for Wireless Signal Identification in Spectrum Monitoring applications",
+   "authors": [
+    "Merima Kulin",
+    "Tarik Kazaz",
+    "Ingrid Moerman",
+    "Eli de Poorter"
+   ],
+   "published": "2017-12-11",
+   "s2_corpus_id": 5038784
+  },
+  {
+   "arxiv_id": "1905.08054",
+   "title": "Deep Learning for Interference Identification: Band, Training SNR, and Sample Selection",
+   "authors": [
+    "Xiwen Zhang",
+    "Tolunay Seyfi",
+    "Shengtai Ju",
+    "Sharan Ramjee",
+    "Aly El Gamal",
+    "Yonina C. Eldar"
+   ],
+   "published": "2019-05-16",
+   "s2_corpus_id": 159041318
+  },
+  {
+   "arxiv_id": "1703.00737",
+   "title": "Wireless Interference Identification with Convolutional Neural Networks",
+   "authors": [
+    "Malte Schmidt",
+    "Dimitri Block",
+    "Uwe Meier"
+   ],
+   "published": "2017-03-02",
+   "s2_corpus_id": 86088
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Introduction",
+   "sec_number": "1",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "The goal of WSI is to identify the wireless standard, such as 4G LTE or IEEE 802.11, of an unknown signal. This differs from AMC because a wireless standard often includes many modulation types, which can be dynamically changed based on channel quality, transmit scheme, or other factors. Table {{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}  gives an overview of previous works in the area of deep learning-based WSI. In the table, synthetic refers to simulated signals with modeled channel impairments and OTA and OTW refer to over-the-air and over-the-wire signals, respectively.\nDeep neural networks (DNN), CNN, and long short-term memory (LSTM) recurrent neural networks (RNN) are commonly used deep learning architectures.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 295,
+     "end": 341,
+     "text": "{{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}",
+     "ref_id": "edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2"
+    }
+   ]
+  },
+  {
+   "section": "Introduction",
+   "sec_number": "1",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "Most of the previous works in Table {{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}  do not look at the full scope of a spectrum monitoring technology. With the exception of interference detection classifiers {{cite:0c13821}}, {{cite:9d0e248}}, the deep learning architectures used require the signal of interest to be isolated from all other signals in the spectrum to get an accurate classification. This can be particularly difficult if devices are interfering in time and frequency with one another. One solution is to isolate signals in time, frequency, and space using signal processing techniques prior to classification. However, signal isolation requires estimation of signal parameters, such as the number of signals interfering in time and frequency, the center frequency and bandwidth, and duration, which propagates estimation error to the classifier. In the case of deep learning classifiers, the loss in accuracy due to the estimation errors can be partially mitigated through data augmentation on the training dataset.\n",
+   "cite_spans": [
+    {
+     "start": 208,
+     "end": 224,
+     "text": "{{cite:0c13821}}",
+     "ref_id": "0c13821"
+    },
+    {
+     "start": 226,
+     "end": 242,
+     "text": "{{cite:9d0e248}}",
+     "ref_id": "9d0e248"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 36,
+     "end": 82,
+     "text": "{{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}",
+     "ref_id": "edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2"
+    }
+   ]
+  },
+  {
+   "section": "Introduction",
+   "sec_number": "1",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "In addition, the previous works in Table {{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}  are closed set, meaning they must classify signals as one of the standards included in the training set. The drawback to closed set classification is the inability to appropriately classify unknown signal standards that the classifier was not trained to recognize. In practice, the large amount of existing signal standards, combined with the perpetual development of new standards makes it difficult to include all signal classes in the training data. Therefore, a wireless standard classifier would need to identify signals it was not pretrained to classify to appropriately describe a signal environment.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 41,
+     "end": 87,
+     "text": "{{table:edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2}}",
+     "ref_id": "edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2"
+    }
+   ]
+  }
+ ]
+}

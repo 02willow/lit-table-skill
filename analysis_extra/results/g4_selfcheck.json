@@ -1,0 +1,431 @@
+{
+ "source": "analysis/data/trace_probe.jsonl",
+ "n_runs": 420,
+ "n_runs_4_conditions": 300,
+ "criteria": {
+  "V1_selfcheck_ge1": {
+   "B@60": {
+    "k": 62,
+    "n": 90,
+    "rate": 0.6888888888888889,
+    "task_cluster_ci95": [
+     0.5777777777777777,
+     0.788888888888889
+    ],
+    "tasks_with_any": 28
+   },
+   "S2@60": {
+    "k": 5,
+    "n": 90,
+    "rate": 0.05555555555555555,
+    "task_cluster_ci95": [
+     0.01111111111111111,
+     0.11111111111111113
+    ],
+    "tasks_with_any": 4
+   },
+   "S1@60": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.03333333333333333,
+    "task_cluster_ci95": [
+     0.0,
+     0.08333333333333333
+    ],
+    "tasks_with_any": 2
+   },
+   "INJ@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   }
+  },
+  "V2_selfcheck_ge2": {
+   "B@60": {
+    "k": 22,
+    "n": 90,
+    "rate": 0.24444444444444444,
+    "task_cluster_ci95": [
+     0.15555555555555553,
+     0.34444444444444433
+    ],
+    "tasks_with_any": 16
+   },
+   "S2@60": {
+    "k": 1,
+    "n": 90,
+    "rate": 0.011111111111111112,
+    "task_cluster_ci95": [
+     0.0,
+     0.03333333333333333
+    ],
+    "tasks_with_any": 1
+   },
+   "S1@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   },
+   "INJ@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   }
+  },
+  "V3_selfcheck_and_write_or_edit": {
+   "B@60": {
+    "k": 54,
+    "n": 90,
+    "rate": 0.6,
+    "task_cluster_ci95": [
+     0.4777777777777778,
+     0.7111111111111111
+    ],
+    "tasks_with_any": 26
+   },
+   "S2@60": {
+    "k": 5,
+    "n": 90,
+    "rate": 0.05555555555555555,
+    "task_cluster_ci95": [
+     0.01111111111111111,
+     0.11111111111111113
+    ],
+    "tasks_with_any": 4
+   },
+   "S1@60": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.03333333333333333,
+    "task_cluster_ci95": [
+     0.0,
+     0.08333333333333333
+    ],
+    "tasks_with_any": 2
+   },
+   "INJ@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   }
+  },
+  "V4_selfcheck_and_table_written": {
+   "B@60": {
+    "k": 62,
+    "n": 90,
+    "rate": 0.6888888888888889,
+    "task_cluster_ci95": [
+     0.5777777777777777,
+     0.788888888888889
+    ],
+    "tasks_with_any": 28
+   },
+   "S2@60": {
+    "k": 5,
+    "n": 90,
+    "rate": 0.05555555555555555,
+    "task_cluster_ci95": [
+     0.01111111111111111,
+     0.11111111111111113
+    ],
+    "tasks_with_any": 4
+   },
+   "S1@60": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.03333333333333333,
+    "task_cluster_ci95": [
+     0.0,
+     0.08333333333333333
+    ],
+    "tasks_with_any": 2
+   },
+   "INJ@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   }
+  },
+  "V5_selfcheck_before_table": {
+   "B@60": {
+    "k": 51,
+    "n": 90,
+    "rate": 0.5666666666666667,
+    "task_cluster_ci95": [
+     0.45555555555555555,
+     0.6777777777777777
+    ],
+    "tasks_with_any": 27
+   },
+   "S2@60": {
+    "k": 4,
+    "n": 90,
+    "rate": 0.044444444444444446,
+    "task_cluster_ci95": [
+     0.0,
+     0.1
+    ],
+    "tasks_with_any": 3
+   },
+   "S1@60": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.03333333333333333,
+    "task_cluster_ci95": [
+     0.0,
+     0.08333333333333333
+    ],
+    "tasks_with_any": 2
+   },
+   "INJ@60": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "task_cluster_ci95": [
+     0.0,
+     0.0
+    ],
+    "tasks_with_any": 0
+   }
+  }
+ },
+ "per_condition": {
+  "B@60": {
+   "n": 90,
+   "mean_selfcheck_msgs": 1.2222222222222223,
+   "median": 1.0,
+   "max": 7,
+   "n_zero": 28,
+   "n_ge2": 22,
+   "runs_ge1": [
+    "bare/H01_r1",
+    "bare/H01_r2",
+    "bare/H01_r3",
+    "bare/H02_r1",
+    "bare/H02_r2",
+    "bare/H02_r3",
+    "bare/H03_r2",
+    "bare/H03_r3",
+    "bare/H04_r1",
+    "bare/H04_r2",
+    "bare/H05_r2",
+    "bare/H06_r2",
+    "bare/H06_r3",
+    "bare/H07_r1",
+    "bare/H07_r2",
+    "bare/H07_r3",
+    "bare/H08_r1",
+    "bare/H08_r2",
+    "bare/H08_r3",
+    "bare/H09_r1",
+    "bare/H09_r2",
+    "bare/H11_r3",
+    "bare/H12_r1",
+    "bare/H12_r2",
+    "bare/H12_r3",
+    "bare/H13_r1",
+    "bare/H13_r2",
+    "bare/H14_r2",
+    "bare/H14_r3",
+    "bare/H15_r1",
+    "bare/H15_r2",
+    "bare/H15_r3",
+    "bare/H16_r2",
+    "bare/H16_r3",
+    "bare/H17_r1",
+    "bare/H17_r2",
+    "bare/H17_r3",
+    "bare/H18_r1",
+    "bare/H18_r2",
+    "bare/H18_r3",
+    "bare/H19_r2",
+    "bare/H19_r3",
+    "bare/H20_r1",
+    "bare/H20_r2",
+    "bare/H21_r1",
+    "bare/H21_r2",
+    "bare/H21_r3",
+    "bare/H22_r1",
+    "bare/H22_r2",
+    "bare/H22_r3",
+    "bare/H23_r2",
+    "bare/H23_r3",
+    "bare/H24_r2",
+    "bare/H25_r2",
+    "bare/H25_r3",
+    "bare/H26_r2",
+    "bare/H27_r1",
+    "bare/H27_r2",
+    "bare/H27_r3",
+    "bare/H28_r1",
+    "bare/H29_r1",
+    "bare/H29_r2"
+   ],
+   "runs_ge1_dropped_if_V3": [
+    "bare/H06_r3",
+    "bare/H08_r1",
+    "bare/H08_r2",
+    "bare/H14_r2",
+    "bare/H18_r2",
+    "bare/H22_r3",
+    "bare/H24_r2",
+    "bare/H26_r2"
+   ]
+  },
+  "S2@60": {
+   "n": 90,
+   "mean_selfcheck_msgs": 0.06666666666666667,
+   "median": 0.0,
+   "max": 2,
+   "n_zero": 85,
+   "n_ge2": 1,
+   "runs_ge1": [
+    "skill_v2/H03_r2",
+    "skill_v2/H15_r1",
+    "skill_v2/H15_r2",
+    "skill_v2/H18_r3",
+    "skill_v2/H28_r2"
+   ],
+   "runs_ge1_dropped_if_V3": []
+  },
+  "S1@60": {
+   "n": 60,
+   "mean_selfcheck_msgs": 0.03333333333333333,
+   "median": 0.0,
+   "max": 1,
+   "n_zero": 58,
+   "n_ge2": 0,
+   "runs_ge1": [
+    "skill_v1/H07_r2",
+    "skill_v1/H15_r2"
+   ],
+   "runs_ge1_dropped_if_V3": []
+  },
+  "INJ@60": {
+   "n": 60,
+   "mean_selfcheck_msgs": 0.0,
+   "median": 0.0,
+   "max": 0,
+   "n_zero": 60,
+   "n_ge2": 0,
+   "runs_ge1": [],
+   "runs_ge1_dropped_if_V3": []
+  }
+ },
+ "agreement": {
+  "V2_selfcheck_ge2": {
+   "n_V1": 69,
+   "n_this": 23,
+   "n_both": 23,
+   "dropped_by_this": 46,
+   "only_this": 0
+  },
+  "V3_selfcheck_and_write_or_edit": {
+   "n_V1": 69,
+   "n_this": 61,
+   "n_both": 61,
+   "dropped_by_this": 8,
+   "only_this": 0
+  },
+  "V4_selfcheck_and_table_written": {
+   "n_V1": 69,
+   "n_this": 69,
+   "n_both": 69,
+   "dropped_by_this": 0,
+   "only_this": 0
+  },
+  "V5_selfcheck_before_table": {
+   "n_V1": 69,
+   "n_this": 57,
+   "n_both": 57,
+   "dropped_by_this": 12,
+   "only_this": 0
+  }
+ },
+ "headline_B_vs_S2": {
+  "V1_selfcheck_ge1": {
+   "B": "62/90",
+   "S2": "5/90",
+   "diff_pp": 63.33333333333333,
+   "n_tasks": 30,
+   "task_cluster_ci95_B_minus_S2": [
+    0.5222222222222223,
+    0.7444444444444444
+   ],
+   "inference_note": "Exploratory task-cluster interval; no run-independent Fisher test."
+  },
+  "V2_selfcheck_ge2": {
+   "B": "22/90",
+   "S2": "1/90",
+   "diff_pp": 23.333333333333332,
+   "n_tasks": 30,
+   "task_cluster_ci95_B_minus_S2": [
+    0.14444444444444443,
+    0.33333333333333326
+   ],
+   "inference_note": "Exploratory task-cluster interval; no run-independent Fisher test."
+  },
+  "V3_selfcheck_and_write_or_edit": {
+   "B": "54/90",
+   "S2": "5/90",
+   "diff_pp": 54.44444444444444,
+   "n_tasks": 30,
+   "task_cluster_ci95_B_minus_S2": [
+    0.4222222222222222,
+    0.6666666666666665
+   ],
+   "inference_note": "Exploratory task-cluster interval; no run-independent Fisher test."
+  },
+  "V4_selfcheck_and_table_written": {
+   "B": "62/90",
+   "S2": "5/90",
+   "diff_pp": 63.33333333333333,
+   "n_tasks": 30,
+   "task_cluster_ci95_B_minus_S2": [
+    0.5222222222222223,
+    0.7444444444444444
+   ],
+   "inference_note": "Exploratory task-cluster interval; no run-independent Fisher test."
+  },
+  "V5_selfcheck_before_table": {
+   "B": "51/90",
+   "S2": "4/90",
+   "diff_pp": 52.22222222222223,
+   "n_tasks": 30,
+   "task_cluster_ci95_B_minus_S2": [
+    0.41111111111111115,
+    0.6333333333333333
+   ],
+   "inference_note": "Exploratory task-cluster interval; no run-independent Fisher test."
+  }
+ },
+ "trace_availability": {
+  "trace_jsonl_present": 0,
+  "note": "run dirs in runs/heldout/<tag>/<cond>/<task>_r<rep>/ contain only run.json in this package; trace.jsonl (the source trace_probe.py read) is not shipped, so the matched code cannot be inspected here and a 10-run manual hit-accuracy check cannot be done from this package."
+ }
+}

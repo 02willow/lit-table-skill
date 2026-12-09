@@ -1,0 +1,31 @@
+{
+ "task_id": "H22",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "I need a comparison table of these 3 papers for my report: arXiv:1411.7766, arXiv:1705.08421, arXiv:1212.0402. Please use these columns: Data Types; # Classes; Label Types; Context Types/Levels. Topic: \"Summary of datasets used by context-based approaches in both image-based and video-based tasks.\".",
+ "papers": [
+  {
+   "arxiv_id": "1411.7766"
+  },
+  {
+   "arxiv_id": "1705.08421"
+  },
+  {
+   "arxiv_id": "1212.0402"
+  }
+ ],
+ "expected_aspects": [
+  "Data Types",
+  "# Classes",
+  "Label Types",
+  "Context Types/Levels"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "f830ac3d-7ffc-4991-93fa-1ff0008d09ea",
+  "source_paper_arxiv": "2302.05011v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

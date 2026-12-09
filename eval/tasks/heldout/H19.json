@@ -1,0 +1,33 @@
+{
+ "task_id": "H19",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这4篇论文的对比表，用在我课程报告的 related work 里：arXiv:1506.01497, arXiv:1605.06409, arXiv:1905.02244, arXiv:1904.07850。主题大概是“Overview of Pedestrian Detection Models.”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "1506.01497"
+  },
+  {
+   "arxiv_id": "1605.06409"
+  },
+  {
+   "arxiv_id": "1905.02244"
+  },
+  {
+   "arxiv_id": "1904.07850"
+  }
+ ],
+ "expected_aspects": [
+  "Classifier",
+  "Training Data",
+  "Weights Source"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "e6fd8dbe-f2fa-493c-8ffb-cee7322295fc",
+  "source_paper_arxiv": "2205.04812v3",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

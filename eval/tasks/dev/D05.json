@@ -1,0 +1,33 @@
+{
+ "task_id": "D05",
+ "split": "dev",
+ "aspect_mode": "open",
+ "request": "Can you put together a literature table comparing arXiv:1405.0312, arXiv:1906.06195, arXiv:1804.00607? I want to understand how they differ w.r.t. \"CNN-based methods for dense feature extraction\". Choose sensible columns.",
+ "papers": [
+  {
+   "arxiv_id": "1405.0312"
+  },
+  {
+   "arxiv_id": "1906.06195"
+  },
+  {
+   "arxiv_id": "1804.00607"
+  }
+ ],
+ "expected_aspects": [
+  "Method",
+  "Year",
+  "Input",
+  "Desc dim",
+  "Architecture",
+  "Training scheme"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "14ae27c0-2c2c-495e-b1f4-764289b0c31d",
+  "source_paper_arxiv": "2309.11156v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

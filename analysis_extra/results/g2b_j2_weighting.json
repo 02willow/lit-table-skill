@@ -1,0 +1,61 @@
+{
+ "definitions": {
+  "run_level": "对全部有 J2 记录的 run 取算术均值（G2 主脚本口径，n=82/89）",
+  "task_level": "先按 task 求均值、再对 30 个 task 求均值（analyze.py L110-113，正文口径）",
+  "task_level_delivered": "同上但只计 delivered==1 的 run（analyze.py L114-116）"
+ },
+ "B@60": {
+  "n_runs_with_J2": 83,
+  "run_level_mean": 4.686746987951807,
+  "run_level_sd": 0.7144452195862168,
+  "task_level_mean": 4.655555555555555,
+  "task_level_ci95": [
+   4.344444444444445,
+   4.877777777777778
+  ],
+  "task_level_n_tasks": 30,
+  "task_level_delivered_mean": 4.655555555555555,
+  "task_level_delivered_n_tasks": 30,
+  "stats_json_J2_mean": 4.655555555555555,
+  "stats_json_J2_delivered_mean": 4.655555555555555
+ },
+ "S2@60": {
+  "n_runs_with_J2": 89,
+  "run_level_mean": 4.213483146067416,
+  "run_level_sd": 0.6301498759739542,
+  "task_level_mean": 4.205555555555556,
+  "task_level_ci95": [
+   4.033333333333334,
+   4.377777777777778
+  ],
+  "task_level_n_tasks": 30,
+  "task_level_delivered_mean": 4.205555555555556,
+  "task_level_delivered_n_tasks": 30,
+  "stats_json_J2_mean": 4.205555555555556,
+  "stats_json_J2_delivered_mean": 4.205555555555556
+ },
+ "gap": {
+  "run_level_gap": -0.47326384188439086,
+  "task_level_gap": -0.4499999999999993,
+  "task_level_paired_delivered": {
+   "mean_diff": -0.45000000000000007,
+   "ci95": [
+    -0.6555555555555556,
+    -0.18333333333333343
+   ],
+   "wilcoxon_p": 0.0002982311925613747,
+   "n_nonzero": 24,
+   "d_z": -0.6648330068770976,
+   "n_tasks": 30
+  },
+  "stats_json_dJ2_delivered": {
+   "mean_diff": -0.45000000000000007,
+   "ci95": [
+    -0.6555555555555556,
+    -0.18333333333333343
+   ],
+   "wilcoxon_p": 0.0002982311925613747
+  },
+  "max_abs_reproduction_error": 0.0
+ }
+}

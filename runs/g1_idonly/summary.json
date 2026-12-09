@@ -1,0 +1,76 @@
+{
+ "rows": [
+  {
+   "run": "g1_idonly__bare__D01__r1",
+   "cond": "bare",
+   "task": "D01",
+   "valid": 0,
+   "UCR": 1.0,
+   "MER": 1.0,
+   "NFR": null,
+   "quotes_ok": "0/0",
+   "parse": "none",
+   "status": "error_max_turns",
+   "turns": 31,
+   "in_hit": 2647296,
+   "in_miss": 72054,
+   "out": 10834,
+   "cny": 0.16834,
+   "sec": 1055.0,
+   "skill": false
+  },
+  {
+   "run": "g1_idonly__bare__D02__r1",
+   "cond": "bare",
+   "task": "D02",
+   "valid": 1,
+   "UCR": 0.0,
+   "MER": 0.0,
+   "NFR": 0.0,
+   "quotes_ok": "27/28",
+   "parse": "json",
+   "status": "ok",
+   "turns": 12,
+   "in_hit": 1554816,
+   "in_miss": 52399,
+   "out": 14123,
+   "cny": 0.13999,
+   "sec": 748.7,
+   "skill": false
+  },
+  {
+   "run": "g1_idonly__bare__D03__r1",
+   "cond": "bare",
+   "task": "D03",
+   "valid": 0,
+   "UCR": 1.0,
+   "MER": 1.0,
+   "NFR": null,
+   "quotes_ok": "0/0",
+   "parse": "none",
+   "status": "error_max_turns",
+   "turns": 31,
+   "in_hit": 897664,
+   "in_miss": 43154,
+   "out": 6643,
+   "cny": 0.08768,
+   "sec": 494.0,
+   "skill": false
+  }
+ ],
+ "summary": {
+  "bare": {
+   "n": 3,
+   "UCR_mean": 0.6666666666666666,
+   "MER_mean": 0.6666666666666666,
+   "valid_rate": 0.3333333333333333,
+   "cny_mean": 0.13200333333333333,
+   "cny_total": 0.39601,
+   "turns_mean": 24.666666666666668,
+   "sec_mean": 765.9,
+   "skill_trigger_rate": 0,
+   "out_tokens_mean": 10533.333333333334,
+   "in_tokens_mean": 1755794.3333333333
+  }
+ }
+}

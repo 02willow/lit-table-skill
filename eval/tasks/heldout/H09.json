@@ -1,0 +1,31 @@
+{
+ "task_id": "H09",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 3 papers: arXiv:1307.5336, arXiv:1909.06146, arXiv:2009.13081? The topic is roughly: \"Summary of the four domain-specific datasets used in our experiments.\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "1307.5336"
+  },
+  {
+   "arxiv_id": "1909.06146"
+  },
+  {
+   "arxiv_id": "2009.13081"
+  }
+ ],
+ "expected_aspects": [
+  "Domain",
+  "Task",
+  "Size (train/test)",
+  "Metric"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "202c2922-27de-44cf-8c29-aa5759cda3b0",
+  "source_paper_arxiv": "2310.20153v1",
+  "source_primary_category": "cs.CL"
+ },
+ "stratum_domain": "NLP"
+}

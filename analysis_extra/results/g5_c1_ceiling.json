@@ -1,0 +1,145 @@
+{
+ "ceiling": {
+  "max_achievable_dUCR_if_S2_zero": -0.11687456969319714,
+  "note": "= -(B@60 的 task 均值 UCR 全样本均值)；S2 全零时的理论最大降幅",
+  "n_tasks": 30,
+  "tasks_ceiling_zero": 11,
+  "tasks_ceiling_lt_015": 24,
+  "ceiling_per_task_quantiles": {
+   "min": -0.7058823529411765,
+   "q25": -0.07916666666666666,
+   "median": -0.020370370370370372,
+   "q75": -0.0,
+   "max": -0.0
+  },
+  "baseline_UCR_task_mean_mean": 0.11687456969319714,
+  "baseline_UCR_task_mean_median": 0.020370370370370372
+ },
+ "observed": {
+  "UCR_B60_mean": 0.11687456969319714,
+  "UCR_S2_60_mean": 0.012666666666666666,
+  "dUCR": -0.10420790302653048,
+  "dUCR_ci95": [
+   -0.17601526734431147,
+   -0.04539837644653825
+  ],
+  "dUCR_wilcoxon_p": 0.00021209589919181417,
+  "dUCR_d_z": -0.5522209755620684,
+  "dUCR_n_nonzero": 19,
+  "relative_reduction_of_means": 0.8916217043629129,
+  "fraction_of_ceiling_achieved": 0.8916217043629129,
+  "one_sided_95_upper": -0.05290314454064458
+ },
+ "criteria": {
+  "abs_dUCR_le_minus_0.15": {
+   "threshold": -0.15,
+   "observed": -0.10420790302653048,
+   "met": false,
+   "note": "天花板 -0.1169 < |阈值|，故本条在任何情况下都不可能满足"
+  },
+  "relative_reduction_ge_40pct": {
+   "threshold": 0.4,
+   "observed": 0.8916217043629129,
+   "met": true
+  },
+  "wilcoxon_p_lt_0.05": {
+   "threshold": 0.05,
+   "observed": 0.00021209589919181417,
+   "met": true
+  },
+  "bootstrap_ci_upper_lt_0": {
+   "threshold": 0.0,
+   "observed": -0.04539837644653825,
+   "met": true
+  }
+ },
+ "alternative_criteria": {
+  "abs_le_-0.05": {
+   "threshold": -0.05,
+   "observed": -0.10420790302653048,
+   "met": true
+  },
+  "abs_le_-0.10": {
+   "threshold": -0.1,
+   "observed": -0.10420790302653048,
+   "met": true
+  },
+  "abs_le_-0.117": {
+   "threshold": -0.117,
+   "observed": -0.10420790302653048,
+   "met": false
+  },
+  "abs_le_-0.15": {
+   "threshold": -0.15,
+   "observed": -0.10420790302653048,
+   "met": false
+  },
+  "ceiling_frac_ge_50pct": {
+   "threshold": 0.5,
+   "observed": 0.8916217043629129,
+   "met": true
+  },
+  "ceiling_frac_ge_80pct": {
+   "threshold": 0.8,
+   "observed": 0.8916217043629129,
+   "met": true
+  }
+ },
+ "required_baseline": {
+  "needed_UCR_B_for_minus_0.15_with_S2_at_observed": 0.16266666666666665,
+  "observed_UCR_B": 0.11687456969319714,
+  "shortfall": 0.04579209697346952,
+  "needed_UCR_B_for_minus_0.15_with_S2_at_zero": 0.15,
+  "note": "若 S2 保持在实测 0.01267，B 需 ≥ 0.1627 才可能达到 -0.15"
+ },
+ "per_task": {
+  "n_tasks": 30,
+  "n_tasks_no_room_B_zero": 11,
+  "n_tasks_improved": 18,
+  "n_tasks_equal": 11,
+  "n_tasks_worse": 1,
+  "n_tasks_at_full_ceiling": 27,
+  "median_B_UCR_per_task": 0.020370370370370372
+ },
+ "concentration": {
+  "task_with_largest_drop": "H21",
+  "task_largest_drop_value": -0.7058823529411765,
+  "share_of_total_drop_top1": 0.22579296849218328,
+  "share_of_total_drop_top3": 0.5509975633899528,
+  "top3_tasks": [
+   "H21",
+   "H01",
+   "H03"
+  ],
+  "top3_drops": [
+   -0.7058823529411765,
+   -0.6666666666666666,
+   -0.35000000000000003
+  ],
+  "mean_dUCR_excl_top1": -0.08346050820188751,
+  "relative_reduction_excl_top1": 0.8643029060342884,
+  "UCR_B_mean_excl_top1": 0.09656395647774958,
+  "UCR_S2_mean_excl_top1": 0.01310344827586207,
+  "median_dUCR_per_task": -0.01759259259259259
+ },
+ "ucr_alt_variant": {
+  "dUCR_alt": -0.08812037037037038,
+  "ci95": [
+   -0.1632902777777778,
+   -0.0262650462962963
+  ],
+  "p": 0.032497158327498034,
+  "baseline_UCR_alt": 0.12473765432098766,
+  "ceiling": -0.12473765432098766,
+  "fraction_of_ceiling": 0.7064456266237783
+ },
+ "dev_ceiling": {
+  "path": "runs/dev_bare60/summary.json -> rows[].UCR",
+  "n_runs_delivered": 8,
+  "UCR_mean": 0.020875,
+  "UCR_max": 0.125,
+  "n_tasks_total": 8,
+  "note": "dev 上 bare 的 UCR 均值即 dev 侧天花板绝对值"
+ },
+ "claims_dev_ucr_stated": 0.021
+}

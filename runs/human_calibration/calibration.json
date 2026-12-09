@@ -1,0 +1,485 @@
+{
+ "meta": {
+  "script": "analyze_human_calibration.py",
+  "generated_at_utc": "2026-12-03T08:11:58+00:00",
+  "inputs": {
+   "sheet": {
+    "path": "tasks/c19f89c9-b75f-4260-a811-ecf0e5dc9d65/inputs/rating_sheet_merged.csv",
+    "sha256": "668f7560bf27e30bbd6b4fe4477d89cb697aea1fbcfe8d75bb6ff53e19850fa3"
+   },
+   "key": {
+    "path": "a9/pkg/06_人工标注包_待你完成/human_calibration/key_DO_NOT_OPEN.csv",
+    "sha256": "252e9d961a2b5717e64a5de2a11b827d8d4f82b97c31a4ae320e95f6328b3dc3"
+   }
+  },
+  "bootstrap": {
+   "n_boot": 5000,
+   "seed": 20261127,
+   "primary_unit": "judged cell, post-stratified by the six design strata"
+  },
+  "population_constants": {
+   "bare|yes": 842,
+   "bare|partial": 418,
+   "bare|no": 81,
+   "skill_v2|yes": 1178,
+   "skill_v2|partial": 274,
+   "skill_v2|no": 70
+  }
+ },
+ "checks": {
+  "n_rows": 100,
+  "unique_item_ids": 100,
+  "item_ids_all_in_key": true,
+  "blank_labels": 0,
+  "invalid_labels": 0,
+  "blind_sheet_exists": true,
+  "blind_sheet_n": 100,
+  "blind_sheet_quotes_identical": 100
+ },
+ "population_check": {
+  "source": "a9/pkg/03_代码仓库_可复现/runs/heldout/ho_strict_scr.summary.json",
+  "observed": {
+   "bare|yes": 842,
+   "bare|partial": 418,
+   "bare|no": 81,
+   "skill_v2|yes": 1178,
+   "skill_v2|partial": 274,
+   "skill_v2|no": 70
+  },
+  "matches_protocol_constants": true,
+  "judged_total": 2863
+ },
+ "coverage": {
+  "n_cells": 100,
+  "by_condition": {
+   "skill_v2": 50,
+   "bare": 50
+  },
+  "n_tasks": 27,
+  "n_tasks_by_condition": {
+   "bare": 23,
+   "skill_v2": 25
+  },
+  "tasks_by_condition": {
+   "bare": [
+    "H01",
+    "H04",
+    "H05",
+    "H06",
+    "H08",
+    "H09",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H22",
+    "H23",
+    "H25",
+    "H26",
+    "H27",
+    "H28",
+    "H30"
+   ],
+   "skill_v2": [
+    "H01",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "H24",
+    "H25",
+    "H26",
+    "H27",
+    "H28",
+    "H30"
+   ]
+  },
+  "n_runs": 75,
+  "cells_per_run_histogram": {
+   "1": 58,
+   "2": 11,
+   "3": 4,
+   "4": 2
+  },
+  "max_cells_per_run": 4,
+  "runs_over_two_cells": {
+   "ho_bare_t60__bare__H17__r3": 3,
+   "ho_bare_t60__bare__H15__r2": 3,
+   "ho_skill_v2_t60__skill_v2__H08__r2": 3,
+   "ho_bare_t60__bare__H30__r2": 3,
+   "ho_skill_v2_t60__skill_v2__H08__r3": 4,
+   "ho_skill_v2_t60__skill_v2__H09__r3": 4
+  },
+  "n_distinct_columns": 76,
+  "n_distinct_arxiv_ids": 69,
+  "strata": {
+   "bare|yes": {
+    "population": 842,
+    "sampled": 25,
+    "human_yes": 1,
+    "human_partial": 24,
+    "human_no": 0
+   },
+   "bare|partial": {
+    "population": 418,
+    "sampled": 15,
+    "human_yes": 0,
+    "human_partial": 15,
+    "human_no": 0
+   },
+   "bare|no": {
+    "population": 81,
+    "sampled": 10,
+    "human_yes": 0,
+    "human_partial": 3,
+    "human_no": 7
+   },
+   "skill_v2|yes": {
+    "population": 1178,
+    "sampled": 25,
+    "human_yes": 13,
+    "human_partial": 12,
+    "human_no": 0
+   },
+   "skill_v2|partial": {
+    "population": 274,
+    "sampled": 15,
+    "human_yes": 0,
+    "human_partial": 15,
+    "human_no": 0
+   },
+   "skill_v2|no": {
+    "population": 70,
+    "sampled": 10,
+    "human_yes": 2,
+    "human_partial": 1,
+    "human_no": 7
+   }
+  }
+ },
+ "labels": {
+  "rater_A": {
+   "partial": 70,
+   "no": 14,
+   "yes": 16
+  },
+  "rater_B": {
+   "yes": 18,
+   "partial": 69,
+   "no": 13
+  },
+  "consensus": {
+   "partial": 70,
+   "no": 14,
+   "yes": 16
+  },
+  "llm": {
+   "yes": 50,
+   "no": 20,
+   "partial": 30
+  }
+ },
+ "inter_rater": {
+  "three_way": {
+   "kappa": 0.9361702127659574,
+   "observed_agreement": 0.97,
+   "expected_agreement": 0.53,
+   "n": 100,
+   "marginals_a": {
+    "yes": 16,
+    "partial": 70,
+    "no": 14
+   },
+   "marginals_b": {
+    "yes": 18,
+    "partial": 69,
+    "no": 13
+   },
+   "ci95": {
+    "lo": 0.8549323017408123,
+    "hi": 1.0,
+    "median": 0.9388004895960832,
+    "n_boot": 5000,
+    "seed": 20261127,
+    "unit": "judged cell (n=100, with replacement)"
+   }
+  },
+  "strict": {
+   "kappa": 0.9291784702549575,
+   "observed_agreement": 0.98,
+   "expected_agreement": 0.7176,
+   "n": 100,
+   "marginals_a": {
+    "yes": 16,
+    "not": 84
+   },
+   "marginals_b": {
+    "yes": 18,
+    "not": 82
+   },
+   "ci95": {
+    "lo": 0.8135487880671223,
+    "hi": 1.0,
+    "median": 0.935064935064935,
+    "n_boot": 5000,
+    "seed": 20261127,
+    "unit": "judged cell (n=100, with replacement)"
+   }
+  },
+  "weighted_linear": 0.941860465116279,
+  "n_agreed": 97,
+  "disagreements": [
+   {
+    "item_id": "C001",
+    "rater_A": "partial",
+    "rater_B": "yes",
+    "llm": "yes",
+    "condition": "skill_v2"
+   },
+   {
+    "item_id": "C069",
+    "rater_A": "no",
+    "rater_B": "partial",
+    "llm": "no",
+    "condition": "bare"
+   },
+   {
+    "item_id": "C084",
+    "rater_A": "partial",
+    "rater_B": "yes",
+    "llm": "yes",
+    "condition": "bare"
+   }
+  ]
+ },
+ "human_vs_llm": {
+  "three_way": {
+   "kappa": 0.3841642228739003,
+   "observed_agreement": 0.58,
+   "expected_agreement": 0.318,
+   "n": 100,
+   "marginals_a": {
+    "yes": 16,
+    "partial": 70,
+    "no": 14
+   },
+   "marginals_b": {
+    "yes": 50,
+    "partial": 30,
+    "no": 20
+   },
+   "ci95": {
+    "lo": 0.26514697060587883,
+    "hi": 0.5024875621890548,
+    "median": 0.38162544169611307,
+    "n_boot": 5000,
+    "seed": 20261127,
+    "unit": "judged cell (n=100, with replacement)"
+   }
+  },
+  "strict": {
+   "kappa": 0.24,
+   "observed_agreement": 0.62,
+   "expected_agreement": 0.5,
+   "n": 100,
+   "marginals_a": {
+    "yes": 16,
+    "not": 84
+   },
+   "marginals_b": {
+    "yes": 50,
+    "not": 50
+   },
+   "ci95": {
+    "lo": 0.1030534351145038,
+    "hi": 0.38524590163934413,
+    "median": 0.23678332092330598,
+    "n_boot": 5000,
+    "seed": 20261127,
+    "unit": "judged cell (n=100, with replacement)"
+   }
+  },
+  "weighted_linear": 0.43877551020408173,
+  "confusion_llm_rows_human_cols": {
+   "yes": {
+    "yes": 14,
+    "partial": 36,
+    "no": 0
+   },
+   "partial": {
+    "yes": 0,
+    "partial": 30,
+    "no": 0
+   },
+   "no": {
+    "yes": 2,
+    "partial": 4,
+    "no": 14
+   }
+  },
+  "ordinal_displacement": {
+   "human_stricter_cells": 36,
+   "equal_cells": 58,
+   "human_more_lenient_cells": 6,
+   "sign_test_p_two_sided": 2.8288777684792876e-06,
+   "mean_human_severity": 1.02,
+   "mean_llm_severity": 1.3
+  },
+  "llm_yes_cells_graded_by_human": {
+   "bare": {
+    "n": 25,
+    "human_yes": 1,
+    "human_partial": 24,
+    "human_no": 0
+   },
+   "skill_v2": {
+    "n": 25,
+    "human_yes": 13,
+    "human_partial": 12,
+    "human_no": 0
+   }
+  },
+  "reverse_errors": [
+   {
+    "item_id": "C033",
+    "condition": "skill_v2",
+    "column": "Monotonic"
+   },
+   {
+    "item_id": "C056",
+    "condition": "skill_v2",
+    "column": "Variant type"
+   }
+  ]
+ },
+ "shares": {
+  "llm_population_share_yes": {
+   "bare": 0.627889634601044,
+   "skill_v2": 0.7739816031537451,
+   "diff": 0.14609196855270112
+  },
+  "llm_observed_cells_share_yes": {
+   "bare": 0.5,
+   "skill_v2": 0.5
+  },
+  "human_raw_cells_share_yes": {
+   "bare": 0.02,
+   "skill_v2": 0.3,
+   "diff": 0.27999999999999997
+  },
+  "human_reweighted_share_yes": {
+   "bare": 0.02511558538404176,
+   "skill_v2": 0.41166885676741133,
+   "diff": 0.3865532713833696,
+   "ci95_per_condition": {
+    "bare": {
+     "lo": 0.0,
+     "hi": 0.07534675615212527
+    },
+    "skill_v2": {
+     "lo": 0.2568725361366623,
+     "hi": 0.5664651773981603
+    }
+   },
+   "ci95_diff": {
+    "pooled": {
+     "lo": 0.22623850414654614,
+     "hi": 0.5500073003358155,
+     "median": 0.3876405412635559,
+     "n_boot": 5000,
+     "seed": 20261127
+    },
+    "strata": {
+     "lo": 0.22715773918888857,
+     "hi": 0.5401051248357425,
+     "median": 0.3865532713833696,
+     "n_boot": 5000,
+     "seed": 20261127
+    },
+    "condition": {
+     "lo": 0.2250097403138262,
+     "hi": 0.5488601206606383,
+     "median": 0.3885619608067189,
+     "n_boot": 5000,
+     "seed": 20261127
+    },
+    "cluster": {
+     "lo": 0.1994283760063509,
+     "hi": 0.5569523615549538,
+     "median": 0.3844224694466282,
+     "n_boot": 5000,
+     "seed": 20261127
+    }
+   },
+   "ci95_diff_normal": {
+    "lo": 0.2270804096916283,
+    "hi": 0.5460261330751108,
+    "se": 0.08136520004941054,
+    "unit": "normal approximation, binomial within stratum"
+   },
+   "n_cells_per_condition": {
+    "bare": 50,
+    "skill_v2": 50
+   }
+  },
+  "human_reweighted_lenient_share": {
+   "bare": 0.49141685309470545,
+   "skill_v2": 0.6897371879106439,
+   "diff": 0.19832033481593841,
+   "note": "partial counts 0.5; scale sensitivity only, not a pre-registered quantity"
+  },
+  "fisher_raw_cells_bare_vs_v2": 0.00017455770072532386
+ },
+ "c6": {
+  "prereg": {
+   "claim": "CLAIMS.md:133 — delta strict SCR (S2 - B) at @60 >= +0.10",
+   "evidence_bar": "CLAIMS.md:52 — kappa(LLM, human) >= 0.6 OR delta SCR > 0 reproduced on the human subset",
+   "protocol_conflict": "PROTOCOL.md:36 attaches the 0.6 threshold to the inter-rater kappa; the preregistration attaches it to the human-LLM kappa."
+  },
+  "judge_side": {
+   "source": "a9/pkg/03_代码仓库_可复现/analysis/stats.json",
+   "mean_bare": 0.5644139707805859,
+   "mean_skill_v2": 0.7642197296072426,
+   "mean_diff": 0.19980575882665663,
+   "ci95": [
+    0.13906571800924872,
+    0.2678979699198481
+   ],
+   "wilcoxon_p": 2.0489096641540527e-07,
+   "n_tasks": 30
+  },
+  "gate": {
+   "kappa_branch_met": false,
+   "kappa_branch_value": 0.3841642228739003,
+   "strict_kappa_value": 0.24,
+   "delta_branch_met": true,
+   "delta_branch_value": 0.3865532713833696,
+   "delta_branch_ci95": [
+    0.22623850414654614,
+    0.5500073003358155
+   ],
+   "verdict": "supported_in_direction",
+   "verdict_note": "judge-side threshold met; human audit reproduces the sign but not the absolute scale; the human-LLM kappa branch is not met."
+  }
+ }
+}

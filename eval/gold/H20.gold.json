@@ -1,0 +1,192 @@
+{
+ "task_id": "H20",
+ "tabid": "f3280b24-6009-450a-8c7c-f80147982fe5",
+ "caption": "The collected MSF systems. Performance of each system is evaluated by task-specific metrics (detailed in Sec. ).",
+ "table": {
+  "Task": {
+   "67877129": [
+    "Object Detection"
+   ],
+   "221447417": [
+    "Object Detection"
+   ],
+   "236965670": [
+    "Object Tracking"
+   ],
+   "247084439": [
+    "Object Tracking"
+   ],
+   "233033396": [
+    "Depth Completion"
+   ]
+  },
+  "Fusion": {
+   "67877129": [
+    "Weak"
+   ],
+   "221447417": [
+    "Late"
+   ],
+   "236965670": [
+    "Deep"
+   ],
+   "247084439": [
+    "Late"
+   ],
+   "233033396": [
+    "Deep"
+   ]
+  },
+  "Year": {
+   "67877129": [
+    "2019"
+   ],
+   "221447417": [
+    "2020"
+   ],
+   "236965670": [
+    "2021"
+   ],
+   "247084439": [
+    "2022"
+   ],
+   "233033396": [
+    "2021"
+   ]
+  },
+  "Modality": {
+   "67877129": [
+    "C+L"
+   ],
+   "221447417": [
+    "C+L"
+   ],
+   "236965670": [
+    "C+L"
+   ],
+   "247084439": [
+    "C+L"
+   ],
+   "233033396": [
+    "C+L"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1903.01864",
+   "title": "Frustum ConvNet: Sliding Frustums to Aggregate Local Point-Wise Features for Amodal 3D Object Detection",
+   "authors": [
+    "Zhixin Wang",
+    "Kui Jia"
+   ],
+   "published": "2019-03-05",
+   "s2_corpus_id": 67877129
+  },
+  {
+   "arxiv_id": "2009.00784",
+   "title": "CLOCs: Camera-LiDAR Object Candidates Fusion for 3D Object Detection",
+   "authors": [
+    "Su Pang",
+    "Daniel Morris",
+    "Hayder Radha"
+   ],
+   "published": "2020-09-02",
+   "s2_corpus_id": 221447417
+  },
+  {
+   "arxiv_id": "2108.04602",
+   "title": "Joint Multi-Object Detection and Tracking with Camera-LiDAR Fusion for Autonomous Driving",
+   "authors": [
+    "Kemiao Huang",
+    "Qi Hao"
+   ],
+   "published": "2021-08-10",
+   "s2_corpus_id": 236965670
+  },
+  {
+   "arxiv_id": "2202.12100",
+   "title": "DeepFusionMOT: A 3D Multi-Object Tracking Framework Based on Camera-LiDAR Fusion with Deep Association",
+   "authors": [
+    "Xiyang Wang",
+    "Chunyun Fu",
+    "Zhankun Li",
+    "Ying Lai",
+    "Jiawei He"
+   ],
+   "published": "2022-02-24",
+   "s2_corpus_id": 247084439
+  },
+  {
+   "arxiv_id": "2104.02253",
+   "title": "Depth Completion with Twin Surface Extrapolation at Occlusion Boundaries",
+   "authors": [
+    "Saif Imran",
+    "Xiaoming Liu",
+    "Daniel Morris"
+   ],
+   "published": "2021-04-06",
+   "s2_corpus_id": 233033396
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Benchmark Collection",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Table {{table:f3280b24-6009-450a-8c7c-f80147982fe5}}  summarizes the seven MSF systems selected in our benchmark.\nThese seven systems cover three different tasks and three different fusion mechanisms. Due to the page limit, we refer audiences to our supplementary website {{cite:acb4419}} for details of each MSF system.\n",
+   "cite_spans": [
+    {
+     "start": 272,
+     "end": 288,
+     "text": "{{cite:acb4419}}",
+     "ref_id": "acb4419"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 6,
+     "end": 52,
+     "text": "{{table:f3280b24-6009-450a-8c7c-f80147982fe5}}",
+     "ref_id": "f3280b24-6009-450a-8c7c-f80147982fe5"
+    }
+   ]
+  },
+  {
+   "section": "Experimental Setup",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "In experiments, we use\nSecond {{cite:60cc32d}} as the LiDAR branch for CLOCs and DFMOT, Cascade-RCNN {{cite:761d465}} as the camera branch for CLOCs, DFMOT, and FConv.\nWe implement all MSF systems with PyTorch 1.8 and Python 3.7. For each system, we use default configurations to ensure a consistent runtime environment.\nTable {{table:f3280b24-6009-450a-8c7c-f80147982fe5}}  shows the performance of each reproduced system.\nThe detailed settings of each system can be found in supplementary website {{cite:acb4419}}.\nAll experiments are conducted on a server with an Intel i7-10700K CPU (3.80 GHz), 48 GB RAM, and an NVIDIA RTX 3070 GPU (8 GB VRAM).\n",
+   "cite_spans": [
+    {
+     "start": 30,
+     "end": 46,
+     "text": "{{cite:60cc32d}}",
+     "ref_id": "60cc32d"
+    },
+    {
+     "start": 101,
+     "end": 117,
+     "text": "{{cite:761d465}}",
+     "ref_id": "761d465"
+    },
+    {
+     "start": 499,
+     "end": 515,
+     "text": "{{cite:acb4419}}",
+     "ref_id": "acb4419"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 327,
+     "end": 373,
+     "text": "{{table:f3280b24-6009-450a-8c7c-f80147982fe5}}",
+     "ref_id": "f3280b24-6009-450a-8c7c-f80147982fe5"
+    }
+   ]
+  }
+ ]
+}

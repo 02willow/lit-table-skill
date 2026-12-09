@@ -1,0 +1,154 @@
+{
+ "task_id": "D03",
+ "tabid": "0c0ef640-2472-4fc1-9759-da04ce96b032",
+ "caption": "Summary of recent advances in Koopman operators in soft robotics.",
+ "table": {
+  "Lifting Functions": {
+   "252756650": [
+    "Neural Network"
+   ],
+   "211020576": [
+    "Monomials"
+   ],
+   "226965413": [
+    "Monomials"
+   ],
+   "244527529": [
+    "Mechanics-inspired"
+   ],
+   "249926507": [
+    "Mechanics-inspired"
+   ]
+  },
+  "Controller": {
+   "252756650": [
+    "MPC"
+   ],
+   "211020576": [
+    "MPC"
+   ],
+   "226965413": [
+    "LQR"
+   ],
+   "244527529": [
+    "—"
+   ],
+   "249926507": [
+    "MPC"
+   ]
+  },
+  "Implementation Platform": {
+   "252756650": [
+    "Soft Inverted Pendulum"
+   ],
+   "211020576": [
+    "Granular Jamming Gripper"
+   ],
+   "226965413": [
+    "Soft Arm"
+   ],
+   "244527529": [
+    "Soft Leg"
+   ],
+   "249926507": [
+    "Soft Gripper"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2210.07563",
+   "title": "Deep Koopman with Control: Spectral Analysis of Soft Robot Dynamics",
+   "authors": [
+    "Naoto Komeno",
+    "Brendan Michael",
+    "Katharina Küchler",
+    "Edgar Anarossi",
+    "Takamitsu Matsubara"
+   ],
+   "published": "2022-10-14",
+   "s2_corpus_id": 252756650
+  },
+  {
+   "arxiv_id": "2002.01407",
+   "title": "Koopman-based Control of a Soft Continuum Manipulator Under Variable Loading Conditions",
+   "authors": [
+    "Daniel Bruder",
+    "Xun Fu",
+    "R. Brent Gillespie",
+    "C. David Remy",
+    "Ram Vasudevan"
+   ],
+   "published": "2020-02-04",
+   "s2_corpus_id": 211020576
+  },
+  {
+   "arxiv_id": "2011.07939",
+   "title": "Modeling, Reduction, and Control of a Helically Actuated Inertial Soft Robotic Arm via the Koopman Operator",
+   "authors": [
+    "David A. Haggerty",
+    "Michael J. Banks",
+    "Patrick C. Curtis",
+    "Igor Mezić",
+    "Elliot W. Hawkes"
+   ],
+   "published": "2020-11-16",
+   "s2_corpus_id": 226965413
+  },
+  {
+   "arxiv_id": "2111.12256",
+   "title": "ACD-EDMD: Analytical Construction for Dictionaries of Lifting Functions in Koopman Operator-based Nonlinear Robotic Systems",
+   "authors": [
+    "Lu Shi",
+    "Konstantinos Karydis"
+   ],
+   "published": "2021-11-24",
+   "s2_corpus_id": 244527529
+  },
+  {
+   "arxiv_id": "2206.10707",
+   "title": "Online Modeling and Control of Soft Multi-fingered Grippers via Koopman Operator Theory",
+   "authors": [
+    "Lu Shi",
+    "Caio Mucchiani",
+    "Konstantinos Karydis"
+   ],
+   "published": "2022-06-21",
+   "s2_corpus_id": 249926507
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Model Identification with Koopman Operator",
+   "sec_number": "3",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "Soft robots are composed of compliant materials, instead of rigid links and joints. The compliance provides soft robots flexibility, softness as well as safety when working in close contact with environments and humans. But these properties also make it hard to obtain model representations for analysis and control. Approaches to obtain models of robots can be separated into two categories: physics-based methods (i.e. derived from first principles) and data-driven methods. The model construction from physics-based approaches can be complicated for soft robots given their infinite degrees of freedom and nonlinear behaviors. One way to solve the problem is to embed the Koopman operator theory into model extraction. A primary benefit of the Koopman-based techniques is that a description of an input-output relationship can be obtained from data without explicitly defining a system state. This is especially useful for obtaining reduced-order models of soft robots that have essentially infinite-dimensional kinematics. Various works have been implemented in this area including the modeling and control of soft grippers, soft arms, soft legs, soft swimmers, etc. A detailed description is listed in Tab. {{table:0c0ef640-2472-4fc1-9759-da04ce96b032}} . In this section, we emphasize the essential parts that need to be considered for explicit implementation and safety considerations in the practical examples.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 1212,
+     "end": 1258,
+     "text": "{{table:0c0ef640-2472-4fc1-9759-da04ce96b032}}",
+     "ref_id": "0c0ef640-2472-4fc1-9759-da04ce96b032"
+    }
+   ]
+  },
+  {
+   "section": "Discussion and Conclusion",
+   "sec_number": "5",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "Despite the incredible promise of the Koopman operator, its application in soft robotic systems is still a very open field under active exploration. As concluded in Tab. {{table:0c0ef640-2472-4fc1-9759-da04ce96b032}} , current applications are limited to soft robots with relatively simple structures. Investigations of and implementation on more complicated systems are promising directions to be investigated in the future. The extended platform can include rigid robots with soft parts and even complete elaborate compliant robots. On the other hand, the design of the Koopman-based controllers can be extended to more than MPC and optimal control. Various linear or nonlinear control architectures have the potential to be embedded into the soft robots with the Koopman operator theory.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 170,
+     "end": 216,
+     "text": "{{table:0c0ef640-2472-4fc1-9759-da04ce96b032}}",
+     "ref_id": "0c0ef640-2472-4fc1-9759-da04ce96b032"
+    }
+   ]
+  }
+ ]
+}

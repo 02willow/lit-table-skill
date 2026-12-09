@@ -1,0 +1,137 @@
+{
+ "task_id": "D07",
+ "tabid": "cf453d8e-20e9-4929-af0e-505bb3a5ceb1",
+ "caption": "Overview of the data-sources used to develop the proposed corpus",
+ "table": {
+  "Language": {
+   "219573244": [
+    "Arabic"
+   ],
+   "12951274": [
+    "Arabic"
+   ],
+   "207870323": [
+    "Arabic"
+   ],
+   "2404341": [
+    "Arabic"
+   ]
+  },
+  "Dialect": {
+   "219573244": [
+    "MSA & Egyptian"
+   ],
+   "12951274": [
+    "MEGLN"
+   ],
+   "207870323": [
+    "MSA"
+   ],
+   "2404341": [
+    "CA"
+   ]
+  },
+  "Domain": {
+   "219573244": [
+    "Cross"
+   ],
+   "12951274": [
+    "News"
+   ],
+   "207870323": [
+    "Cross"
+   ],
+   "2404341": [
+    "Religion"
+   ]
+  },
+  "Duration": {
+   "219573244": [
+    "2011"
+   ],
+   "12951274": [
+    "2000-2014"
+   ],
+   "207870323": [
+    "Jan-Dec 2018"
+   ],
+   "2404341": [
+    "-"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2006.06202",
+   "title": "A Monolingual Approach to Contextualized Word Embeddings for Mid-Resource Languages",
+   "authors": [
+    "Pedro Javier Ortiz Suárez",
+    "Laurent Romary",
+    "Benoît Sagot"
+   ],
+   "published": "2020-06-11",
+   "s2_corpus_id": 219573244
+  },
+  {
+   "arxiv_id": "1611.04033",
+   "title": "1.5 billion words Arabic Corpus",
+   "authors": [
+    "Ibrahim Abu El-khair"
+   ],
+   "published": "2016-11-12",
+   "s2_corpus_id": 12951274
+  },
+  {
+   "arxiv_id": "1911.00359",
+   "title": "CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data",
+   "authors": [
+    "Guillaume Wenzek",
+    "Marie-Anne Lachaux",
+    "Alexis Conneau",
+    "Vishrav Chaudhary",
+    "Francisco Guzmán",
+    "Armand Joulin",
+    "Edouard Grave"
+   ],
+   "published": "2019-11-01",
+   "s2_corpus_id": 207870323
+  },
+  {
+   "arxiv_id": "1612.08989",
+   "title": "Shamela: A Large-Scale Historical Arabic Corpus",
+   "authors": [
+    "Yonatan Belinkov",
+    "Alexander Magidow",
+    "Maxim Romanov",
+    "Avi Shmidman",
+    "Moshe Koppel"
+   ],
+   "published": "2016-12-28",
+   "s2_corpus_id": 2404341
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Corpora",
+   "sec_number": "2",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "The proposed Arabic corpus consists of 20 constituent data-sources, which are listed in Table {{table:cf453d8e-20e9-4929-af0e-505bb3a5ceb1}} , and their statistics are reported in Table {{table:486e633a-c3ab-436b-a91d-ac53a0661b77}} . The sources belong to news, academic, social, religious, cultural, and other related domains. These sources represent a sizeable proportion of most widely spoken Arabic dialects, such as MEGLN along with CA.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 94,
+     "end": 140,
+     "text": "{{table:cf453d8e-20e9-4929-af0e-505bb3a5ceb1}}",
+     "ref_id": "cf453d8e-20e9-4929-af0e-505bb3a5ceb1"
+    },
+    {
+     "start": 186,
+     "end": 232,
+     "text": "{{table:486e633a-c3ab-436b-a91d-ac53a0661b77}}",
+     "ref_id": "486e633a-c3ab-436b-a91d-ac53a0661b77"
+    }
+   ]
+  }
+ ]
+}

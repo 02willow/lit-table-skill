@@ -1,0 +1,34 @@
+{
+ "task_id": "H01",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 4 papers: arXiv:2006.02587, arXiv:2303.02448, arXiv:2209.07924, arXiv:2104.06643? The topic is roughly: \"Key highlights of the generation-based methods\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "2006.02587"
+  },
+  {
+   "arxiv_id": "2303.02448"
+  },
+  {
+   "arxiv_id": "2209.07924"
+  },
+  {
+   "arxiv_id": "2104.06643"
+  }
+ ],
+ "expected_aspects": [
+  "Explanation Type",
+  "Optimization",
+  "Constraints",
+  "Task"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "f0fd6ef0-0d8d-4612-905a-cef3026bb899",
+  "source_paper_arxiv": "2306.01958v1",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}

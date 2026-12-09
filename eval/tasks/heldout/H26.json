@@ -1,0 +1,30 @@
+{
+ "task_id": "H26",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1510.09142, arXiv:1805.12114, arXiv:1610.00696 with the columns Learning; Planning; Application. Context: \"Overview of Explicit Planning/Learned Transitions Methods\".",
+ "papers": [
+  {
+   "arxiv_id": "1510.09142"
+  },
+  {
+   "arxiv_id": "1805.12114"
+  },
+  {
+   "arxiv_id": "1610.00696"
+  }
+ ],
+ "expected_aspects": [
+  "Learning",
+  "Planning",
+  "Application"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "c3d2d292-da9e-466f-aa30-3dd29e17a1c1",
+  "source_paper_arxiv": "2008.05598v1",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}

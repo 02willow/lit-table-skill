@@ -1,0 +1,93 @@
+{
+ "task_id": "H07",
+ "tabid": "b38dedfb-885b-4246-8c26-192650c9bf72",
+ "caption": "An overview of security studies.",
+ "table": {
+  "Year": {
+   "12855862": [
+    "2015"
+   ],
+   "8900900": [
+    "2017"
+   ],
+   "16770938": [
+    "2016"
+   ]
+  },
+  "Contribution": {
+   "12855862": [
+    "Combines lattice alignment and asymmetric cpnf to improve the secure sum rates."
+   ],
+   "8900900": [
+    "Investigates internal and external eavesdropper scenarios, includes two-hop channel, jammer and improves the secrecy rate."
+   ],
+   "16770938": [
+    "Defines and derives the secrecy computation-capacity and shows that it can be achieved without sacrificing capacity."
+   ]
+  },
+  "Performance metric": {
+   "12855862": [
+    "Achievable sum rate"
+   ],
+   "8900900": [
+    "-"
+   ],
+   "16770938": [
+    "42cmSecrecy computation-rate"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1504.05862",
+   "title": "Compute-and-Forward Can Buy Secrecy Cheap",
+   "authors": [
+    "Parisa Babaheidarian",
+    "Somayeh Salimi"
+   ],
+   "published": "2015-04-22",
+   "s2_corpus_id": 12855862
+  },
+  {
+   "arxiv_id": "1509.04075",
+   "title": "Secure Transmission on the Two-hop Relay Channel with Scaled Compute-and-Forward",
+   "authors": [
+    "Zhijie Ren",
+    "Jasper Goseling",
+    "Jos H. Weber",
+    "Michael Gastpar"
+   ],
+   "published": "2015-09-14",
+   "s2_corpus_id": 8900900
+  },
+  {
+   "arxiv_id": "1603.07227",
+   "title": "On Secure Computation Over the Binary Modulo-2 Adder Multiple-Access Wiretap Channel",
+   "authors": [
+    "Mario Goldenbaum",
+    "Holger Boche",
+    "H. Vincent Poor"
+   ],
+   "published": "2016-03-23",
+   "s2_corpus_id": 16770938
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Security",
+   "sec_number": "11",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "Superposition of signals is shown to be beneficial to provide security to wireless networks. Several security studies that use simultaneous transmission are listed in Table {{table:b38dedfb-885b-4246-8c26-192650c9bf72}} . In this section, we present the security applications in detail.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 173,
+     "end": 219,
+     "text": "{{table:b38dedfb-885b-4246-8c26-192650c9bf72}}",
+     "ref_id": "b38dedfb-885b-4246-8c26-192650c9bf72"
+    }
+   ]
+  }
+ ]
+}

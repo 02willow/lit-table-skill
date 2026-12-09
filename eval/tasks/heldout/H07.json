@@ -1,0 +1,30 @@
+{
+ "task_id": "H07",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "Can you put together a literature table comparing arXiv:1504.05862, arXiv:1509.04075, arXiv:1603.07227? I want to understand how they differ w.r.t. \"An overview of security studies.\". Choose sensible columns.",
+ "papers": [
+  {
+   "arxiv_id": "1504.05862"
+  },
+  {
+   "arxiv_id": "1509.04075"
+  },
+  {
+   "arxiv_id": "1603.07227"
+  }
+ ],
+ "expected_aspects": [
+  "Year",
+  "Contribution",
+  "Performance metric"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "b38dedfb-885b-4246-8c26-192650c9bf72",
+  "source_paper_arxiv": "2102.13144v1",
+  "source_primary_category": "cs.IT"
+ },
+ "stratum_domain": "Networking/Signal"
+}

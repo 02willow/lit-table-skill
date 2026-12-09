@@ -1,0 +1,30 @@
+{
+ "task_id": "D06",
+ "split": "dev",
+ "aspect_mode": "specified",
+ "request": "帮我把这3篇论文做成对比表：arXiv:1409.1556, arXiv:2004.10934, arXiv:1910.01108。列请用：#Total layer; IR size; Speed (FLOPs/S)。主题：“An empirical study to motivate this work: The relation of overall computation, layer count, and execution efficiency of multiple DNNs. Results are collected on ”。",
+ "papers": [
+  {
+   "arxiv_id": "1409.1556"
+  },
+  {
+   "arxiv_id": "2004.10934"
+  },
+  {
+   "arxiv_id": "1910.01108"
+  }
+ ],
+ "expected_aspects": [
+  "#Total layer",
+  "IR size",
+  "Speed (FLOPs/S)"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "0f93ab6b-1a5b-4c57-b078-c174d4a5d51e",
+  "source_paper_arxiv": "2108.13342v1",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}

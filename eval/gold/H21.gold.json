@@ -1,0 +1,97 @@
+{
+ "task_id": "H21",
+ "tabid": "f22b93b3-6424-4bfc-968f-12f717fd221d",
+ "caption": "Summary of some properties of the synthetic datasets mentioned in this work.",
+ "table": {
+  "# images": {
+   "1203247": [
+    "17k"
+   ],
+   "12715104": [
+    "10k, 50k, 200k"
+   ],
+   "10060022": [
+    "254k"
+   ]
+  },
+  "Variations": {
+   "1203247": [
+    "weather, lighting"
+   ],
+   "12715104": [
+    "weather, lighting"
+   ],
+   "10060022": [
+    "weather, lighting"
+   ]
+  },
+  "Framework/Source": {
+   "1203247": [
+    "Unity"
+   ],
+   "12715104": [
+    "GTA5"
+   ],
+   "10060022": [
+    "GTA5"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1605.06457",
+   "title": "Virtual Worlds as Proxy for Multi-Object Tracking Analysis",
+   "authors": [
+    "Adrien Gaidon",
+    "Qiao Wang",
+    "Yohann Cabon",
+    "Eleonora Vig"
+   ],
+   "published": "2016-05-20",
+   "s2_corpus_id": 1203247
+  },
+  {
+   "arxiv_id": "1610.01983",
+   "title": "Driving in the Matrix: Can Virtual Worlds Replace Human-Generated Annotations for Real World Tasks?",
+   "authors": [
+    "Matthew Johnson-Roberson",
+    "Charles Barto",
+    "Rounak Mehta",
+    "Sharath Nittur Sridhar",
+    "Karl Rosaen",
+    "Ram Vasudevan"
+   ],
+   "published": "2016-10-06",
+   "s2_corpus_id": 12715104
+  },
+  {
+   "arxiv_id": "1709.07322",
+   "title": "Playing for Benchmarks",
+   "authors": [
+    "Stephan R. Richter",
+    "Zeeshan Hayder",
+    "Vladlen Koltun"
+   ],
+   "published": "2017-09-21",
+   "s2_corpus_id": 10060022
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Datasets With Synthetic Images",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Some properties of the mentioned datasets are summarized in Table {{table:f22b93b3-6424-4bfc-968f-12f717fd221d}} .\nThe authors of these datasets employ different training procedures which we will review below along with other approaches on synthetic datasets.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 66,
+     "end": 112,
+     "text": "{{table:f22b93b3-6424-4bfc-968f-12f717fd221d}}",
+     "ref_id": "f22b93b3-6424-4bfc-968f-12f717fd221d"
+    }
+   ]
+  }
+ ]
+}

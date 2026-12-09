@@ -1,0 +1,142 @@
+{
+ "task_id": "H17",
+ "tabid": "7b1ccf28-5478-4531-b094-78776fcbf2a9",
+ "caption": "Video question answering benchmarks related with reasoning. OC and OG denote open-ended question answering as problem of classification and generation respectively. MC stands for multi-choice QA.",
+ "table": {
+  "Topic": {
+   "203641884": [
+    "Object Collision"
+   ],
+   "248496446": [
+    "Hidden Physical Properties"
+   ],
+   "232417303": [
+    "Natural Video Scenes"
+   ],
+   "232404763": [
+    "Traffic Events"
+   ],
+   "234763093": [
+    "Causal and Temporal Interactions"
+   ]
+  },
+  "QA Task": {
+   "203641884": [
+    "MC"
+   ],
+   "248496446": [
+    "OC&MC"
+   ],
+   "232417303": [
+    "OC&Compositional"
+   ],
+   "232404763": [
+    "MC&OC"
+   ],
+   "234763093": [
+    "MC&OG"
+   ]
+  },
+  "Annotation": {
+   "203641884": [
+    "Auto"
+   ],
+   "248496446": [
+    "Auto"
+   ],
+   "232417303": [
+    "Auto"
+   ],
+   "232404763": [
+    "Human"
+   ],
+   "234763093": [
+    "Human"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1910.01442",
+   "title": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+   "authors": [
+    "Kexin Yi",
+    "Chuang Gan",
+    "Yunzhu Li",
+    "Pushmeet Kohli",
+    "Jiajun Wu",
+    "Antonio Torralba",
+    "Joshua B. Tenenbaum"
+   ],
+   "published": "2019-10-03",
+   "s2_corpus_id": 203641884
+  },
+  {
+   "arxiv_id": "2205.01089",
+   "title": "ComPhy: Compositional Physical Reasoning of Objects and Events from Videos",
+   "authors": [
+    "Zhenfang Chen",
+    "Kexin Yi",
+    "Yunzhu Li",
+    "Mingyu Ding",
+    "Antonio Torralba",
+    "Joshua B. Tenenbaum",
+    "Chuang Gan"
+   ],
+   "published": "2022-05-02",
+   "s2_corpus_id": 248496446
+  },
+  {
+   "arxiv_id": "2103.16002",
+   "title": "AGQA: A Benchmark for Compositional Spatio-Temporal Reasoning",
+   "authors": [
+    "Madeleine Grunde-McLaughlin",
+    "Ranjay Krishna",
+    "Maneesh Agrawala"
+   ],
+   "published": "2021-03-30",
+   "s2_corpus_id": 232417303
+  },
+  {
+   "arxiv_id": "2103.15538",
+   "title": "SUTD-TrafficQA: A Question Answering Benchmark and an Efficient Network for Video Reasoning over Traffic Events",
+   "authors": [
+    "Li Xu",
+    "He Huang",
+    "Jun Liu"
+   ],
+   "published": "2021-03-29",
+   "s2_corpus_id": 232404763
+  },
+  {
+   "arxiv_id": "2105.08276",
+   "title": "NExT-QA:Next Phase of Question-Answering to Explaining Temporal Actions",
+   "authors": [
+    "Junbin Xiao",
+    "Xindi Shang",
+    "Angela Yao",
+    "Tat-Seng Chua"
+   ],
+   "published": "2021-05-18",
+   "s2_corpus_id": 234763093
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Video Question Answering",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "The video question answering task is more complex than the image question answering task due to the ubiquitous correlation between spatial and temporal information, i.e., the introduction of complex temporal relations. Thus, improving the spatial-temporal causal reasoning ability of models can improve the performance on this task, but simply approximating data distributions usually do not work. Thus, some recent released benchmark datasets are proposed to evaluate whether the model has the reasoning ability to understand the causal relation knowledge within the visual and linguistic content, as shown in Table {{table:7b1ccf28-5478-4531-b094-78776fcbf2a9}} .\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 617,
+     "end": 663,
+     "text": "{{table:7b1ccf28-5478-4531-b094-78776fcbf2a9}}",
+     "ref_id": "7b1ccf28-5478-4531-b094-78776fcbf2a9"
+    }
+   ]
+  }
+ ]
+}

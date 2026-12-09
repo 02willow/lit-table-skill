@@ -1,0 +1,31 @@
+{
+ "task_id": "H02",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "帮我把这3篇论文做成对比表：arXiv:1611.07571, arXiv:1511.04273, arXiv:1603.09114。列请用：Supervision; Detection; Orientation Invariant; Description。主题：“CNN local feature detection methods”。",
+ "papers": [
+  {
+   "arxiv_id": "1611.07571"
+  },
+  {
+   "arxiv_id": "1511.04273"
+  },
+  {
+   "arxiv_id": "1603.09114"
+  }
+ ],
+ "expected_aspects": [
+  "Supervision",
+  "Detection",
+  "Orientation Invariant",
+  "Description"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "36b3f36c-69db-4d3c-849f-2efc8d06af0b",
+  "source_paper_arxiv": "1908.09300v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

@@ -1,0 +1,36 @@
+{
+ "task_id": "H30",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:2010.01179, arXiv:2106.04319, arXiv:2002.04025, arXiv:2004.05718, arXiv:2003.00982 with the columns Task; # Cls./Tasks; # Graphs. Context: \"Dataset statistics.\".",
+ "papers": [
+  {
+   "arxiv_id": "2010.01179"
+  },
+  {
+   "arxiv_id": "2106.04319"
+  },
+  {
+   "arxiv_id": "2002.04025"
+  },
+  {
+   "arxiv_id": "2004.05718"
+  },
+  {
+   "arxiv_id": "2003.00982"
+  }
+ ],
+ "expected_aspects": [
+  "Task",
+  "# Cls./Tasks",
+  "# Graphs"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "63e97e1a-18ce-44ab-a1d8-caeb242f3206",
+  "source_paper_arxiv": "2210.09521v3",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}

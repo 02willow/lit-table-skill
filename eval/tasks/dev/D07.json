@@ -1,0 +1,34 @@
+{
+ "task_id": "D07",
+ "split": "dev",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 4 papers: arXiv:2006.06202, arXiv:1611.04033, arXiv:1911.00359, arXiv:1612.08989? The topic is roughly: \"Overview of the data-sources used to develop the proposed corpus\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "2006.06202"
+  },
+  {
+   "arxiv_id": "1611.04033"
+  },
+  {
+   "arxiv_id": "1911.00359"
+  },
+  {
+   "arxiv_id": "1612.08989"
+  }
+ ],
+ "expected_aspects": [
+  "Language",
+  "Dialect",
+  "Domain",
+  "Duration"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "cf453d8e-20e9-4929-af0e-505bb3a5ceb1",
+  "source_paper_arxiv": "2201.09227v3",
+  "source_primary_category": "cs.CL"
+ },
+ "stratum_domain": "NLP"
+}

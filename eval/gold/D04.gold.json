@@ -1,0 +1,152 @@
+{
+ "task_id": "D04",
+ "tabid": "125bee7b-3d9b-4447-87a1-3b8c0e9aa162",
+ "caption": "Overview of state-of-the-art deep gait recognition methods.",
+ "table": {
+  "Year": {
+   "53424263": [
+    "2019"
+   ],
+   "115147653": [
+    "2019"
+   ],
+   "202540963": [
+    "2020"
+   ]
+  },
+  "Input": {
+   "53424263": [
+    "Silhouette"
+   ],
+   "115147653": [
+    "Silhouette; Skeleton"
+   ],
+   "202540963": [
+    "Silhouette; Skeleton"
+   ]
+  },
+  "Representation": {
+   "53424263": [
+    "Partial"
+   ],
+   "115147653": [
+    "Global"
+   ],
+   "202540963": [
+    "Global"
+   ]
+  },
+  "Network Architecture": {
+   "53424263": [
+    "6 Convolution + 2 Pooling + 1 FC"
+   ],
+   "115147653": [
+    "Auto-encoder + LSTM"
+   ],
+   "202540963": [
+    "Auto-encoder + LSTM"
+   ]
+  },
+  "Temporal Template": {
+   "53424263": [
+    "Set-pooling Maps"
+   ],
+   "115147653": [
+    "-"
+   ],
+   "202540963": [
+    "-"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1811.06186",
+   "title": "GaitSet: Regarding Gait as a Set for Cross-View Gait Recognition",
+   "authors": [
+    "Hanqing Chao",
+    "Yiwei He",
+    "Junping Zhang",
+    "Jianfeng Feng"
+   ],
+   "published": "2018-11-15",
+   "s2_corpus_id": 53424263
+  },
+  {
+   "arxiv_id": "1904.04925",
+   "title": "Gait Recognition via Disentangled Representation Learning",
+   "authors": [
+    "Ziyuan Zhang",
+    "Luan Tran",
+    "Xi Yin",
+    "Yousef Atoum",
+    "Xiaoming Liu",
+    "Jian Wan",
+    "Nanxin Wang"
+   ],
+   "published": "2019-04-09",
+   "s2_corpus_id": 115147653
+  },
+  {
+   "arxiv_id": "1909.03051",
+   "title": "On Learning Disentangled Representations for Gait Recognition",
+   "authors": [
+    "Ziyuan Zhang",
+    "Luan Tran",
+    "Feng Liu",
+    "Xiaoming Liu"
+   ],
+   "published": "2019-09-05",
+   "s2_corpus_id": 202540963
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Deep Gait Recognition Methods",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Table {{table:125bee7b-3d9b-4447-87a1-3b8c0e9aa162}}  presents an overview of the main characteristics of deep learning methods for gait recognition, sorted according to their release date, highlighting their input type, exploited representation, network architectures, and utilized temporal templates. Deep gait recognition methods accept as their inputs different types of gait information, such as gait silhouette or body joint/skeleton information, to be processed by the network. These methods can learn different representations, including global representations that deal with the appearance and/or motion of the body as a whole, or alternatively as partial representations, which split the learned representations of the body into different bins for further processing. These temporal templates can be obtained either in the initial layer of the deep network in the form of Gait Energy Images (GEI) {{cite:e9aecd2}}, {{cite:5f8c4af}}, Period Energy Images (PEI) {{cite:8da028f}}, Chrono Gait Images (CGI) {{cite:8198a09}}, and others, or in an intermediate layers of the network, for instance in the form of set-pooling maps {{cite:d63c710}}.\n",
+   "cite_spans": [
+    {
+     "start": 907,
+     "end": 923,
+     "text": "{{cite:e9aecd2}}",
+     "ref_id": "e9aecd2"
+    },
+    {
+     "start": 925,
+     "end": 941,
+     "text": "{{cite:5f8c4af}}",
+     "ref_id": "5f8c4af"
+    },
+    {
+     "start": 970,
+     "end": 986,
+     "text": "{{cite:8da028f}}",
+     "ref_id": "8da028f"
+    },
+    {
+     "start": 1013,
+     "end": 1029,
+     "text": "{{cite:8198a09}}",
+     "ref_id": "8198a09"
+    },
+    {
+     "start": 1133,
+     "end": 1149,
+     "text": "{{cite:d63c710}}",
+     "ref_id": "d63c710"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 6,
+     "end": 52,
+     "text": "{{table:125bee7b-3d9b-4447-87a1-3b8c0e9aa162}}",
+     "ref_id": "125bee7b-3d9b-4447-87a1-3b8c0e9aa162"
+    }
+   ]
+  }
+ ]
+}

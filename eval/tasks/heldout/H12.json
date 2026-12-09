@@ -1,0 +1,37 @@
+{
+ "task_id": "H12",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "I need a comparison table of these 5 papers for my report: arXiv:1912.06430, arXiv:2109.14084, arXiv:2002.06353, arXiv:2011.00597, arXiv:2104.00650. Please use these columns: Text Input; Text Encoder; Video Input; Video Encoder. Topic: \"Details of self-supervised video-language models used in this study.\".",
+ "papers": [
+  {
+   "arxiv_id": "1912.06430"
+  },
+  {
+   "arxiv_id": "2109.14084"
+  },
+  {
+   "arxiv_id": "2002.06353"
+  },
+  {
+   "arxiv_id": "2011.00597"
+  },
+  {
+   "arxiv_id": "2104.00650"
+  }
+ ],
+ "expected_aspects": [
+  "Text Input",
+  "Text Encoder",
+  "Video Input",
+  "Video Encoder"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "eb7fbc65-f28e-412d-a165-0890cb980a54",
+  "source_paper_arxiv": "2207.02159v3",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

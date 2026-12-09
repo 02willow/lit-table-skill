@@ -1,0 +1,31 @@
+{
+ "task_id": "H13",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这3篇论文的对比表，用在我课程报告的 related work 里：arXiv:1911.11966, arXiv:1710.11222, arXiv:1905.05316。主题大概是“Academic Surveys Related to MEC Dependability”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "1911.11966"
+  },
+  {
+   "arxiv_id": "1710.11222"
+  },
+  {
+   "arxiv_id": "1905.05316"
+  }
+ ],
+ "expected_aspects": [
+  "Aspect",
+  "MEC only",
+  "Main contribution",
+  "Relevance to MEC dependability"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "a621d9c3-acb5-432a-bfeb-ef9f24db2540",
+  "source_paper_arxiv": "2107.13374v1",
+  "source_primary_category": "cs.NI"
+ },
+ "stratum_domain": "Networking/Signal"
+}

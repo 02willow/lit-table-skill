@@ -1,0 +1,36 @@
+{
+ "task_id": "H11",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这5篇论文的对比表，用在我课程报告的 related work 里：arXiv:2107.00940, arXiv:1708.07469, arXiv:1912.00873, arXiv:2012.10047, arXiv:2110.11286。主题大概是“An overview of variants of PINNs. Variants of PINNs include loss reweighting, novel optimization targets, novel architectures and other techniques such as meta-”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "2107.00940"
+  },
+  {
+   "arxiv_id": "1708.07469"
+  },
+  {
+   "arxiv_id": "1912.00873"
+  },
+  {
+   "arxiv_id": "2012.10047"
+  },
+  {
+   "arxiv_id": "2110.11286"
+  }
+ ],
+ "expected_aspects": [
+  "Neural Solver",
+  "Method",
+  "Description"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "5ea2939a-1884-466e-8fc0-94054de5f61e",
+  "source_paper_arxiv": "2211.08064v1",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}

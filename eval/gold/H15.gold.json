@@ -1,0 +1,258 @@
+{
+ "task_id": "H15",
+ "tabid": "9f504e5a-ef7c-4031-b458-3218ef6cc41b",
+ "caption": "Summary of previous work on AML attacks in wireless communications.",
+ "table": {
+  "Categorization": {
+   "54029262": [
+    "Attack Type"
+   ],
+   "211043662": [
+    "Adversary's Goal"
+   ],
+   "52075631": [
+    "Amount of Knowledge"
+   ],
+   "67788211": [
+    "Amount of Knowledge"
+   ]
+  },
+  "Attack Type": {
+   "54029262": [
+    "Causative"
+   ],
+   "211043662": [
+    "Non-Targeted"
+   ],
+   "52075631": [
+    "White-box"
+   ],
+   "67788211": [
+    "Gray-box"
+   ]
+  },
+  "Description": {
+   "54029262": [
+    "Manipulate the training process"
+   ],
+   "211043662": [
+    "Cause any errors"
+   ],
+   "52075631": [
+    "Full knowledge"
+   ],
+   "67788211": [
+    "Limited knowledge"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1901.09247",
+   "title": "Spectrum Data Poisoning with Adversarial Deep Learning",
+   "authors": [
+    "Yi Shi",
+    "Tugba Erpek",
+    "Yalin E. Sagduyu",
+    "Jason H. Li"
+   ],
+   "published": "2019-01-26",
+   "s2_corpus_id": 54029262
+  },
+  {
+   "arxiv_id": "2002.02400",
+   "title": "Over-the-Air Adversarial Attacks on Deep Learning Based Modulation Classifier over Wireless Channels",
+   "authors": [
+    "Brian Kim",
+    "Yalin E. Sagduyu",
+    "Kemal Davaslioglu",
+    "Tugba Erpek",
+    "Sennur Ulukus"
+   ],
+   "published": "2020-02-05",
+   "s2_corpus_id": 211043662
+  },
+  {
+   "arxiv_id": "1808.07713",
+   "title": "Adversarial Attacks on Deep-Learning Based Radio Signal Classification",
+   "authors": [
+    "Meysam Sadeghi",
+    "Erik G. Larsson"
+   ],
+   "published": "2018-08-23",
+   "s2_corpus_id": 52075631
+  },
+  {
+   "arxiv_id": "1902.08034",
+   "title": "Mitigation of Adversarial Examples in RF Deep Classifiers Utilizing AutoEncoder Pre-training",
+   "authors": [
+    "Silvija Kokalj-Filipovic",
+    "Rob Miller",
+    "Nicholas Chang",
+    "Chi Leung Lau"
+   ],
+   "published": "2019-02-16",
+   "s2_corpus_id": 67788211
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Categorization of Adversarial Machine Learning Attacks on Wireless Communications",
+   "sec_number": "4",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "We present a categorization of AML attacks to aid the understanding of key concepts of AML and provide an overview of AML attacks from various perspectives borrowed from {{cite:32e4e33}}, {{cite:3a438ef}}, {{cite:b113aed}}, {{cite:f5a7e90}}, {{cite:3a438ef}}, {{cite:9133e58}}, {{cite:6ae6f36}}, {{cite:cde24c7}} for wireless communications and {{cite:1706fa5}}, {{cite:aca6d48}}, {{cite:29d73a6}}, {{cite:026a52f}}, {{cite:9afd702}}, {{cite:1fbebde}}, {{cite:97cffeb}}, {{cite:6c73077}} for other domains especially CV. In particular, we discuss adversarial attacks in wireless communications under three main categories (see Fig. {{figure:7c681db7-f5ff-4c17-89fe-6411f85a39f9}} ) that are defined according to the influence - the type of attack, the attack phase, and the amount of knowledge the adversary has about the victim model. Table {{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}  lists previous works of AML attacks on wireless communications under these categories.\n",
+   "cite_spans": [
+    {
+     "start": 170,
+     "end": 186,
+     "text": "{{cite:32e4e33}}",
+     "ref_id": "32e4e33"
+    },
+    {
+     "start": 188,
+     "end": 204,
+     "text": "{{cite:3a438ef}}",
+     "ref_id": "3a438ef"
+    },
+    {
+     "start": 206,
+     "end": 222,
+     "text": "{{cite:b113aed}}",
+     "ref_id": "b113aed"
+    },
+    {
+     "start": 224,
+     "end": 240,
+     "text": "{{cite:f5a7e90}}",
+     "ref_id": "f5a7e90"
+    },
+    {
+     "start": 242,
+     "end": 258,
+     "text": "{{cite:3a438ef}}",
+     "ref_id": "3a438ef"
+    },
+    {
+     "start": 260,
+     "end": 276,
+     "text": "{{cite:9133e58}}",
+     "ref_id": "9133e58"
+    },
+    {
+     "start": 278,
+     "end": 294,
+     "text": "{{cite:6ae6f36}}",
+     "ref_id": "6ae6f36"
+    },
+    {
+     "start": 296,
+     "end": 312,
+     "text": "{{cite:cde24c7}}",
+     "ref_id": "cde24c7"
+    },
+    {
+     "start": 345,
+     "end": 361,
+     "text": "{{cite:1706fa5}}",
+     "ref_id": "1706fa5"
+    },
+    {
+     "start": 363,
+     "end": 379,
+     "text": "{{cite:aca6d48}}",
+     "ref_id": "aca6d48"
+    },
+    {
+     "start": 381,
+     "end": 397,
+     "text": "{{cite:29d73a6}}",
+     "ref_id": "29d73a6"
+    },
+    {
+     "start": 399,
+     "end": 415,
+     "text": "{{cite:026a52f}}",
+     "ref_id": "026a52f"
+    },
+    {
+     "start": 417,
+     "end": 433,
+     "text": "{{cite:9afd702}}",
+     "ref_id": "9afd702"
+    },
+    {
+     "start": 435,
+     "end": 451,
+     "text": "{{cite:1fbebde}}",
+     "ref_id": "1fbebde"
+    },
+    {
+     "start": 453,
+     "end": 469,
+     "text": "{{cite:97cffeb}}",
+     "ref_id": "97cffeb"
+    },
+    {
+     "start": 471,
+     "end": 487,
+     "text": "{{cite:6c73077}}",
+     "ref_id": "6c73077"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 632,
+     "end": 679,
+     "text": "{{figure:7c681db7-f5ff-4c17-89fe-6411f85a39f9}}",
+     "ref_id": "7c681db7-f5ff-4c17-89fe-6411f85a39f9"
+    },
+    {
+     "start": 842,
+     "end": 888,
+     "text": "{{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}",
+     "ref_id": "9f504e5a-ef7c-4031-b458-3218ef6cc41b"
+    }
+   ]
+  },
+  {
+   "section": null,
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Although the exploratory attacks described above follow the same paradigm, there are no standard attack generation methods as we have in evasion attacks. All the methods use a common approach based on learning the internal workings of the original model, building a surrogate model and attacking the ML-based model using the knowledge from the surrogate model. Table {{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}  shows examples of previous works on exploratory attacks.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 367,
+     "end": 413,
+     "text": "{{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}",
+     "ref_id": "9f504e5a-ef7c-4031-b458-3218ef6cc41b"
+    }
+   ]
+  },
+  {
+   "section": null,
+   "sec_number": "3",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "The causative attack seeks to downgrade the ability of a ML system to perform optimally by injecting vulnerabilities into the training process. These injected vulnerabilities can be as a result of the adversary by intentionally meddling with the label of the data or by crafting and embedding unique learnable features. The model learns these unique features which causes it to deviate from its original objective, thus, causing considerable degradation in the ability of the model to make good predictions. The injection of vulnerabilities might be during the initial model development or the model re-training process. Since the attack occurs before model training, the contamination affects any type of ML model and efforts on parameter tuning yields little or no improvement on the model's ability to make good predictions {{cite:4c18a34}}. As we have observed in the exploratory attack, there are no standard attack generation methods but the paradigm of poisoning the training data is consistent in all forms of causative attacks. Table {{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}  shows some previous work on causative attack.\n",
+   "cite_spans": [
+    {
+     "start": 827,
+     "end": 843,
+     "text": "{{cite:4c18a34}}",
+     "ref_id": "4c18a34"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1043,
+     "end": 1089,
+     "text": "{{table:9f504e5a-ef7c-4031-b458-3218ef6cc41b}}",
+     "ref_id": "9f504e5a-ef7c-4031-b458-3218ef6cc41b"
+    }
+   ]
+  }
+ ]
+}

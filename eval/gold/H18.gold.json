@@ -1,0 +1,193 @@
+{
+ "task_id": "H18",
+ "tabid": "028a1dee-ffc7-46d5-adbe-680683d300da",
+ "caption": "Comparison of prior work",
+ "table": {
+  "Beamforming": {
+   "7881416": [
+    "Hybrid"
+   ],
+   "9596227": [
+    "Hybrid"
+   ],
+   "14398804": [
+    "Digital"
+   ],
+   "7103645": [
+    "Hybrid"
+   ]
+  },
+  "ADC Resolution": {
+   "7881416": [
+    "Infinite"
+   ],
+   "9596227": [
+    "Infinite"
+   ],
+   "14398804": [
+    "Low (1–9 bits)"
+   ],
+   "7103645": [
+    "Low (1–4 bits)"
+   ]
+  },
+  "Bandwidth": {
+   "7881416": [
+    "Narrowband"
+   ],
+   "9596227": [
+    "Narrowband"
+   ],
+   "14398804": [
+    "Wideband"
+   ],
+   "7103645": [
+    "Wideband"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1401.7426",
+   "title": "Channel Estimation and Hybrid Precoding for Millimeter Wave Cellular Systems",
+   "authors": [
+    "Ahmed Alkhateeb",
+    "Omar El Ayach",
+    "Geert Leus",
+    "Robert W. Heath"
+   ],
+   "published": "2014-01-29",
+   "s2_corpus_id": 7881416
+  },
+  {
+   "arxiv_id": "1505.00299",
+   "title": "Compressed Sensing Based Multi-User Millimeter Wave Systems: How Many Measurements Are Needed?",
+   "authors": [
+    "Ahmed Alkhateeb",
+    "Geert Leus",
+    "Robert W. Heath"
+   ],
+   "published": "2015-05-02",
+   "s2_corpus_id": 9596227
+  },
+  {
+   "arxiv_id": "1610.02735",
+   "title": "Channel Estimation in Broadband Millimeter Wave MIMO Systems with Few-Bit ADCs",
+   "authors": [
+    "Jianhua Mo",
+    "Philip Schniter",
+    "Robert W. Heath"
+   ],
+   "published": "2016-10-09",
+   "s2_corpus_id": 14398804
+  },
+  {
+   "arxiv_id": "1710.10669",
+   "title": "Wideband Channel Estimation for Hybrid Beamforming Millimeter Wave Communication Systems with Low-Resolution ADCs",
+   "authors": [
+    "Junmo Sung",
+    "Jinseok Choi",
+    "Brian L. Evans"
+   ],
+   "published": "2017-10-29",
+   "s2_corpus_id": 7103645
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Introduction",
+   "sec_number": "1",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "The combination of a hybrid beamforming architecture and low-resolution quantizers intended to reduce power consumption, however, makes channel estimation in such systems more challenging.\nPrior work regarding channel estimation in the context of mmWave can be grouped into a MIMO hybrid beamforming architecture with perfect quantizers {{cite:239996b}}, {{cite:cd775e9}}, {{cite:13e88cd}}, {{cite:d5f984f}} or a MIMO fully-digital architecture with low-resolution quantizers {{cite:72ae5ce}}, {{cite:c4645ba}}, {{cite:f3316ae}}. Very few publications concern a system equipped with hybrid beamforming and low-resolution ADCs {{cite:5fd47f5}}, {{cite:fadea9f}}. In {{cite:5fd47f5}}, the modified expectation-maximization algorithm is shown to yield acceptable channel estimation errors with low-resolution ADCs. In {{cite:fadea9f}}, orthogonal matching pursuit is proposed to use for wideband channel estimation, and four-bit ADCs are shown to achieve close performance to infinite bit ADCs. The channel estimation algorithms in {{cite:5fd47f5}}, {{cite:fadea9f}}, however, are not specially designed for one-bit ADCs. Brief comparison of the mentioned prior work is given in Table {{table:028a1dee-ffc7-46d5-adbe-680683d300da}} .\n",
+   "cite_spans": [
+    {
+     "start": 337,
+     "end": 353,
+     "text": "{{cite:239996b}}",
+     "ref_id": "239996b"
+    },
+    {
+     "start": 355,
+     "end": 371,
+     "text": "{{cite:cd775e9}}",
+     "ref_id": "cd775e9"
+    },
+    {
+     "start": 373,
+     "end": 389,
+     "text": "{{cite:13e88cd}}",
+     "ref_id": "13e88cd"
+    },
+    {
+     "start": 391,
+     "end": 407,
+     "text": "{{cite:d5f984f}}",
+     "ref_id": "d5f984f"
+    },
+    {
+     "start": 476,
+     "end": 492,
+     "text": "{{cite:72ae5ce}}",
+     "ref_id": "72ae5ce"
+    },
+    {
+     "start": 494,
+     "end": 510,
+     "text": "{{cite:c4645ba}}",
+     "ref_id": "c4645ba"
+    },
+    {
+     "start": 512,
+     "end": 528,
+     "text": "{{cite:f3316ae}}",
+     "ref_id": "f3316ae"
+    },
+    {
+     "start": 626,
+     "end": 642,
+     "text": "{{cite:5fd47f5}}",
+     "ref_id": "5fd47f5"
+    },
+    {
+     "start": 644,
+     "end": 660,
+     "text": "{{cite:fadea9f}}",
+     "ref_id": "fadea9f"
+    },
+    {
+     "start": 665,
+     "end": 681,
+     "text": "{{cite:5fd47f5}}",
+     "ref_id": "5fd47f5"
+    },
+    {
+     "start": 815,
+     "end": 831,
+     "text": "{{cite:fadea9f}}",
+     "ref_id": "fadea9f"
+    },
+    {
+     "start": 1029,
+     "end": 1045,
+     "text": "{{cite:5fd47f5}}",
+     "ref_id": "5fd47f5"
+    },
+    {
+     "start": 1047,
+     "end": 1063,
+     "text": "{{cite:fadea9f}}",
+     "ref_id": "fadea9f"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1182,
+     "end": 1228,
+     "text": "{{table:028a1dee-ffc7-46d5-adbe-680683d300da}}",
+     "ref_id": "028a1dee-ffc7-46d5-adbe-680683d300da"
+    }
+   ]
+  }
+ ]
+}

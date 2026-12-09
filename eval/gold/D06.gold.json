@@ -1,0 +1,106 @@
+{
+ "task_id": "D06",
+ "tabid": "0f93ab6b-1a5b-4c57-b078-c174d4a5d51e",
+ "caption": "An empirical study to motivate this work: The relation of overall computation, layer count, and execution efficiency of multiple DNNs. Results are collected on Qualcomm Adreno 650 GPU with an optimized baseline framework with fixed-pattern operator fusion that outperforms all state-of-the-art DNN execution frameworks (called OurB+ and will be introduced later).",
+ "table": {
+  "#Total layer": {
+   "14124313": [
+    "51"
+   ],
+   "216080778": [
+    "398"
+   ],
+   "203626972": [
+    "457"
+   ]
+  },
+  "IR size": {
+   "14124313": [
+    "161M"
+   ],
+   "216080778": [
+    "329M"
+   ],
+   "203626972": [
+    "540M"
+   ]
+  },
+  "Speed (FLOPs/S)": {
+   "14124313": [
+    "320G"
+   ],
+   "216080778": [
+    "135G"
+   ],
+   "203626972": [
+    "78G"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1409.1556",
+   "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+   "authors": [
+    "Karen Simonyan",
+    "Andrew Zisserman"
+   ],
+   "published": "2014-09-04",
+   "s2_corpus_id": 14124313
+  },
+  {
+   "arxiv_id": "2004.10934",
+   "title": "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+   "authors": [
+    "Alexey Bochkovskiy",
+    "Chien-Yao Wang",
+    "Hong-Yuan Mark Liao"
+   ],
+   "published": "2020-04-23",
+   "s2_corpus_id": 216080778
+  },
+  {
+   "arxiv_id": "1910.01108",
+   "title": "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",
+   "authors": [
+    "Victor Sanh",
+    "Lysandre Debut",
+    "Julien Chaumond",
+    "Thomas Wolf"
+   ],
+   "published": "2019-10-02",
+   "s2_corpus_id": 203626972
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Blessing and Curse of Deep Layers",
+   "sec_number": "2",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "However, we have observed that the depth of the model is the critical impediment to efficient execution.\nOur experimental study has correlated execution efficiency with the total amount of computation and the number of layers (Table {{table:0f93ab6b-1a5b-4c57-b078-c174d4a5d51e}} ).\nParticularly, we can see that although DistilBERT {{cite:f3742af}} and VGG-16 {{cite:f27c519}} have a similar number of computations (while having 457 and 51 layers, respectively),\nDistilBERT's execution performance (78 GFLOPs/S) is much worse than VGG's (320 GFLOPs/S). This is mainly because of two reasons.\nFirst, models with more layers usually generate more intermediate results, thus increasing the memory/cache pressure. Second, deep models usually have an\ninsufficient amount of computations in each layer, thus degrading the processor's utilization, particularly for\nGPUs. Operator fusion can be an effective technique to reduce memory requirements and improve efficiency, and is the focus of our study.\n",
+   "cite_spans": [
+    {
+     "start": 333,
+     "end": 349,
+     "text": "{{cite:f3742af}}",
+     "ref_id": "f3742af"
+    },
+    {
+     "start": 361,
+     "end": 377,
+     "text": "{{cite:f27c519}}",
+     "ref_id": "f27c519"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 233,
+     "end": 279,
+     "text": "{{table:0f93ab6b-1a5b-4c57-b078-c174d4a5d51e}}",
+     "ref_id": "0f93ab6b-1a5b-4c57-b078-c174d4a5d51e"
+    }
+   ]
+  }
+ ]
+}

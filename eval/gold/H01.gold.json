@@ -1,0 +1,129 @@
+{
+ "task_id": "H01",
+ "tabid": "f0fd6ef0-0d8d-4612-905a-cef3026bb899",
+ "caption": "Key highlights of the generation-based methods",
+ "table": {
+  "Explanation Type": {
+   "219305237": [
+    "Model level"
+   ],
+   "257365860": [
+    "Instance level"
+   ],
+   "252355289": [
+    "Model level"
+   ],
+   "233231366": [
+    "Instance level"
+   ]
+  },
+  "Optimization": {
+   "219305237": [
+    "RL-policy gradient"
+   ],
+   "257365860": [
+    "TD flow matching"
+   ],
+   "252355289": [
+    "Continuous relaxation"
+   ],
+   "233231366": [
+    "Autoencoder"
+   ]
+  },
+  "Constraints": {
+   "219305237": [
+    "Domain specific rules"
+   ],
+   "257365860": [
+    "Connectivity / cut vertex"
+   ],
+   "252355289": [
+    "Similarity to mean"
+   ],
+   "233231366": [
+    "Graph validity rules"
+   ]
+  },
+  "Task": {
+   "219305237": [
+    "Graph classification"
+   ],
+   "257365860": [
+    "Node & Graph classification"
+   ],
+   "252355289": [
+    "Graph Classification"
+   ],
+   "233231366": [
+    "Node & Graph Classification"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2006.02587",
+   "title": "XGNN: Towards Model-Level Explanations of Graph Neural Networks",
+   "authors": [
+    "Hao Yuan",
+    "Jiliang Tang",
+    "Xia Hu",
+    "Shuiwang Ji"
+   ],
+   "published": "2020-06-03",
+   "s2_corpus_id": 219305237
+  },
+  {
+   "arxiv_id": "2303.02448",
+   "title": "DAG Matters! GFlowNets Enhanced Explainer For Graph Neural Networks",
+   "authors": [
+    "Wenqian Li",
+    "Yinchuan Li",
+    "Zhigang Li",
+    "Jianye Hao",
+    "Yan Pang"
+   ],
+   "published": "2023-03-04",
+   "s2_corpus_id": 257365860
+  },
+  {
+   "arxiv_id": "2209.07924",
+   "title": "GNNInterpreter: A Probabilistic Generative Model-Level Explanation for Graph Neural Networks",
+   "authors": [
+    "Xiaoqi Wang",
+    "Han-Wei Shen"
+   ],
+   "published": "2022-09-15",
+   "s2_corpus_id": 252355289
+  },
+  {
+   "arxiv_id": "2104.06643",
+   "title": "Generative Causal Explanations for Graph Neural Networks",
+   "authors": [
+    "Wanyu Lin",
+    "Hao Lan",
+    "Baochun Li"
+   ],
+   "published": "2021-04-14",
+   "s2_corpus_id": 233231366
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Generation-based methods",
+   "sec_number": "3.1.5",
+   "sec_type": "subsubsection",
+   "content_type": "paragraph",
+   "text": "Generation-based approaches either use generative models or graph generators to derive instance-level or model-level explanations.\nFurthermore, to ensure the validity of the generated graphs, different approaches have been proposed. Table {{table:f0fd6ef0-0d8d-4612-905a-cef3026bb899}}  provides a summary of the generation-based methods.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 239,
+     "end": 285,
+     "text": "{{table:f0fd6ef0-0d8d-4612-905a-cef3026bb899}}",
+     "ref_id": "f0fd6ef0-0d8d-4612-905a-cef3026bb899"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "task_id": "H25",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这4篇论文的对比表，用在我课程报告的 related work 里：arXiv:1911.00222, arXiv:1712.07557, arXiv:1802.03041, arXiv:1809.00065。主题大概是“Summary of the approaches in computing privacy and security.”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "1911.00222"
+  },
+  {
+   "arxiv_id": "1712.07557"
+  },
+  {
+   "arxiv_id": "1802.03041"
+  },
+  {
+   "arxiv_id": "1809.00065"
+  }
+ ],
+ "expected_aspects": [
+  "Technique",
+  "Main Idea",
+  "Pros",
+  "Cons"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "ad4fa22c-8d63-4247-9f26-e3b513d9dd1c",
+  "source_paper_arxiv": "2203.05471v2",
+  "source_primary_category": "cs.NI"
+ },
+ "stratum_domain": "Networking/Signal"
+}

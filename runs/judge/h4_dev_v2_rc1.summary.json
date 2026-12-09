@@ -1,0 +1,147 @@
+{
+ "judged": 194,
+ "of": 194,
+ "cost_cny": 0.0199,
+ "per_condition": {
+  "skill_v2": {
+   "n_runs": 8,
+   "strict_SCR_mean": 0.7199652777777777,
+   "lenient_SCR_mean": 0.8264756944444445,
+   "yes": 121,
+   "partial": 32,
+   "no": 9,
+   "unparsed": 0
+  },
+  "inject": {
+   "n_runs": 2,
+   "strict_SCR_mean": 0.88,
+   "lenient_SCR_mean": 0.9199999999999999,
+   "yes": 26,
+   "partial": 4,
+   "no": 2,
+   "unparsed": 0
+  }
+ },
+ "per_run": {
+  "dev_v2__skill_v2__D01__r1": {
+   "condition": "skill_v2",
+   "task_id": "D01",
+   "denom": 20,
+   "delivered": 1,
+   "yes": 17,
+   "partial": 3,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.85,
+   "lenient_SCR": 0.925
+  },
+  "dev_v2__skill_v2__D02__r1": {
+   "condition": "skill_v2",
+   "task_id": "D02",
+   "denom": 16,
+   "delivered": 1,
+   "yes": 7,
+   "partial": 7,
+   "no": 2,
+   "unparsed": 0,
+   "strict_SCR": 0.4375,
+   "lenient_SCR": 0.65625
+  },
+  "dev_v2__skill_v2__D03__r1": {
+   "condition": "skill_v2",
+   "task_id": "D03",
+   "denom": 30,
+   "delivered": 1,
+   "yes": 26,
+   "partial": 2,
+   "no": 2,
+   "unparsed": 0,
+   "strict_SCR": 0.8666666666666667,
+   "lenient_SCR": 0.9
+  },
+  "dev_v2__skill_v2__D04__r1": {
+   "condition": "skill_v2",
+   "task_id": "D04",
+   "denom": 15,
+   "delivered": 1,
+   "yes": 8,
+   "partial": 4,
+   "no": 3,
+   "unparsed": 0,
+   "strict_SCR": 0.5333333333333333,
+   "lenient_SCR": 0.6666666666666666
+  },
+  "dev_v2__skill_v2__D05__r1": {
+   "condition": "skill_v2",
+   "task_id": "D05",
+   "denom": 18,
+   "delivered": 1,
+   "yes": 16,
+   "partial": 2,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.8888888888888888,
+   "lenient_SCR": 0.9444444444444444
+  },
+  "dev_v2__skill_v2__D06__r1": {
+   "condition": "skill_v2",
+   "task_id": "D06",
+   "denom": 9,
+   "delivered": 1,
+   "yes": 6,
+   "partial": 2,
+   "no": 1,
+   "unparsed": 0,
+   "strict_SCR": 0.6666666666666666,
+   "lenient_SCR": 0.7777777777777778
+  },
+  "dev_v2__skill_v2__D07__r1": {
+   "condition": "skill_v2",
+   "task_id": "D07",
+   "denom": 24,
+   "delivered": 1,
+   "yes": 18,
+   "partial": 6,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.75,
+   "lenient_SCR": 0.875
+  },
+  "dev_v2__skill_v2__D08__r1": {
+   "condition": "skill_v2",
+   "task_id": "D08",
+   "denom": 30,
+   "delivered": 1,
+   "yes": 23,
+   "partial": 6,
+   "no": 1,
+   "unparsed": 0,
+   "strict_SCR": 0.7666666666666667,
+   "lenient_SCR": 0.8666666666666667
+  },
+  "dev_inject_smoke__inject__D01__r1": {
+   "condition": "inject",
+   "task_id": "D01",
+   "denom": 25,
+   "delivered": 1,
+   "yes": 19,
+   "partial": 4,
+   "no": 2,
+   "unparsed": 0,
+   "strict_SCR": 0.76,
+   "lenient_SCR": 0.84
+  },
+  "dev_inject_smoke__inject__D06__r1": {
+   "condition": "inject",
+   "task_id": "D06",
+   "denom": 7,
+   "delivered": 1,
+   "yes": 7,
+   "partial": 0,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 1.0,
+   "lenient_SCR": 1.0
+  }
+ }
+}

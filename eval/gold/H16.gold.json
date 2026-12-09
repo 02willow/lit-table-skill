@@ -1,0 +1,99 @@
+{
+ "task_id": "H16",
+ "tabid": "d6ba882a-cd14-4888-a4c3-3a38a52608cc",
+ "caption": "Comparison of post-hoc LLM-generated text watermarking schemes.",
+ "table": {
+  "Effectiveness": {
+   "252367820": [
+    "✓"
+   ],
+   "256194179": [
+    "✗"
+   ],
+   "221516138": [
+    "✓"
+   ]
+  },
+  "Efficiency": {
+   "252367820": [
+    "✓"
+   ],
+   "256194179": [
+    "✗"
+   ],
+   "221516138": [
+    "✓"
+   ]
+  },
+  "Robustness": {
+   "252367820": [
+    "✗"
+   ],
+   "256194179": [
+    "✓"
+   ],
+   "221516138": [
+    "✓"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2209.08773",
+   "title": "CATER: Intellectual Property Protection on Text Generation APIs via Conditional Watermarks",
+   "authors": [
+    "Xuanli He",
+    "Qiongkai Xu",
+    "Yi Zeng",
+    "Lingjuan Lyu",
+    "Fangzhao Wu",
+    "Jiwei Li",
+    "Ruoxi Jia"
+   ],
+   "published": "2022-09-19",
+   "s2_corpus_id": 252367820
+  },
+  {
+   "arxiv_id": "2301.10226",
+   "title": "A Watermark for Large Language Models",
+   "authors": [
+    "John Kirchenbauer",
+    "Jonas Geiping",
+    "Yuxin Wen",
+    "Jonathan Katz",
+    "Ian Miers",
+    "Tom Goldstein"
+   ],
+   "published": "2023-01-24",
+   "s2_corpus_id": 256194179
+  },
+  {
+   "arxiv_id": "2009.03015",
+   "title": "Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+   "authors": [
+    "Sahar Abdelnabi",
+    "Mario Fritz"
+   ],
+   "published": "2020-09-07",
+   "s2_corpus_id": 221516138
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Comparison",
+   "sec_number": "2.2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "We systematically evaluate the capabilities of the watermarking frameworks previously against the proposed criteria in Table {{table:d6ba882a-cd14-4888-a4c3-3a38a52608cc}} . The rule-based watermarking demonstrates effectiveness and efficiency by inserting watermarks in the linguistic attributes of the texts. However, the adversary may exploit syntactic transformations or synonym replacements to remove manually designed watermarking signatures.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 125,
+     "end": 171,
+     "text": "{{table:d6ba882a-cd14-4888-a4c3-3a38a52608cc}}",
+     "ref_id": "d6ba882a-cd14-4888-a4c3-3a38a52608cc"
+    }
+   ]
+  }
+ ]
+}

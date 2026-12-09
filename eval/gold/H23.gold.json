@@ -1,0 +1,209 @@
+{
+ "task_id": "H23",
+ "tabid": "a979c12e-9f64-48b2-b393-8a5b452af64b",
+ "caption": "LDPC Codes for Physical Layer Security",
+ "table": {
+  "Main Channel": {
+   "15027349": [
+    "Noiseless"
+   ],
+   "2571257": [
+    "BEC"
+   ],
+   "6271280": [
+    "Noiseless"
+   ],
+   "872100": [
+    "Gaussian"
+   ],
+   "15113696": [
+    "Gaussian"
+   ]
+  },
+  "Eve Channel": {
+   "15027349": [
+    "BEC"
+   ],
+   "2571257": [
+    "BEC"
+   ],
+   "6271280": [
+    "BEC"
+   ],
+   "872100": [
+    "Gaussian"
+   ],
+   "15113696": [
+    "Gaussian"
+   ]
+  },
+  "Criterion": {
+   "15027349": [
+    "Weak secrecy"
+   ],
+   "2571257": [
+    "Weak secrecy"
+   ],
+   "6271280": [
+    "Strong secrecy"
+   ],
+   "872100": [
+    "BER"
+   ],
+   "15113696": [
+    "Equivocation rate of Eve"
+   ]
+  },
+  "Constituent Codes": {
+   "15027349": [
+    "Duals of LDPC"
+   ],
+   "2571257": [
+    "Two-edge LDPC"
+   ],
+   "6271280": [
+    "Duals of LDPC"
+   ],
+   "872100": [
+    "Non-punctured LDPC"
+   ],
+   "15113696": [
+    "Irregular LDPC"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "cs/0411003",
+   "title": "Applications of LDPC Codes to the Wiretap Channel",
+   "authors": [
+    "Andrew Thangaraj",
+    "Souvik Dihidar",
+    "A. R. Calderbank",
+    "Steven McLaughlin",
+    "Jean-Marc Merolla"
+   ],
+   "published": "2004-11-02",
+   "s2_corpus_id": 15027349
+  },
+  {
+   "arxiv_id": "1009.4610",
+   "title": "Performance Analysis and Design of Two Edge Type LDPC Codes for the BEC Wiretap Channel",
+   "authors": [
+    "Vishwambhar Rathi",
+    "Mattias Andersson",
+    "Ragnar Thobaben",
+    "Joerg Kliewer",
+    "Mikael Skoglund"
+   ],
+   "published": "2010-09-23",
+   "s2_corpus_id": 2571257
+  },
+  {
+   "arxiv_id": "1009.3130",
+   "title": "Strong Secrecy on the Binary Erasure Wiretap Channel Using Large-Girth LDPC Codes",
+   "authors": [
+    "Arunkumar Subramanian",
+    "Andrew Thangaraj",
+    "Matthieu Bloch",
+    "Steven W. McLaughlin"
+   ],
+   "published": "2010-09-16",
+   "s2_corpus_id": 6271280
+  },
+  {
+   "arxiv_id": "1308.6437",
+   "title": "Coding with Scrambling, Concatenation, and HARQ for the AWGN Wire-Tap Channel: A Security Gap Analysis",
+   "authors": [
+    "Marco Baldi",
+    "Marco Bianchi",
+    "Franco Chiaraluce"
+   ],
+   "published": "2013-08-29",
+   "s2_corpus_id": 872100
+  },
+  {
+   "arxiv_id": "1506.01966",
+   "title": "Performance assessment and design of finite length LDPC codes for the Gaussian wiretap channel",
+   "authors": [
+    "Marco Baldi",
+    "Giacomo Ricciutelli",
+    "Nicola Maturo",
+    "Franco Chiaraluce"
+   ],
+   "published": "2015-06-05",
+   "s2_corpus_id": 15113696
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "LDPC Codes",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "LDPC codes have been designed for the Gaussian wiretap channel. The physical-layer security\ncommunication is realized in {{cite:1fae58f}} by punctured LDPC codes under\nthe criterion of bit-error rate (BER), where the secrecy\ninformation bits are hidden in the punctured bits. Therefore, these\ninformation bits are not transmitted through the channel but can be decoded\nat the receiver side based on the non-punctured part of the codeword.\nThis coding scheme can yield a BER close to 0.5 at the eavesdropper's side\nwhile significantly reduces the security gap defined in {{cite:1fae58f}} comparing to the non-punctured LDPC codes.\nHowever, the punctured LDPC codes result in higher power transmission comparing to the\nnon-punctured LDPC codes.\nTo solve this problem, M. Baldi et al. propose a\nnonsystematic coded transmission design\nby scrambling the information bits {{cite:f7a38a5}}. It is shown\nin {{cite:f7a38a5}} that this scrambling technique achieves\nsecurity gap comparable to that design based on puncturing but without\nincreasing the transmit power. This scrambling design has been extended\nto parallel Rayleigh distributed channels {{cite:5468a8d}}.\nBy exploiting the equivocation rate of eavesdropper's channel as an optimization criterion,\nM. Baldi et al. propose a code design algorithm in the finite codeword length\nregime {{cite:c87180d}}. Based on this algorithm, irregular LDPC codes which approach the\nultimate performance limits with small codeword lengths are constructed.\nA brief summary of above work is given in Table {{table:a979c12e-9f64-48b2-b393-8a5b452af64b}} .\n",
+   "cite_spans": [
+    {
+     "start": 121,
+     "end": 137,
+     "text": "{{cite:1fae58f}}",
+     "ref_id": "1fae58f"
+    },
+    {
+     "start": 570,
+     "end": 586,
+     "text": "{{cite:1fae58f}}",
+     "ref_id": "1fae58f"
+    },
+    {
+     "start": 867,
+     "end": 883,
+     "text": "{{cite:f7a38a5}}",
+     "ref_id": "f7a38a5"
+    },
+    {
+     "start": 900,
+     "end": 916,
+     "text": "{{cite:f7a38a5}}",
+     "ref_id": "f7a38a5"
+    },
+    {
+     "start": 1142,
+     "end": 1158,
+     "text": "{{cite:5468a8d}}",
+     "ref_id": "5468a8d"
+    },
+    {
+     "start": 1337,
+     "end": 1353,
+     "text": "{{cite:c87180d}}",
+     "ref_id": "c87180d"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1541,
+     "end": 1587,
+     "text": "{{table:a979c12e-9f64-48b2-b393-8a5b452af64b}}",
+     "ref_id": "a979c12e-9f64-48b2-b393-8a5b452af64b"
+    }
+   ]
+  },
+  {
+   "section": "Physical Layer Security Coding",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "As indicated in Table {{table:a979c12e-9f64-48b2-b393-8a5b452af64b}} , in terms of mutual information criterion,\ncurrent LDPC code designs can only achieve the weak secrecy for the special BEC model.\nFor strong secrecy, it further requires the main channel to be noiseless.\nHow to design LDPC codes which can achieve the weak/stong secrecy for a more general\nchannel such as the Gaussian wiretap channel is still a challenge problem.\nIn terms of BER criterion, the LDPC codes for MIMO and massive MIMO systems can\nbe investigated.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 22,
+     "end": 68,
+     "text": "{{table:a979c12e-9f64-48b2-b393-8a5b452af64b}}",
+     "ref_id": "a979c12e-9f64-48b2-b393-8a5b452af64b"
+    }
+   ]
+  }
+ ]
+}

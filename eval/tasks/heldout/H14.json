@@ -1,0 +1,33 @@
+{
+ "task_id": "H14",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1409.4842, arXiv:1905.11946, arXiv:1801.04381, arXiv:1612.08242 with the columns Category; Workload; QoS (ms). Context: \"Evaluated multi-tenant DL models.\".",
+ "papers": [
+  {
+   "arxiv_id": "1409.4842"
+  },
+  {
+   "arxiv_id": "1905.11946"
+  },
+  {
+   "arxiv_id": "1801.04381"
+  },
+  {
+   "arxiv_id": "1612.08242"
+  }
+ ],
+ "expected_aspects": [
+  "Category",
+  "Workload",
+  "QoS (ms)"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "068658c2-3c56-4895-ae9c-4b580299ed58",
+  "source_paper_arxiv": "2201.06212v1",
+  "source_primary_category": "cs.DC"
+ },
+ "stratum_domain": "ML/Other"
+}

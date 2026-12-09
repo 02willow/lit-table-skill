@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg

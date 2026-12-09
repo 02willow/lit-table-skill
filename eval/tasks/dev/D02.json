@@ -1,0 +1,34 @@
+{
+ "task_id": "D02",
+ "split": "dev",
+ "aspect_mode": "specified",
+ "request": "I need a comparison table of these 4 papers for my report: arXiv:1909.08848, arXiv:2010.00400, arXiv:2007.11457, arXiv:2104.07419. Please use these columns: Year; Type of Images; Database used; Type of features. Topic: \"Selection of relevant works in software-based face PAD.\".",
+ "papers": [
+  {
+   "arxiv_id": "1909.08848"
+  },
+  {
+   "arxiv_id": "2010.00400"
+  },
+  {
+   "arxiv_id": "2007.11457"
+  },
+  {
+   "arxiv_id": "2104.07419"
+  }
+ ],
+ "expected_aspects": [
+  "Year",
+  "Type of Images",
+  "Database used",
+  "Type of features"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "d19edc5a-5521-400f-99ac-5efad3a2d143",
+  "source_paper_arxiv": "2111.11794v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

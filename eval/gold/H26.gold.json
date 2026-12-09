@@ -1,0 +1,108 @@
+{
+ "task_id": "H26",
+ "tabid": "c3d2d292-da9e-466f-aa30-3dd29e17a1c1",
+ "caption": "Overview of Explicit Planning/Learned Transitions Methods",
+ "table": {
+  "Learning": {
+   "53604": [
+    "Value Gradients"
+   ],
+   "44177328": [
+    "Uncertainty Ensemble"
+   ],
+   "2780699": [
+    "Video Prediction"
+   ]
+  },
+  "Planning": {
+   "53604": [
+    "Trajectory"
+   ],
+   "44177328": [
+    "MPC"
+   ],
+   "2780699": [
+    "MPC"
+   ]
+  },
+  "Application": {
+   "53604": [
+    "Swimmer"
+   ],
+   "44177328": [
+    "Cheetah"
+   ],
+   "2780699": [
+    "Manipulation"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1510.09142",
+   "title": "Learning Continuous Control Policies by Stochastic Value Gradients",
+   "authors": [
+    "Nicolas Heess",
+    "Greg Wayne",
+    "David Silver",
+    "Timothy Lillicrap",
+    "Yuval Tassa",
+    "Tom Erez"
+   ],
+   "published": "2015-10-30",
+   "s2_corpus_id": 53604
+  },
+  {
+   "arxiv_id": "1805.12114",
+   "title": "Deep Reinforcement Learning in a Handful of Trials using Probabilistic Dynamics Models",
+   "authors": [
+    "Kurtland Chua",
+    "Roberto Calandra",
+    "Rowan McAllister",
+    "Sergey Levine"
+   ],
+   "published": "2018-05-30",
+   "s2_corpus_id": 44177328
+  },
+  {
+   "arxiv_id": "1610.00696",
+   "title": "Deep Visual Foresight for Planning Robot Motion",
+   "authors": [
+    "Chelsea Finn",
+    "Sergey Levine"
+   ],
+   "published": "2016-10-03",
+   "s2_corpus_id": 2780699
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Explicit Planning on Learned Transitions",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Algorithm REF  shows the steps of using explicit planning\nand transition learning by\nbackpropagation. Table {{table:c3d2d292-da9e-466f-aa30-3dd29e17a1c1}}  summarizes the approaches of\nthis subsection, showing both the learning and the\nplanning approach. Two variants of this approach are also discussed in this\nsubsection: hybrid imagination and latent models, see\nTable {{table:264a2883-7326-4077-86c8-dc36f84fb645}}  and Table {{table:dd92a140-6771-4a81-9977-d9d0b83ba19f}} .\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 108,
+     "end": 154,
+     "text": "{{table:c3d2d292-da9e-466f-aa30-3dd29e17a1c1}}",
+     "ref_id": "c3d2d292-da9e-466f-aa30-3dd29e17a1c1"
+    },
+    {
+     "start": 372,
+     "end": 418,
+     "text": "{{table:264a2883-7326-4077-86c8-dc36f84fb645}}",
+     "ref_id": "264a2883-7326-4077-86c8-dc36f84fb645"
+    },
+    {
+     "start": 430,
+     "end": 476,
+     "text": "{{table:dd92a140-6771-4a81-9977-d9d0b83ba19f}}",
+     "ref_id": "dd92a140-6771-4a81-9977-d9d0b83ba19f"
+    }
+   ]
+  }
+ ]
+}

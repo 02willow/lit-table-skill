@@ -1,0 +1,33 @@
+{
+ "task_id": "H18",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1401.7426, arXiv:1505.00299, arXiv:1610.02735, arXiv:1710.10669 with the columns Beamforming; ADC Resolution; Bandwidth. Context: \"Comparison of prior work\".",
+ "papers": [
+  {
+   "arxiv_id": "1401.7426"
+  },
+  {
+   "arxiv_id": "1505.00299"
+  },
+  {
+   "arxiv_id": "1610.02735"
+  },
+  {
+   "arxiv_id": "1710.10669"
+  }
+ ],
+ "expected_aspects": [
+  "Beamforming",
+  "ADC Resolution",
+  "Bandwidth"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "028a1dee-ffc7-46d5-adbe-680683d300da",
+  "source_paper_arxiv": "1710.10673v1",
+  "source_primary_category": "cs.IT"
+ },
+ "stratum_domain": "Networking/Signal"
+}

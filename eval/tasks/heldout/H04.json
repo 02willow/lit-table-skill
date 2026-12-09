@@ -1,0 +1,33 @@
+{
+ "task_id": "H04",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1709.07326, arXiv:2202.12076, arXiv:2101.02692, arXiv:2103.16397 with the columns Input; Output; Task. Context: \"Affordance Learning. Various works for serval tasks in the affordance community.\".",
+ "papers": [
+  {
+   "arxiv_id": "1709.07326"
+  },
+  {
+   "arxiv_id": "2202.12076"
+  },
+  {
+   "arxiv_id": "2101.02692"
+  },
+  {
+   "arxiv_id": "2103.16397"
+  }
+ ],
+ "expected_aspects": [
+  "Input",
+  "Output",
+  "Task"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "51b6dc23-faae-4081-b75c-6ffb5497d896",
+  "source_paper_arxiv": "2303.10437v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

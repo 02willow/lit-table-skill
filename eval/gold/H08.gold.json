@@ -1,0 +1,152 @@
+{
+ "task_id": "H08",
+ "tabid": "5a3934f8-562e-4fe2-a769-b0d328d753ca",
+ "caption": "Open source projects for traffic demand related problems.",
+ "table": {
+  "Year": {
+   "62841505": [
+    "2020"
+   ],
+   "229181077": [
+    "2020"
+   ],
+   "166228048": [
+    "2019"
+   ],
+   "204800852": [
+    "2019"
+   ]
+  },
+  "Framework": {
+   "62841505": [
+    "TensorFlow, PyTorch"
+   ],
+   "229181077": [
+    "PyTorch"
+   ],
+   "166228048": [
+    "TensorFlow, Keras"
+   ],
+   "204800852": [
+    "Keras"
+   ]
+  },
+  "Problem": {
+   "62841505": [
+    "Taxi Demand"
+   ],
+   "229181077": [
+    "Taxi Demand, Bike Demand"
+   ],
+   "166228048": [
+    "Ride-hailing Demand, Bike Demand, Taxi Demand"
+   ],
+   "204800852": [
+    "Taxi Demand"
+   ]
+  },
+  "Link": {
+   "62841505": [
+    "https://github.com/NDavisK/Grids-versus-Graphs"
+   ],
+   "229181077": [
+    "https://github.com/Essaim/CGCDemandPrediction"
+   ],
+   "166228048": [
+    "https://github.com/LeeDoYup/TGGNet-keras"
+   ],
+   "204800852": [
+    "https://github.com/kejintao/ST-ED-RMGC"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1902.06515",
+   "title": "Grids versus Graphs: Partitioning Space for Improved Taxi Demand-Supply Forecasts",
+   "authors": [
+    "Neema Davis",
+    "Gaurav Raina",
+    "Krishna Jagannathan"
+   ],
+   "published": "2019-02-18",
+   "s2_corpus_id": 62841505
+  },
+  {
+   "arxiv_id": "2012.08080",
+   "title": "Coupled Layer-wise Graph Convolution for Transportation Demand Prediction",
+   "authors": [
+    "Junchen Ye",
+    "Leilei Sun",
+    "Bowen Du",
+    "Yanjie Fu",
+    "Hui Xiong"
+   ],
+   "published": "2020-12-15",
+   "s2_corpus_id": 229181077
+  },
+  {
+   "arxiv_id": "1905.10709",
+   "title": "Demand Forecasting from Spatiotemporal Data with Graph Networks and Temporal-Guided Embedding",
+   "authors": [
+    "Doyup Lee",
+    "Suehun Jung",
+    "Yeongjae Cheon",
+    "Dongil Kim",
+    "Seungil You"
+   ],
+   "published": "2019-05-26",
+   "s2_corpus_id": 166228048
+  },
+  {
+   "arxiv_id": "1910.09103",
+   "title": "Predicting origin-destination ride-sourcing demand with a spatio-temporal encoder-decoder residual multi-graph convolutional network",
+   "authors": [
+    "Jintao Ke",
+    "Xiaoran Qin",
+    "Hai Yang",
+    "Zhengfei Zheng",
+    "Zheng Zhu",
+    "Jieping Ye"
+   ],
+   "published": "2019-10-17",
+   "s2_corpus_id": 204800852
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Open Source Codes",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Many authors have also released open-source implementations of their proposed models. The open source projects for traffic flow, traffic speed, traffic demand, and other problems are summarized in Tables {{table:484de0a1-6cea-4cb8-8efe-1dbda17de430}} ,  {{table:e741559d-c35c-471b-b496-d3caa0771669}} ,  {{table:5a3934f8-562e-4fe2-a769-b0d328d753ca}} , and {{table:0dd7e3a2-d8aa-411a-af49-8c5aa814f529}} , respectively. In these open source projects, TensorFlow and PyTorch are the two frameworks that are used most frequently.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 204,
+     "end": 250,
+     "text": "{{table:484de0a1-6cea-4cb8-8efe-1dbda17de430}}",
+     "ref_id": "484de0a1-6cea-4cb8-8efe-1dbda17de430"
+    },
+    {
+     "start": 254,
+     "end": 300,
+     "text": "{{table:e741559d-c35c-471b-b496-d3caa0771669}}",
+     "ref_id": "e741559d-c35c-471b-b496-d3caa0771669"
+    },
+    {
+     "start": 304,
+     "end": 350,
+     "text": "{{table:5a3934f8-562e-4fe2-a769-b0d328d753ca}}",
+     "ref_id": "5a3934f8-562e-4fe2-a769-b0d328d753ca"
+    },
+    {
+     "start": 357,
+     "end": 403,
+     "text": "{{table:0dd7e3a2-d8aa-411a-af49-8c5aa814f529}}",
+     "ref_id": "0dd7e3a2-d8aa-411a-af49-8c5aa814f529"
+    }
+   ]
+  }
+ ]
+}

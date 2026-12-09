@@ -1,0 +1,30 @@
+{
+ "task_id": "H05",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 3 papers: arXiv:2110.15200, arXiv:2205.07249, arXiv:2204.09410? The topic is roughly: \"Target-aware molecular generation models.\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "2110.15200"
+  },
+  {
+   "arxiv_id": "2205.07249"
+  },
+  {
+   "arxiv_id": "2204.09410"
+  }
+ ],
+ "expected_aspects": [
+  "Type",
+  "Github",
+  "Year"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "eb0a83bc-4530-4db1-9321-927f0ea7c2c5",
+  "source_paper_arxiv": "2302.07120v1",
+  "source_primary_category": "cs.AI"
+ },
+ "stratum_domain": "ML/Other"
+}

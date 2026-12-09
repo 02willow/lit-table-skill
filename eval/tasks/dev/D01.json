@@ -1,0 +1,39 @@
+{
+ "task_id": "D01",
+ "split": "dev",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 5 papers: arXiv:2202.11684, arXiv:2005.09784, arXiv:2205.12617, arXiv:2302.07919, arXiv:2010.13387? The topic is roughly: \"Datasets for claim detection. Img, Txt, Vid, Aud, and Meta denote image, text, video, audio, and metadata, respectively. Output indicates the number classificat\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "2202.11684"
+  },
+  {
+   "arxiv_id": "2005.09784"
+  },
+  {
+   "arxiv_id": "2205.12617"
+  },
+  {
+   "arxiv_id": "2302.07919"
+  },
+  {
+   "arxiv_id": "2010.13387"
+  }
+ ],
+ "expected_aspects": [
+  "Input",
+  "Context",
+  "Output",
+  "#Input",
+  "Lang",
+  "Source"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "2e7d0111-ccf1-49f3-a395-c3b57b115473",
+  "source_paper_arxiv": "2305.13507v3",
+  "source_primary_category": "cs.CL"
+ },
+ "stratum_domain": "NLP"
+}

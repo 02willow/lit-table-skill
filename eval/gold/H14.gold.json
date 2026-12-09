@@ -1,0 +1,126 @@
+{
+ "task_id": "H14",
+ "tabid": "068658c2-3c56-4895-ae9c-4b580299ed58",
+ "caption": "Evaluated multi-tenant DL models.",
+ "table": {
+  "Category": {
+   "206592484": [
+    "Image"
+   ],
+   "167217261": [
+    "Classification"
+   ],
+   "4555207": [
+    "-"
+   ],
+   "786357": [
+    "Detection"
+   ]
+  },
+  "Workload": {
+   "206592484": [
+    "Medium"
+   ],
+   "167217261": [
+    "Light"
+   ],
+   "4555207": [
+    "Light"
+   ],
+   "786357": [
+    "Light"
+   ]
+  },
+  "QoS (ms)": {
+   "206592484": [
+    "15"
+   ],
+   "167217261": [
+    "10"
+   ],
+   "4555207": [
+    "10"
+   ],
+   "786357": [
+    "10"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1409.4842",
+   "title": "Going Deeper with Convolutions",
+   "authors": [
+    "Christian Szegedy",
+    "Wei Liu",
+    "Yangqing Jia",
+    "Pierre Sermanet",
+    "Scott Reed",
+    "Dragomir Anguelov",
+    "Dumitru Erhan",
+    "Vincent Vanhoucke",
+    "Andrew Rabinovich"
+   ],
+   "published": "2014-09-17",
+   "s2_corpus_id": 206592484
+  },
+  {
+   "arxiv_id": "1905.11946",
+   "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+   "authors": [
+    "Mingxing Tan",
+    "Quoc V. Le"
+   ],
+   "published": "2019-05-28",
+   "s2_corpus_id": 167217261
+  },
+  {
+   "arxiv_id": "1801.04381",
+   "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+   "authors": [
+    "Mark Sandler",
+    "Andrew Howard",
+    "Menglong Zhu",
+    "Andrey Zhmoginov",
+    "Liang-Chieh Chen"
+   ],
+   "published": "2018-01-13",
+   "s2_corpus_id": 4555207
+  },
+  {
+   "arxiv_id": "1612.08242",
+   "title": "YOLO9000: Better, Faster, Stronger",
+   "authors": [
+    "Joseph Redmon",
+    "Ali Farhadi"
+   ],
+   "published": "2016-12-25",
+   "s2_corpus_id": 786357
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": null,
+   "sec_number": "15",
+   "sec_type": "",
+   "content_type": "paragraph",
+   "text": "To simulate the realistic situation of deep learning services, we use deep learning models from MLPerf (Server) {{cite:7706258}} as listed in Tbl. {{table:068658c2-3c56-4895-ae9c-4b580299ed58}} .\nThe evaluated models include image classification, object detection, and neural machine translation (NMT) tasks.\nWe categorize the workload of the models from light, medium to heavy, and set the QoS target for them according to the guidance of MLPerf.\n",
+   "cite_spans": [
+    {
+     "start": 112,
+     "end": 128,
+     "text": "{{cite:7706258}}",
+     "ref_id": "7706258"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 147,
+     "end": 193,
+     "text": "{{table:068658c2-3c56-4895-ae9c-4b580299ed58}}",
+     "ref_id": "068658c2-3c56-4895-ae9c-4b580299ed58"
+    }
+   ]
+  }
+ ]
+}

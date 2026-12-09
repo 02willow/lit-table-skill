@@ -1,0 +1,140 @@
+{
+ "task_id": "H27",
+ "tabid": "ec89894f-14cb-4b96-8040-09be1b8df687",
+ "caption": "Performance comparison (in %) of different methods from Cityscapes to KITTI for object detection. The 4th to the 8th columns indicate the Average Precision (AP) for the 5 different classes, and the last column is the mean Average Precision (mAP).",
+ "table": {
+  "BackBone": {
+   "3780471": [
+    "VGG-16"
+   ],
+   "198953189": [
+    "VGG-16"
+   ],
+   "214611674": [
+    "VGG-16"
+   ]
+  },
+  "Venue": {
+   "3780471": [
+    "CVPR 2018"
+   ],
+   "198953189": [
+    "ICCVW 2019"
+   ],
+   "214611674": [
+    "arXiv 2020"
+   ]
+  },
+  "C": {
+   "3780471": [
+    "A"
+   ],
+   "198953189": [
+    "A"
+   ],
+   "214611674": [
+    "A"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1803.03243",
+   "title": "Domain Adaptive Faster R-CNN for Object Detection in the Wild",
+   "authors": [
+    "Yuhua Chen",
+    "Wen Li",
+    "Christos Sakaridis",
+    "Dengxin Dai",
+    "Luc Van Gool"
+   ],
+   "published": "2018-03-08",
+   "s2_corpus_id": 3780471
+  },
+  {
+   "arxiv_id": "1907.11484",
+   "title": "Multi-level Domain Adaptive learning for Cross-Domain Detection",
+   "authors": [
+    "Rongchang Xie",
+    "Fei Yu",
+    "Jiachao Wang",
+    "Yizhou Wang",
+    "Li Zhang"
+   ],
+   "published": "2019-07-26",
+   "s2_corpus_id": 198953189
+  },
+  {
+   "arxiv_id": "2003.10275",
+   "title": "Cross-domain Object Detection through Coarse-to-Fine Feature Adaptation",
+   "authors": [
+    "Yangtao Zheng",
+    "Di Huang",
+    "Songtao Liu",
+    "Yunhong Wang"
+   ],
+   "published": "2020-03-23",
+   "s2_corpus_id": 214611674
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Result Analysis",
+   "sec_number": "4",
+   "sec_type": "subsubsection",
+   "content_type": "paragraph",
+   "text": "All the experiment result comparisons are shown in Table {{table:816f14d5-5a3e-467a-b244-047cad594e72}} , {{table:12183196-612e-44f8-9510-254e06d0e515}} , {{table:a8b91040-694c-48e8-b077-aa3ecc38c0a5}} , {{table:1d2faad5-5348-43c4-9b10-45b7e2c343c2}}  (image classification); Table {{table:ec89894f-14cb-4b96-8040-09be1b8df687}} , {{table:47b50a18-86d6-4305-9c53-56c16a1dc26e}}  (object detection); and Table {{table:6d808aed-8ebc-44e5-9b64-da50aebeeee1}} , {{table:13c1396e-7ed9-46b8-9bdb-f56f00a4feb8}}  (semantic segmentation). For each backbone, the methods are sorted by average classification accuracy, mAP and mIoU.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 57,
+     "end": 103,
+     "text": "{{table:816f14d5-5a3e-467a-b244-047cad594e72}}",
+     "ref_id": "816f14d5-5a3e-467a-b244-047cad594e72"
+    },
+    {
+     "start": 106,
+     "end": 152,
+     "text": "{{table:12183196-612e-44f8-9510-254e06d0e515}}",
+     "ref_id": "12183196-612e-44f8-9510-254e06d0e515"
+    },
+    {
+     "start": 155,
+     "end": 201,
+     "text": "{{table:a8b91040-694c-48e8-b077-aa3ecc38c0a5}}",
+     "ref_id": "a8b91040-694c-48e8-b077-aa3ecc38c0a5"
+    },
+    {
+     "start": 204,
+     "end": 250,
+     "text": "{{table:1d2faad5-5348-43c4-9b10-45b7e2c343c2}}",
+     "ref_id": "1d2faad5-5348-43c4-9b10-45b7e2c343c2"
+    },
+    {
+     "start": 282,
+     "end": 328,
+     "text": "{{table:ec89894f-14cb-4b96-8040-09be1b8df687}}",
+     "ref_id": "ec89894f-14cb-4b96-8040-09be1b8df687"
+    },
+    {
+     "start": 331,
+     "end": 377,
+     "text": "{{table:47b50a18-86d6-4305-9c53-56c16a1dc26e}}",
+     "ref_id": "47b50a18-86d6-4305-9c53-56c16a1dc26e"
+    },
+    {
+     "start": 409,
+     "end": 455,
+     "text": "{{table:6d808aed-8ebc-44e5-9b64-da50aebeeee1}}",
+     "ref_id": "6d808aed-8ebc-44e5-9b64-da50aebeeee1"
+    },
+    {
+     "start": 458,
+     "end": 504,
+     "text": "{{table:13c1396e-7ed9-46b8-9bdb-f56f00a4feb8}}",
+     "ref_id": "13c1396e-7ed9-46b8-9bdb-f56f00a4feb8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "judged": 160,
+ "of": 160,
+ "cost_cny": 0.0167,
+ "per_condition": {
+  "skill_v2": {
+   "n_runs": 8,
+   "strict_SCR_mean": 0.7413690476190475,
+   "lenient_SCR_mean": 0.8415178571428572,
+   "yes": 121,
+   "partial": 30,
+   "no": 9,
+   "unparsed": 0
+  }
+ },
+ "per_run": {
+  "dev_v2__skill_v2__D01__r1": {
+   "condition": "skill_v2",
+   "task_id": "D01",
+   "denom": 25,
+   "delivered": 1,
+   "yes": 20,
+   "partial": 5,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.8,
+   "lenient_SCR": 0.9
+  },
+  "dev_v2__skill_v2__D02__r1": {
+   "condition": "skill_v2",
+   "task_id": "D02",
+   "denom": 16,
+   "delivered": 1,
+   "yes": 8,
+   "partial": 4,
+   "no": 4,
+   "unparsed": 0,
+   "strict_SCR": 0.5,
+   "lenient_SCR": 0.625
+  },
+  "dev_v2__skill_v2__D03__r1": {
+   "condition": "skill_v2",
+   "task_id": "D03",
+   "denom": 30,
+   "delivered": 1,
+   "yes": 29,
+   "partial": 0,
+   "no": 1,
+   "unparsed": 0,
+   "strict_SCR": 0.9666666666666667,
+   "lenient_SCR": 0.9666666666666667
+  },
+  "dev_v2__skill_v2__D04__r1": {
+   "condition": "skill_v2",
+   "task_id": "D04",
+   "denom": 15,
+   "delivered": 1,
+   "yes": 8,
+   "partial": 7,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.5333333333333333,
+   "lenient_SCR": 0.7666666666666667
+  },
+  "dev_v2__skill_v2__D05__r1": {
+   "condition": "skill_v2",
+   "task_id": "D05",
+   "denom": 14,
+   "delivered": 1,
+   "yes": 10,
+   "partial": 4,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 0.7142857142857143,
+   "lenient_SCR": 0.8571428571428571
+  },
+  "dev_v2__skill_v2__D06__r1": {
+   "condition": "skill_v2",
+   "task_id": "D06",
+   "denom": 7,
+   "delivered": 1,
+   "yes": 7,
+   "partial": 0,
+   "no": 0,
+   "unparsed": 0,
+   "strict_SCR": 1.0,
+   "lenient_SCR": 1.0
+  },
+  "dev_v2__skill_v2__D07__r1": {
+   "condition": "skill_v2",
+   "task_id": "D07",
+   "denom": 24,
+   "delivered": 1,
+   "yes": 14,
+   "partial": 8,
+   "no": 1,
+   "unparsed": 0,
+   "strict_SCR": 0.5833333333333334,
+   "lenient_SCR": 0.75
+  },
+  "dev_v2__skill_v2__D08__r1": {
+   "condition": "skill_v2",
+   "task_id": "D08",
+   "denom": 30,
+   "delivered": 1,
+   "yes": 25,
+   "partial": 2,
+   "no": 3,
+   "unparsed": 0,
+   "strict_SCR": 0.8333333333333334,
+   "lenient_SCR": 0.8666666666666667
+  }
+ }
+}

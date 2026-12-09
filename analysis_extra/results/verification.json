@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "420-run abstention identity",
+      "passed": true
+    },
+    {
+      "name": "length model is full rank",
+      "passed": true
+    },
+    {
+      "name": "length-adjusted coefficient",
+      "passed": true
+    },
+    {
+      "name": "inject comparable payload",
+      "passed": true
+    },
+    {
+      "name": "v2 comparable payload",
+      "passed": true
+    },
+    {
+      "name": "eight inject file readers",
+      "passed": true
+    },
+    {
+      "name": "geometric cost ratio",
+      "passed": true
+    },
+    {
+      "name": "positive exploratory strict-support contrast",
+      "passed": true
+    },
+    {
+      "name": "probe counts",
+      "passed": true
+    },
+    {
+      "name": "task-cluster rather than independent-run inference",
+      "passed": true
+    },
+    {
+      "name": "num_turns ratio from raw metadata",
+      "passed": true
+    },
+    {
+      "name": "cost_cny ratio from raw metadata",
+      "passed": true
+    },
+    {
+      "name": "ho_bare_t30 delivery and structural validity",
+      "passed": true
+    },
+    {
+      "name": "ho_skill_v2_t30 delivery and structural validity",
+      "passed": true
+    },
+    {
+      "name": "original preregistration documents included",
+      "passed": true
+    },
+    {
+      "name": "background skill list included",
+      "passed": true
+    }
+  ],
+  "failures": 0
+}

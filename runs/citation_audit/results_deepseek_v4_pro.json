@@ -1,0 +1,236 @@
+[
+ {
+  "verdict": "partially_supports",
+  "attribution": "overstated",
+  "evidence_quote": "organized folders of instructions, scripts, and resources that agents can discover and load dynamically to perform better at specific tasks.",
+  "explanation": "The source supports the folder structure and dynamic loading, but it contains no mention of cost, 'cheap,' or a pricing advantage. That claim is outside the evidence.",
+  "fix": "Remove 'cheap': 'Agent Skills offer a remedy: a folder with a short description, a SKILL.md procedure and scripts, which the agent loads when a task matches.'",
+  "case": "C01",
+  "where": "sections/intro.tex:2",
+  "key": "zhang2025agentskills",
+  "claim": "Agent Skills offer a cheap remedy: a folder with a short description, a SKILL.md procedure and scripts, which the agent loads only when a task matches.",
+  "cost_cny": 0.02511,
+  "usage": {
+   "prompt_tokens": 519,
+   "prompt_cache_hit_tokens": 0,
+   "completion_tokens": 757
+  },
+  "evidence_chars": 796
+ },
+ {
+  "verdict": "partially_supports",
+  "attribution": "overstated",
+  "evidence_quote": "Despite rapid adoption, there is no standard way to measure whether they actually help.",
+  "explanation": "SkillsBench supports that there is no standard way to measure whether skills help, but not that skill help is 'rarely measured' or 'for whom,' nor that skills are easy to write/install. The Vercel blog shows measurement is possible and conducted.",
+  "fix": "Skills are easy to write and install, but standard ways to measure whether a particular skill helps, and for whom, are lacking.",
+  "case": "C02",
+  "where": "sections/intro.tex:2",
+  "key": "li2026skillsbench + gao2026agentsmd",
+  "claim": "Skills are easy to write and to install, yet whether a particular skill helps, and for whom, is rarely measured. (This is the sentence the two sources are cited for.)",
+  "cost_cny": 0.02696,
+  "usage": {
+   "prompt_tokens": 911,
+   "prompt_cache_hit_tokens": 0,
+   "completion_tokens": 695
+  },
+  "evidence_chars": 2409
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "Curated Skills raise the average pass rate from 33.9% to 50.5% (+16.6 percentage points; 25.5% normalized gain), with configuration-level gains ranging from +4.1 to +25.7 pp.",
+  "explanation": "The source explicitly states the 87 tasks paired with curated Skills and deterministic verifiers and the aggregate results across 18 model-harness configurations, matching the manuscript's reported numbers and design.",
+  "fix": "no change needed",
+  "case": "C03",
+  "where": "sections/related.tex:2",
+  "key": "li2026skillsbench",
+  "claim": "SkillsBench pairs 87 tasks with curated skills and deterministic verifiers and reports that curated skills raise the average pass rate from 33.9% to 50.5% across 18 model-harness configurations. We borrow its paired design but study a single student task with independently sourced data.",
+  "cost_cny": 0.01536,
+  "usage": {
+   "prompt_tokens": 598,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 452
+  },
+  "evidence_chars": 1094
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "apply our evaluation approach at scale to 500 real-world skills, generating 1,000 tasks derived from the skills' content",
+  "explanation": "The evidence confirms that Shaposhnikov et al. evaluated 500 real-world skills with tasks generated from those skills' content. The manuscript's contrasting clause about its own human-built dataset is not attributed to the source, so it does not affect support.",
+  "fix": "no change needed",
+  "case": "C04",
+  "where": "sections/related.tex:2",
+  "key": "shaposhnikov2026skillsatscale",
+  "claim": "Shaposhnikov et al. evaluate 500 real skills on tasks generated from the skills' own content; our tasks come from a human-built dataset that the skill authors never saw.",
+  "cost_cny": 0.01743,
+  "usage": {
+   "prompt_tokens": 615,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 523
+  },
+  "evidence_chars": 1395
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "Pass rate changes by only +0.3 percentage points on average... CTA identifies 522 SIP instances... showing that the skills substantially reshape agent behavior even when pass rate is nearly unchanged.",
+  "explanation": "The evidence directly states that Counterfactual Trace Auditing found pass rate barely moved while skills substantially reshaped agent behavior. The manuscript accurately reports this finding. The additional clause about source quality is the authors' own analogy, not attributed to the source.",
+  "fix": "no change needed",
+  "case": "C05",
+  "where": "sections/related.tex:2",
+  "key": "zhou2026cta",
+  "claim": "Counterfactual Trace Auditing shows that skills can reshape agent behaviour while the pass rate barely moves, which is close to what we observe for source quality.",
+  "cost_cny": 0.01625,
+  "usage": {
+   "prompt_tokens": 709,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 448
+  },
+  "evidence_chars": 1978
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "A regression is a task solved without skills but failed after skills are added.",
+  "explanation": "The source explicitly defines a regression as a task solved without skills but failed after skills are added, matching the manuscript's definition.",
+  "fix": "no change needed",
+  "case": "C06",
+  "where": "sections/related.tex:2",
+  "key": "tank2026regressiontax",
+  "claim": "The Regression Tax defines regressions (tasks solved without a skill but failed with it); we use this definition as a failure type.",
+  "cost_cny": 0.01045,
+  "usage": {
+   "prompt_tokens": 686,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 241
+  },
+  "evidence_chars": 1918
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "In 56% of eval cases, the skill was never invoked. ... A compressed 8KB docs index embedded directly in AGENTS.md achieved a 100% pass rate, while skills maxed out at 79%",
+  "explanation": "The source explicitly states the skill was never invoked in 56% of cases and that an AGENTS.md docs index achieved a 100% pass rate versus skills maxing at 79%, matching the manuscript claim.",
+  "fix": "no change needed",
+  "case": "C07",
+  "where": "sections/related.tex:4",
+  "key": "gao2026agentsmd",
+  "claim": "Vercel's evaluation found that a documentation skill was never invoked in 56% of cases and that an index placed in AGENTS.md beat the skill.",
+  "cost_cny": 0.01837,
+  "usage": {
+   "prompt_tokens": 678,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 537
+  },
+  "evidence_chars": 1313
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "We find skill routing collapse: agents increasingly load fewer or no skills, even though the relevant skills remain available.",
+  "explanation": "The abstract directly reports skill routing collapse as the number of irrelevant skills increases, with loaded-skill recall falling and zero-load rate rising. This supports the manuscript's claim that skill loading collapses as the library grows.",
+  "fix": "no change needed",
+  "case": "C08",
+  "where": "sections/related.tex:4",
+  "key": "liu2026implicitrouting",
+  "claim": "Liu et al. show that skill loading collapses as the library grows.",
+  "cost_cny": 0.01354,
+  "usage": {
+   "prompt_tokens": 597,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 385
+  },
+  "evidence_chars": 1372
+ },
+ {
+  "verdict": "supports",
+  "attribution": "correct",
+  "evidence_quote": "We compare four content-preserving loading methods: Full, Skill Block, Reference, and Hybrid... we measure token usage",
+  "explanation": "The source explicitly compares loading strategies and measures token usage, matching the manuscript's claim.",
+  "fix": "no change needed",
+  "case": "C09",
+  "where": "sections/related.tex:4",
+  "key": "nakasuji2026skillblocks",
+  "claim": "Skill Blocks compares loading strategies for token cost.",
+  "cost_cny": 0.00775,
+  "usage": {
+   "prompt_tokens": 575,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 178
+  },
+  "evidence_chars": 1106
+ },
+ {
+  "verdict": "partially_supports",
+  "attribution": "correct",
+  "evidence_quote": "DecontextEval, an automatic evaluation method that aligns elements of tables with the same underlying aspects despite differing surface forms",
+  "explanation": "The source supports the dataset release and evaluation against human reference tables, but it does not mention the manuscript's primary metric about verbatim quote backing for each cell.",
+  "fix": "Rephrase to cite ArxivDIGESTables only for dataset/evaluation; state the quote-backing metric as your own without implying source support.",
+  "case": "C10",
+  "where": "sections/related.tex:6",
+  "key": "newman2024arxivdigestables",
+  "claim": "ArxivDIGESTables releases literature-review tables extracted from arXiv papers and evaluates generated tables by how well their columns and values match the human table. We take our tasks from this dataset, but our primary metric asks a different question: whether each cell is backed by a verbatim quote from its own paper.",
+  "cost_cny": 0.05307,
+  "usage": {
+   "prompt_tokens": 662,
+   "prompt_cache_hit_tokens": 640,
+   "completion_tokens": 1951
+  },
+  "evidence_chars": 1492
+ },
+ {
+  "verdict": "cannot_judge",
+  "attribution": "insufficient_evidence",
+  "evidence_quote": "arxivDIGESTables, a new dataset of 2,228 literature review tables extracted from ArXiv papers",
+  "explanation": "The evidence confirms the existence of the ArxivDIGESTables dataset but does not mention a high-quality subset, ODC-BY licence, or any sampling details, so the specific claim cannot be verified.",
+  "fix": "Cite a source that documents the high-quality subset and ODC-BY licence, or remove those details if unsupported.",
+  "case": "C11",
+  "where": "sections/evaluation.tex:2",
+  "key": "newman2024arxivdigestables",
+  "claim": "We sampled 38 tables (seed 20261125) from the ArxivDIGESTables high-quality subset (ODC-BY licence).",
+  "cost_cny": 0.02252,
+  "usage": {
+   "prompt_tokens": 629,
+   "prompt_cache_hit_tokens": 256,
+   "completion_tokens": 707
+  },
+  "evidence_chars": 1492
+ },
+ {
+  "verdict": "partially_supports",
+  "attribution": "insufficient_evidence",
+  "evidence_quote": "Every skill needs a SKILL.md file with two parts: YAML frontmatter between --- markers that tells Claude when to use the skill, and markdown content with the instructions Claude follows when the skill runs.",
+  "explanation": "The sources confirm the Agent Skills format and SKILL.md structure with YAML metadata and Markdown instructions. However, they do not mention the specific skill's two Python scripts using only the standard library or the worked example on a paper appearing in no task.",
+  "fix": "The skill follows Agent Skills format with a SKILL.md containing YAML metadata and Markdown instructions; the two standard-library scripts and worked example are not described in the cited sources.",
+  "case": "C12",
+  "where": "sections/method.tex:9",
+  "key": "zhang2025agentskills + claudecode2026skills",
+  "claim": "The skill follows the Agent Skills format: a folder with SKILL.md (YAML name and description, then Markdown instructions), two Python scripts that use only the standard library, and one worked example on a paper that appears in no task.",
+  "cost_cny": 0.0478,
+  "usage": {
+   "prompt_tokens": 870,
+   "prompt_cache_hit_tokens": 768,
+   "completion_tokens": 1728
+  },
+  "evidence_chars": 2064
+ },
+ {
+  "verdict": "partially_supports",
+  "attribution": "overstated",
+  "evidence_quote": "A compressed 8KB docs index embedded directly in AGENTS.md achieved a 100% pass rate, while skills maxed out at 79%.",
+  "explanation": "The source supports that AGENTS.md (injected docs) performed at least as well as skills (actually better), but it contains no mention of cost, so the claim of being cheaper is unsupported.",
+  "fix": "The injected text performed as well or better (exploratory), as Vercel found; cost was not assessed.",
+  "case": "C13",
+  "where": "sections/results.tex:44",
+  "key": "gao2026agentsmd",
+  "claim": "The injected text did as well and was cheaper (exploratory), as Vercel also found.",
+  "cost_cny": 0.07679,
+  "usage": {
+   "prompt_tokens": 667,
+   "prompt_cache_hit_tokens": 640,
+   "completion_tokens": 2828
+  },
+  "evidence_chars": 1313
+ }
+]

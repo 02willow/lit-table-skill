@@ -1,0 +1,30 @@
+{
+ "task_id": "H21",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "Can you put together a literature table comparing arXiv:1605.06457, arXiv:1610.01983, arXiv:1709.07322? I want to understand how they differ w.r.t. \"Summary of some properties of the synthetic datasets mentioned in this work.\". Choose sensible columns.",
+ "papers": [
+  {
+   "arxiv_id": "1605.06457"
+  },
+  {
+   "arxiv_id": "1610.01983"
+  },
+  {
+   "arxiv_id": "1709.07322"
+  }
+ ],
+ "expected_aspects": [
+  "# images",
+  "Variations",
+  "Framework/Source"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "f22b93b3-6424-4bfc-968f-12f717fd221d",
+  "source_paper_arxiv": "2007.08781v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

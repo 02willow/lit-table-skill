@@ -1,0 +1,322 @@
+{
+ "task_id": "H12",
+ "tabid": "eb7fbc65-f28e-412d-a165-0890cb980a54",
+ "caption": "Details of self-supervised video-language models used in this study.",
+ "table": {
+  "Text Input": {
+   "209370497": [
+    "Raw"
+   ],
+   "238215257": [
+    "Raw"
+   ],
+   "211132410": [
+    "Raw"
+   ],
+   "226227533": [
+    "BERT {{cite:4c10a1a}}"
+   ],
+   "232478955": [
+    "Raw"
+   ]
+  },
+  "Text Encoder": {
+   "209370497": [
+    "Word2Vec {{cite:92da3c9}}"
+   ],
+   "238215257": [
+    "BERT {{cite:4c10a1a}}"
+   ],
+   "211132410": [
+    "BERT {{cite:4c10a1a}}"
+   ],
+   "226227533": [
+    "Transformer"
+   ],
+   "232478955": [
+    "BERT {{cite:4c10a1a}}"
+   ]
+  },
+  "Video Input": {
+   "209370497": [
+    "Raw"
+   ],
+   "238215257": [
+    "S3D {{cite:cf89847}}"
+   ],
+   "211132410": [
+    "S3D {{cite:cf89847}}"
+   ],
+   "226227533": [
+    "S3D {{cite:cf89847}}"
+   ],
+   "232478955": [
+    "Raw"
+   ]
+  },
+  "Video Encoder": {
+   "209370497": [
+    "S3Dg {{cite:f08a492}}"
+   ],
+   "238215257": [
+    "MLP+Transformer"
+   ],
+   "211132410": [
+    "Transformer"
+   ],
+   "226227533": [
+    "Transformer"
+   ],
+   "232478955": [
+    "ViT {{cite:107364c}}, {{cite:bf1c9d8}}"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1912.06430",
+   "title": "End-to-End Learning of Visual Representations from Uncurated Instructional Videos",
+   "authors": [
+    "Antoine Miech",
+    "Jean-Baptiste Alayrac",
+    "Lucas Smaira",
+    "Ivan Laptev",
+    "Josef Sivic",
+    "Andrew Zisserman"
+   ],
+   "published": "2019-12-13",
+   "s2_corpus_id": 209370497
+  },
+  {
+   "arxiv_id": "2109.14084",
+   "title": "VideoCLIP: Contrastive Pre-training for Zero-shot Video-Text Understanding",
+   "authors": [
+    "Hu Xu",
+    "Gargi Ghosh",
+    "Po-Yao Huang",
+    "Dmytro Okhonko",
+    "Armen Aghajanyan",
+    "Florian Metze",
+    "Luke Zettlemoyer",
+    "Christoph Feichtenhofer"
+   ],
+   "published": "2021-09-28",
+   "s2_corpus_id": 238215257
+  },
+  {
+   "arxiv_id": "2002.06353",
+   "title": "UniVL: A Unified Video and Language Pre-Training Model for Multimodal Understanding and Generation",
+   "authors": [
+    "Huaishao Luo",
+    "Lei Ji",
+    "Botian Shi",
+    "Haoyang Huang",
+    "Nan Duan",
+    "Tianrui Li",
+    "Jason Li",
+    "Taroon Bharti",
+    "Ming Zhou"
+   ],
+   "published": "2020-02-15",
+   "s2_corpus_id": 211132410
+  },
+  {
+   "arxiv_id": "2011.00597",
+   "title": "COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning",
+   "authors": [
+    "Simon Ging",
+    "Mohammadreza Zolfaghari",
+    "Hamed Pirsiavash",
+    "Thomas Brox"
+   ],
+   "published": "2020-11-01",
+   "s2_corpus_id": 226227533
+  },
+  {
+   "arxiv_id": "2104.00650",
+   "title": "Frozen in Time: A Joint Video and Image Encoder for End-to-End Retrieval",
+   "authors": [
+    "Max Bain",
+    "Arsha Nagrani",
+    "Gül Varol",
+    "Andrew Zisserman"
+   ],
+   "published": "2021-04-01",
+   "s2_corpus_id": 232478955
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Model Variants",
+   "sec_number": "4.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "We evaluate the most popular video-language approach MIL-NCE {{cite:cf89847}} which uses a CNN backbone and Word2Vec word embeddings with an MIL-NCE contrastive loss between text-video pairs. We further evaluate models and approaches that utilize visual features from {{cite:cf89847}} with further training and different self-supervised approaches. The more recent method VideoClip {{cite:12c3254}} is a transformer-based approach relying instead on BERT {{cite:4c10a1a}} for both text and video encodings with a similar but improved contrastive loss. COOT {{cite:81eaa52}} similarly uses transformer-based encoders taking BERT text features and S3D visual features as input and includes cross-attention between the text and video features. Rather than a contrastive loss with negative pairing, COOT focuses on alignment between text and video alone. UniVL {{cite:d55c402}}, is another transformer-based approach that uses a cross-encoding transformer in addition to separate encoders as their self-supervised objective. The final approach evaluated, FIT {{cite:38f47b4}}, combines image-based research with video. It uses only a small set of frames for a given clip which is encoded using a Visual Transformer (ViT) {{cite:107364c}}, {{cite:bf1c9d8}}. They also pre-train with a different dataset that comprises of both images from CC3M {{cite:813f551}} and video from their own proposed dataset, Web2Vid {{cite:38f47b4}}. FIT uses a contrastive loss for video-text pairs and for text-video pairs with temporal curriculum learning. More details on these approaches are shown in Table {{table:eb7fbc65-f28e-412d-a165-0890cb980a54}} .\n",
+   "cite_spans": [
+    {
+     "start": 61,
+     "end": 77,
+     "text": "{{cite:cf89847}}",
+     "ref_id": "cf89847"
+    },
+    {
+     "start": 268,
+     "end": 284,
+     "text": "{{cite:cf89847}}",
+     "ref_id": "cf89847"
+    },
+    {
+     "start": 382,
+     "end": 398,
+     "text": "{{cite:12c3254}}",
+     "ref_id": "12c3254"
+    },
+    {
+     "start": 455,
+     "end": 471,
+     "text": "{{cite:4c10a1a}}",
+     "ref_id": "4c10a1a"
+    },
+    {
+     "start": 557,
+     "end": 573,
+     "text": "{{cite:81eaa52}}",
+     "ref_id": "81eaa52"
+    },
+    {
+     "start": 857,
+     "end": 873,
+     "text": "{{cite:d55c402}}",
+     "ref_id": "d55c402"
+    },
+    {
+     "start": 1055,
+     "end": 1071,
+     "text": "{{cite:38f47b4}}",
+     "ref_id": "38f47b4"
+    },
+    {
+     "start": 1217,
+     "end": 1233,
+     "text": "{{cite:107364c}}",
+     "ref_id": "107364c"
+    },
+    {
+     "start": 1235,
+     "end": 1251,
+     "text": "{{cite:bf1c9d8}}",
+     "ref_id": "bf1c9d8"
+    },
+    {
+     "start": 1338,
+     "end": 1354,
+     "text": "{{cite:813f551}}",
+     "ref_id": "813f551"
+    },
+    {
+     "start": 1406,
+     "end": 1422,
+     "text": "{{cite:38f47b4}}",
+     "ref_id": "38f47b4"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1585,
+     "end": 1631,
+     "text": "{{table:eb7fbc65-f28e-412d-a165-0890cb980a54}}",
+     "ref_id": "eb7fbc65-f28e-412d-a165-0890cb980a54"
+    }
+   ]
+  },
+  {
+   "section": "Implementation Details",
+   "sec_number": "4.4",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "To ensure fairness to the original models, we use the official model implementations that were available with pre-trained weights with the same experimental setup as described in these works. These protocols vary between models and datasets. HowTo100M-MIL {{cite:cf89847}} take video as input and split the temporal boundary of the passed video into a clip of 4 with 32 frames for YouCook2 and 16 frames for MSRVTT. They take text as input and embed each word using Word2Vec. VideoClip {{cite:12c3254}} and COOT {{cite:81eaa52}} use pre-extracted features from the pre-trained S3D-G {{cite:f08a492}} model provided by {{cite:cf89847}} while UniVL {{cite:d55c402}} uses pre-extracted features from the same model but before the final layer resulting in a smaller embedding size. VideoClip and UniVL take text as raw input while COOT {{cite:81eaa52}} uses pre-extracted text features from BERT {{cite:4c10a1a}}. FIT {{cite:38f47b4}} splits a clip into 4 segments and randomly selects 1 frame from each. These details are summarized in Table {{table:eb7fbc65-f28e-412d-a165-0890cb980a54}} .\nWe also analyze some models on whether they are fine-tuned, pre-trained or trained from scratch based on the availability of code. In the original implementations, VideoClip, Howto100-MIL and UniVL are pre-trained on HowTo100M {{cite:6c3e9da}}, COOT was trained from scratch on MSRVTT, and FIT is pre-trained on CC3M {{cite:813f551}} and Web2Vid {{cite:38f47b4}}.\nEvaluating models using only pre-trained weights are considered zero-shot (ZS). FIT, VideoClip and UniVL were additionally fine-tuned (FT). Models that are trained on the evaluation datasets without pre-training are considered scratch.\n",
+   "cite_spans": [
+    {
+     "start": 256,
+     "end": 272,
+     "text": "{{cite:cf89847}}",
+     "ref_id": "cf89847"
+    },
+    {
+     "start": 486,
+     "end": 502,
+     "text": "{{cite:12c3254}}",
+     "ref_id": "12c3254"
+    },
+    {
+     "start": 512,
+     "end": 528,
+     "text": "{{cite:81eaa52}}",
+     "ref_id": "81eaa52"
+    },
+    {
+     "start": 583,
+     "end": 599,
+     "text": "{{cite:f08a492}}",
+     "ref_id": "f08a492"
+    },
+    {
+     "start": 618,
+     "end": 634,
+     "text": "{{cite:cf89847}}",
+     "ref_id": "cf89847"
+    },
+    {
+     "start": 647,
+     "end": 663,
+     "text": "{{cite:d55c402}}",
+     "ref_id": "d55c402"
+    },
+    {
+     "start": 832,
+     "end": 848,
+     "text": "{{cite:81eaa52}}",
+     "ref_id": "81eaa52"
+    },
+    {
+     "start": 892,
+     "end": 908,
+     "text": "{{cite:4c10a1a}}",
+     "ref_id": "4c10a1a"
+    },
+    {
+     "start": 914,
+     "end": 930,
+     "text": "{{cite:38f47b4}}",
+     "ref_id": "38f47b4"
+    },
+    {
+     "start": 1315,
+     "end": 1331,
+     "text": "{{cite:6c3e9da}}",
+     "ref_id": "6c3e9da"
+    },
+    {
+     "start": 1405,
+     "end": 1421,
+     "text": "{{cite:813f551}}",
+     "ref_id": "813f551"
+    },
+    {
+     "start": 1434,
+     "end": 1450,
+     "text": "{{cite:38f47b4}}",
+     "ref_id": "38f47b4"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1039,
+     "end": 1085,
+     "text": "{{table:eb7fbc65-f28e-412d-a165-0890cb980a54}}",
+     "ref_id": "eb7fbc65-f28e-412d-a165-0890cb980a54"
+    }
+   ]
+  }
+ ]
+}

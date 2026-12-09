@@ -1,0 +1,137 @@
+{
+ "task_id": "H25",
+ "tabid": "ad4fa22c-8d63-4247-9f26-e3b513d9dd1c",
+ "caption": "Summary of the approaches in computing privacy and security.",
+ "table": {
+  "Technique": {
+   "207847853": [
+    "Federated Learning"
+   ],
+   "3630366": [
+    "Federated Learning"
+   ],
+   "45218028": [
+    "Adversarial ML"
+   ],
+   "52155353": [
+    "Adversarial ML"
+   ]
+  },
+  "Main Idea": {
+   "207847853": [
+    "Integrate differential privacy into FL to improve the protection level"
+   ],
+   "3630366": [
+    "Following {{cite:d502b5b}}, randomized mechanisms are added together with DP to hide users' contributions during training"
+   ],
+   "45218028": [
+    "Distance between data points and distribution-estimation based outlier detection algorithms are used to defense against poisoning attack"
+   ],
+   "52155353": [
+    "Propose to use multiple models to form a model family so that it is more robust in white-box attack scenario"
+   ]
+  },
+  "Pros": {
+   "207847853": [
+    "Prevent privacy leakage"
+   ],
+   "3630366": [
+    "Personalized"
+   ],
+   "45218028": [
+    "Attacker-proof"
+   ],
+   "52155353": [
+    "Multi-model defense in low-cost"
+   ]
+  },
+  "Cons": {
+   "207847853": [
+    "Degraded performance"
+   ],
+   "3630366": [
+    "Lower accuracy"
+   ],
+   "45218028": [
+    "Attacker discovery overhead"
+   ],
+   "52155353": [
+    "Risky for spare networks"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1911.00222",
+   "title": "Federated Learning with Differential Privacy: Algorithms and Performance Analysis",
+   "authors": [
+    "Kang Wei",
+    "Jun Li",
+    "Ming Ding",
+    "Chuan Ma",
+    "Howard H. Yang",
+    "Farokhi Farhad",
+    "Shi Jin",
+    "Tony Q. S. Quek",
+    "H. Vincent Poor"
+   ],
+   "published": "2019-11-01",
+   "s2_corpus_id": 207847853
+  },
+  {
+   "arxiv_id": "1712.07557",
+   "title": "Differentially Private Federated Learning: A Client Level Perspective",
+   "authors": [
+    "Robin C. Geyer",
+    "Tassilo Klein",
+    "Moin Nabi"
+   ],
+   "published": "2017-12-20",
+   "s2_corpus_id": 3630366
+  },
+  {
+   "arxiv_id": "1802.03041",
+   "title": "Detection of Adversarial Training Examples in Poisoning Attacks through Anomaly Detection",
+   "authors": [
+    "Andrea Paudice",
+    "Luis Muñoz-González",
+    "Andras Gyorgy",
+    "Emil C. Lupu"
+   ],
+   "published": "2018-02-08",
+   "s2_corpus_id": 45218028
+  },
+  {
+   "arxiv_id": "1809.00065",
+   "title": "MULDEF: Multi-model-based Defense Against Adversarial Examples for Neural Networks",
+   "authors": [
+    "Siwakorn Srisakaokul",
+    "Yuhao Zhang",
+    "Zexuan Zhong",
+    "Wei Yang",
+    "Tao Xie",
+    "Bo Li"
+   ],
+   "published": "2018-08-31",
+   "s2_corpus_id": 52155353
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Privacy and Security",
+   "sec_number": "4",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "The privacy and security in AR/VR technology should be enhanced from two aspects, computational offloading (using trusted execution environment and FL) and ML (using adversarial ML). In the following, we discuss trusted execution environment (TEE), FL, and adversarial ML techniques. Table {{table:ad4fa22c-8d63-4247-9f26-e3b513d9dd1c}}  summarizes the approaches discussed in this section. During edge training and inference, the approaches can protect sensitive data and models of edge devices, while they will add extra overhead or degraded performance.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 290,
+     "end": 336,
+     "text": "{{table:ad4fa22c-8d63-4247-9f26-e3b513d9dd1c}}",
+     "ref_id": "ad4fa22c-8d63-4247-9f26-e3b513d9dd1c"
+    }
+   ]
+  }
+ ]
+}

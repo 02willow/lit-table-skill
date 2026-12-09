@@ -1,0 +1,33 @@
+{
+ "task_id": "H29",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 4 papers: arXiv:1705.00462, arXiv:1712.03987, arXiv:1905.08054, arXiv:1703.00737? The topic is roughly: \"Previous Deep Learning-Based WSI Works\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "1705.00462"
+  },
+  {
+   "arxiv_id": "1712.03987"
+  },
+  {
+   "arxiv_id": "1905.08054"
+  },
+  {
+   "arxiv_id": "1703.00737"
+  }
+ ],
+ "expected_aspects": [
+  "Model",
+  "Standards",
+  "Signal Generation"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "edfd99a8-8bb9-4a84-bdb3-dca00f41aaf2",
+  "source_paper_arxiv": "2302.03749v1",
+  "source_primary_category": "eess.SP"
+ },
+ "stratum_domain": "Networking/Signal"
+}

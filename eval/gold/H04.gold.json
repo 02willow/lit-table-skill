@@ -1,0 +1,270 @@
+{
+ "task_id": "H04",
+ "tabid": "51b6dc23-faae-4081-b75c-6ffb5497d896",
+ "caption": "Affordance Learning. Various works for serval tasks in the affordance community.",
+ "table": {
+  "Input": {
+   "3703397": [
+    "Image/Video"
+   ],
+   "247084314": [
+    "Image,Text"
+   ],
+   "230800148": [
+    "Point Cloud"
+   ],
+   "232417854": [
+    "Point Cloud"
+   ]
+  },
+  "Output": {
+   "3703397": [
+    "2D Mask"
+   ],
+   "247084314": [
+    "2D Mask"
+   ],
+   "230800148": [
+    "Heatmap & Action"
+   ],
+   "232417854": [
+    "3D Heatmap"
+   ]
+  },
+  "Task": {
+   "3703397": [
+    "Detection"
+   ],
+   "247084314": [
+    "Detection"
+   ],
+   "230800148": [
+    "Manipulation"
+   ],
+   "232417854": [
+    "Grounding"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1709.07326",
+   "title": "AffordanceNet: An End-to-End Deep Learning Approach for Object Affordance Detection",
+   "authors": [
+    "Thanh-Toan Do",
+    "Anh Nguyen",
+    "Ian Reid"
+   ],
+   "published": "2017-09-21",
+   "s2_corpus_id": 3703397
+  },
+  {
+   "arxiv_id": "2202.12076",
+   "title": "Phrase-Based Affordance Detection via Cyclic Bilateral Interaction",
+   "authors": [
+    "Liangsheng Lu",
+    "Wei Zhai",
+    "Hongchen Luo",
+    "Yu Kang",
+    "Yang Cao"
+   ],
+   "published": "2022-02-24",
+   "s2_corpus_id": 247084314
+  },
+  {
+   "arxiv_id": "2101.02692",
+   "title": "Where2Act: From Pixels to Actions for Articulated 3D Objects",
+   "authors": [
+    "Kaichun Mo",
+    "Leonidas Guibas",
+    "Mustafa Mukadam",
+    "Abhinav Gupta",
+    "Shubham Tulsiani"
+   ],
+   "published": "2021-01-07",
+   "s2_corpus_id": 230800148
+  },
+  {
+   "arxiv_id": "2103.16397",
+   "title": "3D AffordanceNet: A Benchmark for Visual Object Affordance Understanding",
+   "authors": [
+    "Shengheng Deng",
+    "Xun Xu",
+    "Chaozheng Wu",
+    "Ke Chen",
+    "Kui Jia"
+   ],
+   "published": "2021-03-30",
+   "s2_corpus_id": 232417854
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Affordance Learning",
+   "sec_number": "2.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "At present, the affordance area has made achievements in multiple tasks (Tab. {{table:51b6dc23-faae-4081-b75c-6ffb5497d896}} ). Some works are devoted to detecting the affordance region from 2D sources i.eimages and videos {{cite:134f51b}}, {{cite:051a509}}, {{cite:7946c8e}}, {{cite:632f5c6}}, {{cite:514aa9e}}, {{cite:8f3db08}}, and there are also some studies accomplish this task with the assistance of natural language {{cite:74c0ca2}}, {{cite:bdbf665}}, {{cite:140628e}}. They seek to detect or segment objects that afford the action in 2D data, but cannot perceive the specific parts corresponding to the affordance. Thus, another type of method brings a leap to locate the affordance region of objects from 2D sources {{cite:c223c9e}}, {{cite:c62a1ef}}, {{cite:893338d}}, {{cite:a5254c1}}. Since the affordance knowledge derived from 2D sources is hard to extrapolate specific interactive locations of objects in the 3D environment, some researchers explore grounding object affordance from 3D data {{cite:d3ba584}}, {{cite:365d037}}, {{cite:a6aa27f}}, {{cite:9a61e28}}. Such methods could map the connection between affordance and the 3D structure, but most of them detach the real interaction, and it may deter the generalization ability: for object structures that are not mapped to a specific affordance, it is usually hard to generalize through this type of method. T. Nagarajan et al{{cite:9a61e28}} give a fresh mind, taking the reinforcement learning to make agents actively interact with the 3D synthetic scenarios, while it requires repeated attempts by the agents in a given search space, and is time-consuming. In robotics, some researchers exploit affordances provided by objects for manipulation. A series of studies explore manipulation affordance for the articulated 3D objects {{cite:f581c67}}, {{cite:ce699cb}}, {{cite:63b2fd7}} and achieve considerable results. Serval methods utilize the 2.5D data e.gRGB-D image to understand the object affordance and serve the manipulation task {{cite:ec15b20}}, {{cite:e3ceca4}}, {{cite:e5a4ba8}}, {{cite:c319622}}, the image and depth information are corresponding in spatial and need to be collected in the same scene. Our task focus on grounding 3D object affordance from 2D interactions. In which the 2D interactions provide direct clues to excavate object affordance efficiently and make the affordance could generalize to some unseen structures. And the paired 2D-3D data is collected from different sources, freeing the constraints on spatial correspondence.\n",
+   "cite_spans": [
+    {
+     "start": 223,
+     "end": 239,
+     "text": "{{cite:134f51b}}",
+     "ref_id": "134f51b"
+    },
+    {
+     "start": 241,
+     "end": 257,
+     "text": "{{cite:051a509}}",
+     "ref_id": "051a509"
+    },
+    {
+     "start": 259,
+     "end": 275,
+     "text": "{{cite:7946c8e}}",
+     "ref_id": "7946c8e"
+    },
+    {
+     "start": 277,
+     "end": 293,
+     "text": "{{cite:632f5c6}}",
+     "ref_id": "632f5c6"
+    },
+    {
+     "start": 295,
+     "end": 311,
+     "text": "{{cite:514aa9e}}",
+     "ref_id": "514aa9e"
+    },
+    {
+     "start": 313,
+     "end": 329,
+     "text": "{{cite:8f3db08}}",
+     "ref_id": "8f3db08"
+    },
+    {
+     "start": 424,
+     "end": 440,
+     "text": "{{cite:74c0ca2}}",
+     "ref_id": "74c0ca2"
+    },
+    {
+     "start": 442,
+     "end": 458,
+     "text": "{{cite:bdbf665}}",
+     "ref_id": "bdbf665"
+    },
+    {
+     "start": 460,
+     "end": 476,
+     "text": "{{cite:140628e}}",
+     "ref_id": "140628e"
+    },
+    {
+     "start": 726,
+     "end": 742,
+     "text": "{{cite:c223c9e}}",
+     "ref_id": "c223c9e"
+    },
+    {
+     "start": 744,
+     "end": 760,
+     "text": "{{cite:c62a1ef}}",
+     "ref_id": "c62a1ef"
+    },
+    {
+     "start": 762,
+     "end": 778,
+     "text": "{{cite:893338d}}",
+     "ref_id": "893338d"
+    },
+    {
+     "start": 780,
+     "end": 796,
+     "text": "{{cite:a5254c1}}",
+     "ref_id": "a5254c1"
+    },
+    {
+     "start": 1007,
+     "end": 1023,
+     "text": "{{cite:d3ba584}}",
+     "ref_id": "d3ba584"
+    },
+    {
+     "start": 1025,
+     "end": 1041,
+     "text": "{{cite:365d037}}",
+     "ref_id": "365d037"
+    },
+    {
+     "start": 1043,
+     "end": 1059,
+     "text": "{{cite:a6aa27f}}",
+     "ref_id": "a6aa27f"
+    },
+    {
+     "start": 1061,
+     "end": 1077,
+     "text": "{{cite:9a61e28}}",
+     "ref_id": "9a61e28"
+    },
+    {
+     "start": 1397,
+     "end": 1413,
+     "text": "{{cite:9a61e28}}",
+     "ref_id": "9a61e28"
+    },
+    {
+     "start": 1802,
+     "end": 1818,
+     "text": "{{cite:f581c67}}",
+     "ref_id": "f581c67"
+    },
+    {
+     "start": 1820,
+     "end": 1836,
+     "text": "{{cite:ce699cb}}",
+     "ref_id": "ce699cb"
+    },
+    {
+     "start": 1838,
+     "end": 1854,
+     "text": "{{cite:63b2fd7}}",
+     "ref_id": "63b2fd7"
+    },
+    {
+     "start": 2009,
+     "end": 2025,
+     "text": "{{cite:ec15b20}}",
+     "ref_id": "ec15b20"
+    },
+    {
+     "start": 2027,
+     "end": 2043,
+     "text": "{{cite:e3ceca4}}",
+     "ref_id": "e3ceca4"
+    },
+    {
+     "start": 2045,
+     "end": 2061,
+     "text": "{{cite:e5a4ba8}}",
+     "ref_id": "e5a4ba8"
+    },
+    {
+     "start": 2063,
+     "end": 2079,
+     "text": "{{cite:c319622}}",
+     "ref_id": "c319622"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 78,
+     "end": 124,
+     "text": "{{table:51b6dc23-faae-4081-b75c-6ffb5497d896}}",
+     "ref_id": "51b6dc23-faae-4081-b75c-6ffb5497d896"
+    }
+   ]
+  }
+ ]
+}

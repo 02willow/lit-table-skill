@@ -1,0 +1,30 @@
+{
+ "task_id": "H27",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "Can you put together a literature table comparing arXiv:1803.03243, arXiv:1907.11484, arXiv:2003.10275? I want to understand how they differ w.r.t. \"Performance comparison (in %) of different methods from Cityscapes to KITTI for object detection. The 4th to the 8th columns indicate the Average Precision (AP)\". Choose sensible columns.",
+ "papers": [
+  {
+   "arxiv_id": "1803.03243"
+  },
+  {
+   "arxiv_id": "1907.11484"
+  },
+  {
+   "arxiv_id": "2003.10275"
+  }
+ ],
+ "expected_aspects": [
+  "BackBone",
+  "Venue",
+  "C"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "ec89894f-14cb-4b96-8040-09be1b8df687",
+  "source_paper_arxiv": "2009.00155v3",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

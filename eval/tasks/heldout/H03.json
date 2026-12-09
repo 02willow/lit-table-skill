@@ -1,0 +1,33 @@
+{
+ "task_id": "H03",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这4篇论文的对比表，用在我课程报告的 related work 里：arXiv:2207.12647, arXiv:2305.04224, arXiv:2003.06534, arXiv:2303.03052。主题大概是“Representative visual-linguistic causal reasoning algorithms in CausalVLR.”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "2207.12647"
+  },
+  {
+   "arxiv_id": "2305.04224"
+  },
+  {
+   "arxiv_id": "2003.06534"
+  },
+  {
+   "arxiv_id": "2303.03052"
+  }
+ ],
+ "expected_aspects": [
+  "Task",
+  "Highlight",
+  "Pytorch"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "9ab58e6c-b2fb-4387-91a4-fd00cd74463a",
+  "source_paper_arxiv": "2306.17462v1",
+  "source_primary_category": "cs.CV"
+ },
+ "stratum_domain": "CV"
+}

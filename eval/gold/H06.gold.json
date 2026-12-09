@@ -1,0 +1,169 @@
+{
+ "task_id": "H06",
+ "tabid": "bcdcf498-b715-4dfb-8a42-a7224c583ee9",
+ "caption": "Main components of the architecture of graph-based methods.",
+ "table": {
+  "Model": {
+   "8393918": [
+    "GGNN"
+   ],
+   "2021646": [
+    "GSNN"
+   ],
+   "49558620": [
+    "GRM"
+   ],
+   "247518771": [
+    "DRAG"
+   ]
+  },
+  "Architecture": {
+   "8393918": [
+    "GRU+GNN"
+   ],
+   "2021646": [
+    "GGNN"
+   ],
+   "49558620": [
+    "GGNN+GAT"
+   ],
+   "247518771": [
+    "GCN"
+   ]
+  },
+  "Task": {
+   "8393918": [
+    "representation learning"
+   ],
+   "2021646": [
+    "image classification"
+   ],
+   "49558620": [
+    "relationship recognition"
+   ],
+   "247518771": [
+    "image privacy classification"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1511.05493",
+   "title": "Gated Graph Sequence Neural Networks",
+   "authors": [
+    "Yujia Li",
+    "Daniel Tarlow",
+    "Marc Brockschmidt",
+    "Richard Zemel"
+   ],
+   "published": "2015-11-17",
+   "s2_corpus_id": 8393918
+  },
+  {
+   "arxiv_id": "1612.04844",
+   "title": "The More You Know: Using Knowledge Graphs for Image Classification",
+   "authors": [
+    "Kenneth Marino",
+    "Ruslan Salakhutdinov",
+    "Abhinav Gupta"
+   ],
+   "published": "2016-12-14",
+   "s2_corpus_id": 2021646
+  },
+  {
+   "arxiv_id": "1807.00504",
+   "title": "Deep Reasoning with Knowledge Graph for Social Relationship Understanding",
+   "authors": [
+    "Zhouxia Wang",
+    "Tianshui Chen",
+    "Jimmy Ren",
+    "Weihao Yu",
+    "Hui Cheng",
+    "Liang Lin"
+   ],
+   "published": "2018-07-02",
+   "s2_corpus_id": 49558620
+  },
+  {
+   "arxiv_id": "2203.09121",
+   "title": "DRAG: Dynamic Region-Aware GCN for Privacy-Leaking Image Detection",
+   "authors": [
+    "Guang Yang",
+    "Juan Cao",
+    "Qiang Sheng",
+    "Peng Qi",
+    "Xirong Li",
+    "Jintao Li"
+   ],
+   "published": "2022-03-17",
+   "s2_corpus_id": 247518771
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Graph-based models for image classification",
+   "sec_number": "2",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Prior knowledge structured as a knowledge graph can improve image classification performance {{cite:1d3f95f}}.\nThe Graph Search Neural Network (GSNN) {{cite:1d3f95f}} incorporates prior knowledge into Graph Neural Networks (GNN) {{cite:8784452}} to solve a multi-task vision classification problem (see Tab. {{table:bcdcf498-b715-4dfb-8a42-a7224c583ee9}} ). GSNN is based on the Gated Graph Neural Network (GGNN) {{cite:ef58cba}}, reducing computational requirements and observing the flow of information through the propagation model. GGNN uses the Gated Recurrent Unit (GRU) {{cite:00a9a1d}} to update the hidden state of each node with information from the neighbouring nodes.\nGGNN is a differential recurrent neural network that operates on graph data representations, iteratively propagating the relationships to learn node-level and graph-level representations.\nThe Graph Reasoning Model (GRM) {{cite:34d49ed}} uses objects and interactions between people to predict social relationships.\nThe graph model weighs the predicted relationships with a graph attention mechanism based on Graph Attention Networks (GAT) {{cite:31fc0ac}}.\nGRM uses prior knowledge on social relationships, co-occurrences and objects in the scene as a structured graph.\nInteractions between people of interest and contextual objects are modelled by GGNN {{cite:ef58cba}}, where nodes are initialised with the corresponding semantic regions.\nThe model learns about relevant objects that carry relevant task-information.\n",
+   "cite_spans": [
+    {
+     "start": 93,
+     "end": 109,
+     "text": "{{cite:1d3f95f}}",
+     "ref_id": "1d3f95f"
+    },
+    {
+     "start": 150,
+     "end": 166,
+     "text": "{{cite:1d3f95f}}",
+     "ref_id": "1d3f95f"
+    },
+    {
+     "start": 229,
+     "end": 245,
+     "text": "{{cite:8784452}}",
+     "ref_id": "8784452"
+    },
+    {
+     "start": 413,
+     "end": 429,
+     "text": "{{cite:ef58cba}}",
+     "ref_id": "ef58cba"
+    },
+    {
+     "start": 577,
+     "end": 593,
+     "text": "{{cite:00a9a1d}}",
+     "ref_id": "00a9a1d"
+    },
+    {
+     "start": 900,
+     "end": 916,
+     "text": "{{cite:34d49ed}}",
+     "ref_id": "34d49ed"
+    },
+    {
+     "start": 1119,
+     "end": 1135,
+     "text": "{{cite:31fc0ac}}",
+     "ref_id": "31fc0ac"
+    },
+    {
+     "start": 1334,
+     "end": 1350,
+     "text": "{{cite:ef58cba}}",
+     "ref_id": "ef58cba"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 308,
+     "end": 354,
+     "text": "{{table:bcdcf498-b715-4dfb-8a42-a7224c583ee9}}",
+     "ref_id": "bcdcf498-b715-4dfb-8a42-a7224c583ee9"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "variant": "length = per-run median words over ALL judged cells incl. abstained",
+ "n_runs": 171,
+ "cond_med_words": {
+  "B@60": {
+   "mean": 20.475609756097562,
+   "median": 20.0
+  },
+  "S2@60": {
+   "mean": 7.0,
+   "median": 7.0
+  }
+ },
+ "corr": {
+  "pearson_r": 0.42381308073083795,
+  "pearson_p": 7.649692127392725e-09,
+  "spearman_rho": 0.5724106922539215
+ },
+ "M0": {
+  "model": "M0 cond only",
+  "cond_coef": -0.5182241710057551,
+  "cluster_boot_ci95_cond": [
+   -0.6563756025331362,
+   -0.3680704184369586
+  ],
+  "boot_p_two_sided": 0.0
+ },
+ "M1": {
+  "model": "M1 cond + log(words)",
+  "cond_coef": -0.06824122229526404,
+  "cluster_boot_ci95_cond": [
+   -0.3629800269769333,
+   0.32766858995364956
+  ],
+  "boot_p_two_sided": 0.734
+ },
+ "M2": {
+  "model": "M2 cond + log(words) + task FE",
+  "cond_coef": -0.3389997851532604,
+  "cluster_boot_ci95_cond": [
+   -0.669378889170676,
+   -0.0446196222604327
+  ],
+  "boot_p_two_sided": 0.0252
+ }
+}

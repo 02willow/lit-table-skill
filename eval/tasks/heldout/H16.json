@@ -1,0 +1,30 @@
+{
+ "task_id": "H16",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "I need a comparison table of these 3 papers for my report: arXiv:2209.08773, arXiv:2301.10226, arXiv:2009.03015. Please use these columns: Effectiveness; Efficiency; Robustness. Topic: \"Comparison of post-hoc LLM-generated text watermarking schemes.\".",
+ "papers": [
+  {
+   "arxiv_id": "2209.08773"
+  },
+  {
+   "arxiv_id": "2301.10226"
+  },
+  {
+   "arxiv_id": "2009.03015"
+  }
+ ],
+ "expected_aspects": [
+  "Effectiveness",
+  "Efficiency",
+  "Robustness"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "d6ba882a-cd14-4888-a4c3-3a38a52608cc",
+  "source_paper_arxiv": "2310.12362v1",
+  "source_primary_category": "cs.CR"
+ },
+ "stratum_domain": "Networking/Signal"
+}

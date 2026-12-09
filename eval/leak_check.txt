@@ -1,0 +1,10 @@
+leak_check run 2026-11-25T17:09:23 needles 342
+file skill/lit-table/SKILL.md 2f621db3594199d6
+file skill/lit-table/examples/example_table.json 062ec0332a42c9a6
+file skill/lit-table/scripts/arxiv_meta.py 0bc79ac8c57bf684
+file skill/lit-table/scripts/verify_table.py 30ab25cb98826a2e
+file skill/v2/lit-table/SKILL.md 17bda06ad4679bd9
+file skill/v2/lit-table/examples/example_table.json 5af996d3c36c40ed
+file skill/v2/lit-table/scripts/arxiv_meta.py 0bc79ac8c57bf684
+file skill/v2/lit-table/scripts/verify_table.py a6c47683b28496ec
+files 8 hits 0 RESULT PASS

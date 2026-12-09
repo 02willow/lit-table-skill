@@ -1,0 +1,119 @@
+{
+ "task_id": "H03",
+ "tabid": "9ab58e6c-b2fb-4387-91a4-fd00cd74463a",
+ "caption": "Representative visual-linguistic causal reasoning algorithms in CausalVLR.",
+ "table": {
+  "Task": {
+   "251067133": [
+    "VQA"
+   ],
+   "258556913": [
+    "VQA"
+   ],
+   "247011537": [
+    "Medical Diagnosis"
+   ],
+   "257364775": [
+    "Model Generalization and Robustness"
+   ]
+  },
+  "Highlight": {
+   "251067133": [
+    "Causal front-door and back-door interventions"
+   ],
+   "258556913": [
+    "Visual causal scene discovery"
+   ],
+   "247011537": [
+    "Causality-aware medical diagnosis"
+   ],
+   "257364775": [
+    "Counterfactual Fine-tuning"
+   ]
+  },
+  "Pytorch": {
+   "251067133": [
+    "Yes"
+   ],
+   "258556913": [
+    "Yes"
+   ],
+   "247011537": [
+    "Yes"
+   ],
+   "257364775": [
+    "Yes"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2207.12647",
+   "title": "Cross-Modal Causal Relational Reasoning for Event-Level Visual Question Answering",
+   "authors": [
+    "Yang Liu",
+    "Guanbin Li",
+    "Liang Lin"
+   ],
+   "published": "2022-07-26",
+   "s2_corpus_id": 251067133
+  },
+  {
+   "arxiv_id": "2305.04224",
+   "title": "Visual Causal Scene Refinement for Video Question Answering",
+   "authors": [
+    "Yushen Wei",
+    "Yang Liu",
+    "Hong Yan",
+    "Guanbin Li",
+    "Liang Lin"
+   ],
+   "published": "2023-05-07",
+   "s2_corpus_id": 258556913
+  },
+  {
+   "arxiv_id": "2003.06534",
+   "title": "Towards Causality-Aware Inferring: A Sequential Discriminative Approach for Medical Diagnosis",
+   "authors": [
+    "Junfan Lin",
+    "Keze Wang",
+    "Ziliang Chen",
+    "Xiaodan Liang",
+    "Liang Lin"
+   ],
+   "published": "2020-03-14",
+   "s2_corpus_id": 247011537
+  },
+  {
+   "arxiv_id": "2303.03052",
+   "title": "Masked Images Are Counterfactual Samples for Robust Fine-tuning",
+   "authors": [
+    "Yao Xiao",
+    "Ziyi Tang",
+    "Pengxu Wei",
+    "Cong Liu",
+    "Liang Lin"
+   ],
+   "published": "2023-03-06",
+   "s2_corpus_id": 257364775
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Introduction",
+   "sec_number": "1",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "CausalVLR offers several key features: (1) Modular design: We decompose the visual-linguistic reasoning framework into different components, allowing for the easy construction of customized visual-linguistic reasoning frameworks by combining various modules. (2) Support for multiple frameworks out of the box: The toolbox provides support for popular and contemporary visual-linguistic reasoning frameworks. (3) High efficiency: All basic modules and operations are executed on GPUs to ensure optimal performance. (4) State of the art: The toolbox is derived from the codebase developed by the experienced HCP-Lab team, specializing in causal inference and visual-linguistic reasoning, and continuous improvements are made. In addition to introducing the codebase and benchmark results, we also share our experiences and best practices for visual-linguistic causal reasoning. Ablation experiments involving hyperparameters, architectures, and training strategies are conducted and discussed. Our aim is to contribute to future research and facilitate comparisons between different methods. The remaining sections are organized as follows: First, we present the various supported methods and highlight important features of CausalVLR. Next, we present the benchmark results. Finally, we showcase representative studies on selected baselines. Table {{table:9ab58e6c-b2fb-4387-91a4-fd00cd74463a}}  provides a summary of representative algorithms from the HCP-Lab team.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 1348,
+     "end": 1394,
+     "text": "{{table:9ab58e6c-b2fb-4387-91a4-fd00cd74463a}}",
+     "ref_id": "9ab58e6c-b2fb-4387-91a4-fd00cd74463a"
+    }
+   ]
+  }
+ ]
+}

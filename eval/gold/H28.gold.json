@@ -1,0 +1,115 @@
+{
+ "task_id": "H28",
+ "tabid": "20fe72cd-1081-421d-98ff-fc44e6ea1391",
+ "caption": "Summary of Exponential Linear Unit based activation functions.",
+ "table": {
+  "Parametric": {
+   "5273326": [
+    "Yes"
+   ],
+   "26824078": [
+    "Yes"
+   ],
+   "15085450": [
+    "Yes"
+   ]
+  },
+  "Monotonic": {
+   "5273326": [
+    "Yes"
+   ],
+   "26824078": [
+    "Yes"
+   ],
+   "15085450": [
+    "Yes"
+   ]
+  },
+  "Smooth": {
+   "5273326": [
+    "Yes"
+   ],
+   "26824078": [
+    "No"
+   ],
+   "15085450": [
+    "No"
+   ]
+  },
+  "Bounded": {
+   "5273326": [
+    "For negative inputs"
+   ],
+   "26824078": [
+    "For negative inputs"
+   ],
+   "15085450": [
+    "For negative inputs"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1511.07289",
+   "title": "Fast and Accurate Deep Network Learning by Exponential Linear Units (ELUs)",
+   "authors": [
+    "Djork-Arné Clevert",
+    "Thomas Unterthiner",
+    "Sepp Hochreiter"
+   ],
+   "published": "2015-11-23",
+   "s2_corpus_id": 5273326
+  },
+  {
+   "arxiv_id": "1704.07483",
+   "title": "Continuously Differentiable Exponential Linear Units",
+   "authors": [
+    "Jonathan T. Barron"
+   ],
+   "published": "2017-04-24",
+   "s2_corpus_id": 26824078
+  },
+  {
+   "arxiv_id": "1605.09332",
+   "title": "Parametric Exponential Linear Unit for Deep Convolutional Neural Networks",
+   "authors": [
+    "Ludovic Trottier",
+    "Philippe Giguère",
+    "Brahim Chaib-draa"
+   ],
+   "published": "2016-05-30",
+   "s2_corpus_id": 15085450
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Exponential Activation Functions",
+   "sec_number": "5",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "The exponential AFs tackle the gradient diminishing problem of ReLU.\nTable {{table:20fe72cd-1081-421d-98ff-fc44e6ea1391}}  lists the properties of the exponential AFs.\nThe Exponential Linear Unit (ELU) {{cite:1caba81}} is given as,\n{{formula:16b8b74f-c53f-4208-a459-93a09427d183}} \n",
+   "cite_spans": [
+    {
+     "start": 202,
+     "end": 218,
+     "text": "{{cite:1caba81}}",
+     "ref_id": "1caba81"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 75,
+     "end": 121,
+     "text": "{{table:20fe72cd-1081-421d-98ff-fc44e6ea1391}}",
+     "ref_id": "20fe72cd-1081-421d-98ff-fc44e6ea1391"
+    },
+    {
+     "start": 232,
+     "end": 280,
+     "text": "{{formula:16b8b74f-c53f-4208-a459-93a09427d183}}",
+     "ref_id": "16b8b74f-c53f-4208-a459-93a09427d183"
+    }
+   ]
+  }
+ ]
+}

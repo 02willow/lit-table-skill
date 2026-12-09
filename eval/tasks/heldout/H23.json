@@ -1,0 +1,37 @@
+{
+ "task_id": "H23",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "I'm writing the related-work section of my course project report. Can you make a comparison table of these 5 papers: arXiv:cs/0411003, arXiv:1009.4610, arXiv:1009.3130, arXiv:1308.6437, arXiv:1506.01966? The topic is roughly: \"LDPC Codes for Physical Layer Security\". Pick the comparison columns you think matter most (3-6 columns).",
+ "papers": [
+  {
+   "arxiv_id": "cs/0411003"
+  },
+  {
+   "arxiv_id": "1009.4610"
+  },
+  {
+   "arxiv_id": "1009.3130"
+  },
+  {
+   "arxiv_id": "1308.6437"
+  },
+  {
+   "arxiv_id": "1506.01966"
+  }
+ ],
+ "expected_aspects": [
+  "Main Channel",
+  "Eve Channel",
+  "Criterion",
+  "Constituent Codes"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "a979c12e-9f64-48b2-b393-8a5b452af64b",
+  "source_paper_arxiv": "1801.05227v1",
+  "source_primary_category": "cs.IT"
+ },
+ "stratum_domain": "Networking/Signal"
+}

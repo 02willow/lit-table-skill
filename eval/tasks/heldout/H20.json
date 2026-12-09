@@ -1,0 +1,37 @@
+{
+ "task_id": "H20",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1903.01864, arXiv:2009.00784, arXiv:2108.04602, arXiv:2202.12100, arXiv:2104.02253 with the columns Task; Fusion; Year; Modality. Context: \"The collected MSF systems. Performance of each system is evaluated by task-specific metrics (detailed in Sec. ).\".",
+ "papers": [
+  {
+   "arxiv_id": "1903.01864"
+  },
+  {
+   "arxiv_id": "2009.00784"
+  },
+  {
+   "arxiv_id": "2108.04602"
+  },
+  {
+   "arxiv_id": "2202.12100"
+  },
+  {
+   "arxiv_id": "2104.02253"
+  }
+ ],
+ "expected_aspects": [
+  "Task",
+  "Fusion",
+  "Year",
+  "Modality"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "f3280b24-6009-450a-8c7c-f80147982fe5",
+  "source_paper_arxiv": "2306.03454v2",
+  "source_primary_category": "cs.SE"
+ },
+ "stratum_domain": "ML/Other"
+}

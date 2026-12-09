@@ -1,0 +1,197 @@
+{
+ "task_id": "H19",
+ "tabid": "e6fd8dbe-f2fa-493c-8ffb-cee7322295fc",
+ "caption": "Overview of Pedestrian Detection Models.",
+ "table": {
+  "Classifier": {
+   "10328909": [
+    "ResNet-50 FPN"
+   ],
+   "7428689": [
+    "ResNet-101"
+   ],
+   "146808333": [
+    "MobileNetV3 Large"
+   ],
+   "118714035": [
+    "Hourglass-104"
+   ]
+  },
+  "Training Data": {
+   "10328909": [
+    "COCO"
+   ],
+   "7428689": [
+    "COCO"
+   ],
+   "146808333": [
+    "COCO"
+   ],
+   "118714035": [
+    "COCO"
+   ]
+  },
+  "Weights Source": {
+   "10328909": [
+    "Voxel51{{cite:12a751d}}"
+   ],
+   "7428689": [
+    "Voxel51{{cite:12a751d}}"
+   ],
+   "146808333": [
+    "Torchvision{{cite:5dcb4d9}}"
+   ],
+   "118714035": [
+    "Voxel51{{cite:12a751d}}"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1506.01497",
+   "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+   "authors": [
+    "Shaoqing Ren",
+    "Kaiming He",
+    "Ross Girshick",
+    "Jian Sun"
+   ],
+   "published": "2015-06-04",
+   "s2_corpus_id": 10328909
+  },
+  {
+   "arxiv_id": "1605.06409",
+   "title": "R-FCN: Object Detection via Region-based Fully Convolutional Networks",
+   "authors": [
+    "Jifeng Dai",
+    "Yi Li",
+    "Kaiming He",
+    "Jian Sun"
+   ],
+   "published": "2016-05-20",
+   "s2_corpus_id": 7428689
+  },
+  {
+   "arxiv_id": "1905.02244",
+   "title": "Searching for MobileNetV3",
+   "authors": [
+    "Andrew Howard",
+    "Mark Sandler",
+    "Grace Chu",
+    "Liang-Chieh Chen",
+    "Bo Chen",
+    "Mingxing Tan",
+    "Weijun Wang",
+    "Yukun Zhu",
+    "Ruoming Pang",
+    "Vijay Vasudevan",
+    "Quoc V. Le",
+    "Hartwig Adam"
+   ],
+   "published": "2019-05-06",
+   "s2_corpus_id": 146808333
+  },
+  {
+   "arxiv_id": "1904.07850",
+   "title": "Objects as Points",
+   "authors": [
+    "Xingyi Zhou",
+    "Dequan Wang",
+    "Philipp Krähenbühl"
+   ],
+   "published": "2019-04-16",
+   "s2_corpus_id": 118714035
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Pedestrian Detection Models",
+   "sec_number": "1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Performance characterization was carried out on seven popular pedestrian detection models. All models use publicly available pretrained weights from two popular model zoos {{cite:5dcb4d9}}{{cite:12a751d}} and are trained using the COCO “train 2017” dataset {{cite:1b25b32}}. An overview of the pedestrian detection models can be seen in Table {{table:e6fd8dbe-f2fa-493c-8ffb-cee7322295fc}} .\nThe pedestrian detection models chosen for characterization can be divided into 3 categories: Two-Stage Frameworks, One-Stage Frameworks and Keypoint Estimation.\nTwo-stage frameworks such as FasterRCNN{{cite:f4f3291}}, MaskRCNN{{cite:92ae06d}} and R-FCN{{cite:00d66d2}} apply two separate networks to perform classification. One network is used to propose regions of interest and a dedicated second network performs object detection {{cite:ee5e1a9}}.\nOne-stage frameworks such as RetinaNet{{cite:d461b45}}, SSD{{cite:853008e}} and SSDLite{{cite:0f3642c}}{{cite:b7c0ec1}} attempt to reduce computation and increase speed by performing object detection using a single feed forward convolutional network that does not interact with a region proposal module. RetinaNet also implements a novel method of “focal loss” which is used to reduce the imbalance between foreground and background classes during training with a view to increasing detection precision.\nCenterNet{{cite:a2a7f81}} takes an alternative approach based on keypoint estimation. Objects are represented as a single point at their bounding box center identified by a heat map generated using a fully convolutional network. Other object features such as object size, orientation and pose are then regressed directly from the image features at the center location.\n",
+   "cite_spans": [
+    {
+     "start": 172,
+     "end": 188,
+     "text": "{{cite:5dcb4d9}}",
+     "ref_id": "5dcb4d9"
+    },
+    {
+     "start": 188,
+     "end": 204,
+     "text": "{{cite:12a751d}}",
+     "ref_id": "12a751d"
+    },
+    {
+     "start": 257,
+     "end": 273,
+     "text": "{{cite:1b25b32}}",
+     "ref_id": "1b25b32"
+    },
+    {
+     "start": 593,
+     "end": 609,
+     "text": "{{cite:f4f3291}}",
+     "ref_id": "f4f3291"
+    },
+    {
+     "start": 619,
+     "end": 635,
+     "text": "{{cite:92ae06d}}",
+     "ref_id": "92ae06d"
+    },
+    {
+     "start": 645,
+     "end": 661,
+     "text": "{{cite:00d66d2}}",
+     "ref_id": "00d66d2"
+    },
+    {
+     "start": 825,
+     "end": 841,
+     "text": "{{cite:ee5e1a9}}",
+     "ref_id": "ee5e1a9"
+    },
+    {
+     "start": 881,
+     "end": 897,
+     "text": "{{cite:d461b45}}",
+     "ref_id": "d461b45"
+    },
+    {
+     "start": 902,
+     "end": 918,
+     "text": "{{cite:853008e}}",
+     "ref_id": "853008e"
+    },
+    {
+     "start": 930,
+     "end": 946,
+     "text": "{{cite:0f3642c}}",
+     "ref_id": "0f3642c"
+    },
+    {
+     "start": 946,
+     "end": 962,
+     "text": "{{cite:b7c0ec1}}",
+     "ref_id": "b7c0ec1"
+    },
+    {
+     "start": 1356,
+     "end": 1372,
+     "text": "{{cite:a2a7f81}}",
+     "ref_id": "a2a7f81"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 343,
+     "end": 389,
+     "text": "{{table:e6fd8dbe-f2fa-493c-8ffb-cee7322295fc}}",
+     "ref_id": "e6fd8dbe-f2fa-493c-8ffb-cee7322295fc"
+    }
+   ]
+  }
+ ]
+}

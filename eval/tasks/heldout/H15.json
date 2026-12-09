@@ -1,0 +1,33 @@
+{
+ "task_id": "H15",
+ "split": "heldout",
+ "aspect_mode": "open",
+ "request": "帮我做一张这4篇论文的对比表，用在我课程报告的 related work 里：arXiv:1901.09247, arXiv:2002.02400, arXiv:1808.07713, arXiv:1902.08034。主题大概是“Summary of previous work on AML attacks in wireless communications.”。比较维度你来定，3–6 列就行。",
+ "papers": [
+  {
+   "arxiv_id": "1901.09247"
+  },
+  {
+   "arxiv_id": "2002.02400"
+  },
+  {
+   "arxiv_id": "1808.07713"
+  },
+  {
+   "arxiv_id": "1902.08034"
+  }
+ ],
+ "expected_aspects": [
+  "Categorization",
+  "Attack Type",
+  "Description"
+ ],
+ "n_papers": 4,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "9f504e5a-ef7c-4031-b458-3218ef6cc41b",
+  "source_paper_arxiv": "2012.14392v2",
+  "source_primary_category": "eess.SP"
+ },
+ "stratum_domain": "Networking/Signal"
+}

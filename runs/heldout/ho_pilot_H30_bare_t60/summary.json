@@ -1,0 +1,57 @@
+{
+ "rows": [
+  {
+   "run": "ho_pilot_H30_bare_t60__bare__H30__r1",
+   "cond": "bare",
+   "task": "H30",
+   "valid": 1,
+   "delivered": 1,
+   "cap_no_table": 0,
+   "UCR": 0.0,
+   "UCR_v1": 0.0,
+   "abst": 0.0,
+   "CAR": null,
+   "MER": 0.0,
+   "NFR": 0.026,
+   "quotes_ok": "30/32",
+   "parse": "json",
+   "status": "ok",
+   "turns": 39,
+   "in_hit": 1274496,
+   "in_miss": 42758,
+   "out": 15943,
+   "cny": 0.13202,
+   "sec": 80.0,
+   "skill": false,
+   "max_turns": 60,
+   "skill_load_tok": 0,
+   "skill_script_tok": 0
+  }
+ ],
+ "summary": {
+  "bare": {
+   "n": 1,
+   "UCR_mean": 0.0,
+   "MER_mean": 0.0,
+   "delivery_rate": 1,
+   "cap_no_table_rate": 0,
+   "n_delivered": 1,
+   "UCR_delivered_mean": 0.0,
+   "MER_delivered_mean": 0.0,
+   "UCR_v1_mean": 0.0,
+   "abstention_rate_mean": 0.0,
+   "CAR_mean_open": null,
+   "n_CAR": 0,
+   "skill_load_tokens_mean": 0,
+   "skill_script_tokens_mean": 0,
+   "valid_rate": 1,
+   "cny_mean": 0.13202,
+   "cny_total": 0.13202,
+   "turns_mean": 39,
+   "sec_mean": 80.0,
+   "skill_trigger_rate": 0,
+   "out_tokens_mean": 15943,
+   "in_tokens_mean": 1317254
+  }
+ }
+}

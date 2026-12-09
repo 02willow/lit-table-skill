@@ -1,0 +1,114 @@
+{
+ "task_id": "H22",
+ "tabid": "f830ac3d-7ffc-4991-93fa-1ff0008d09ea",
+ "caption": "Summary of datasets used by context-based approaches in both image-based and video-based tasks.",
+ "table": {
+  "Data Types": {
+   "459456": [
+    "Image"
+   ],
+   "688013": [
+    "Video"
+   ],
+   "7197134": [
+    "Video"
+   ]
+  },
+  "# Classes": {
+   "459456": [
+    "40"
+   ],
+   "688013": [
+    "80"
+   ],
+   "7197134": [
+    "101"
+   ]
+  },
+  "Label Types": {
+   "459456": [
+    "Attribute class label"
+   ],
+   "688013": [
+    "Action label"
+   ],
+   "7197134": [
+    "Human action label"
+   ]
+  },
+  "Context Types/Levels": {
+   "459456": [
+    "Spatial"
+   ],
+   "688013": [
+    "Spatial, Temporal"
+   ],
+   "7197134": [
+    "Spatial, Temporal"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1411.7766",
+   "title": "Deep Learning Face Attributes in the Wild",
+   "authors": [
+    "Ziwei Liu",
+    "Ping Luo",
+    "Xiaogang Wang",
+    "Xiaoou Tang"
+   ],
+   "published": "2014-11-28",
+   "s2_corpus_id": 459456
+  },
+  {
+   "arxiv_id": "1705.08421",
+   "title": "AVA: A Video Dataset of Spatio-temporally Localized Atomic Visual Actions",
+   "authors": [
+    "Chunhui Gu",
+    "Chen Sun",
+    "David A. Ross",
+    "Carl Vondrick",
+    "Caroline Pantofaru",
+    "Yeqing Li",
+    "Sudheendra Vijayanarasimhan",
+    "George Toderici",
+    "Susanna Ricco",
+    "Rahul Sukthankar",
+    "Cordelia Schmid",
+    "Jitendra Malik"
+   ],
+   "published": "2017-05-23",
+   "s2_corpus_id": 688013
+  },
+  {
+   "arxiv_id": "1212.0402",
+   "title": "UCF101: A Dataset of 101 Human Actions Classes From Videos in The Wild",
+   "authors": [
+    "Khurram Soomro",
+    "Amir Roshan Zamir",
+    "Mubarak Shah"
+   ],
+   "published": "2012-12-03",
+   "s2_corpus_id": 7197134
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Datasets Used in Context Based Approaches",
+   "sec_number": "6",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "This section is the summary of the datasets that has been used in context-based approaches. We separate the datatsets into two categories: image datasets and video datasets. Image datasets have been used in various tasks such as object detection, image recognition, text detection, visual relationship detection, scene graph generation, semantic segmentation and face detection, etc. Video datasets are mainly used for video action recognition, video event recognition, person search, pedestrian detection and object detection, etc. blackHere we list the two types of datasets in Table {{table:f830ac3d-7ffc-4991-93fa-1ff0008d09ea}} , with information of sizes, numbers of classes, label types, and context types/levels used.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 586,
+     "end": 632,
+     "text": "{{table:f830ac3d-7ffc-4991-93fa-1ff0008d09ea}}",
+     "ref_id": "f830ac3d-7ffc-4991-93fa-1ff0008d09ea"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "task_id": "H24",
+ "tabid": "2403b13c-f58a-46c2-b2e9-ea4552028b06",
+ "caption": "List of the papers specified in other wireless network scenarios.",
+ "table": {
+  "Scenario": {
+   "233210614": [
+    "D2D Network"
+   ],
+   "174801112": [
+    "D2D Network"
+   ],
+   "232417583": [
+    "IoT Network"
+   ],
+   "232233393": [
+    "Vehicular Network"
+   ]
+  },
+  "Problem": {
+   "233210614": [
+    "Power Control and Beamforming"
+   ],
+   "174801112": [
+    "Wireless Link Scheduling"
+   ],
+   "232417583": [
+    "Intrusion Detection"
+   ],
+   "232233393": [
+    "Communication Latency Modeling"
+   ]
+  },
+  "Solution": {
+   "233210614": [
+    "HIGNN"
+   ],
+   "174801112": [
+    "Graph Embedding based Method"
+   ],
+   "232417583": [
+    "E-GraphSAGE"
+   ],
+   "232233393": [
+    "SMART Framework"
+   ]
+  },
+  "GNN": {
+   "233210614": [
+    "GN {{cite:2c4cec2}}"
+   ],
+   "174801112": [
+    "structure2vec {{cite:30ec050}}"
+   ],
+   "232417583": [
+    "GraphSAGE {{cite:edc1f84}}"
+   ],
+   "232233393": [
+    "GCN {{cite:f194a79}}"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2104.05463",
+   "title": "Scalable Power Control/Beamforming in Heterogeneous Wireless Networks with Graph Neural Networks",
+   "authors": [
+    "Xiaochen Zhang",
+    "Haitao Zhao",
+    "Jun Xiong",
+    "Li Zhou",
+    "Jibo Wei"
+   ],
+   "published": "2021-04-12",
+   "s2_corpus_id": 233210614
+  },
+  {
+   "arxiv_id": "1906.02871",
+   "title": "Graph Embedding based Wireless Link Scheduling with Few Training Samples",
+   "authors": [
+    "Mengyuan Lee",
+    "Guanding Yu",
+    "Geoffrey Ye Li"
+   ],
+   "published": "2019-06-07",
+   "s2_corpus_id": 174801112
+  },
+  {
+   "arxiv_id": "2103.16329",
+   "title": "E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT",
+   "authors": [
+    "Wai Weng Lo",
+    "Siamak Layeghy",
+    "Mohanad Sarhan",
+    "Marcus Gallagher",
+    "Marius Portmann"
+   ],
+   "published": "2021-03-30",
+   "s2_corpus_id": 232417583
+  },
+  {
+   "arxiv_id": "2103.07636",
+   "title": "Spatio-temporal Modeling for Large-scale Vehicular Networks Using Graph Convolutional Networks",
+   "authors": [
+    "Juntong Liu",
+    "Yong Xiao",
+    "Yingyu Li",
+    "Guangming Shiyz",
+    "Walid Saad",
+    "H. Vincent Poor"
+   ],
+   "published": "2021-03-13",
+   "s2_corpus_id": 232233393
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Other Wireless Networks",
+   "sec_number": "3",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "To sum up, the papers in other wireless network scenarios are listed in Table {{table:2403b13c-f58a-46c2-b2e9-ea4552028b06}} .\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 78,
+     "end": 124,
+     "text": "{{table:2403b13c-f58a-46c2-b2e9-ea4552028b06}}",
+     "ref_id": "2403b13c-f58a-46c2-b2e9-ea4552028b06"
+    }
+   ]
+  }
+ ]
+}

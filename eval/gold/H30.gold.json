@@ -1,0 +1,186 @@
+{
+ "task_id": "H30",
+ "tabid": "63e97e1a-18ce-44ab-a1d8-caeb242f3206",
+ "caption": "Dataset statistics.",
+ "table": {
+  "Task": {
+   "222134198": [
+    "Distinguish 1-WL failed graphs"
+   ],
+   "235368360": [
+    "Distinguish 3-WL failed graphs"
+   ],
+   "211069434": [
+    "Regress num. of substructures"
+   ],
+   "215745143": [
+    "Regress global graph properties"
+   ],
+   "211677851": [
+    "Regress molecular property"
+   ]
+  },
+  "# Cls./Tasks": {
+   "222134198": [
+    "2"
+   ],
+   "235368360": [
+    "15"
+   ],
+   "211069434": [
+    "4"
+   ],
+   "215745143": [
+    "3"
+   ],
+   "211677851": [
+    "1"
+   ]
+  },
+  "# Graphs": {
+   "222134198": [
+    "1200"
+   ],
+   "235368360": [
+    "15"
+   ],
+   "211069434": [
+    "1500 / 1000 / 2500"
+   ],
+   "215745143": [
+    "5120 / 640 / 1280"
+   ],
+   "211677851": [
+    "10000 / 1000 / 1000"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2010.01179",
+   "title": "The Surprising Power of Graph Neural Networks with Random Node Initialization",
+   "authors": [
+    "Ralph Abboud",
+    "İsmail İlkan Ceylan",
+    "Martin Grohe",
+    "Thomas Lukasiewicz"
+   ],
+   "published": "2020-10-02",
+   "s2_corpus_id": 222134198
+  },
+  {
+   "arxiv_id": "2106.04319",
+   "title": "Breaking the Limits of Message Passing Graph Neural Networks",
+   "authors": [
+    "Muhammet Balcilar",
+    "Pierre Héroux",
+    "Benoit Gaüzère",
+    "Pascal Vasseur",
+    "Sébastien Adam",
+    "Paul Honeine"
+   ],
+   "published": "2021-06-08",
+   "s2_corpus_id": 235368360
+  },
+  {
+   "arxiv_id": "2002.04025",
+   "title": "Can Graph Neural Networks Count Substructures?",
+   "authors": [
+    "Zhengdao Chen",
+    "Lei Chen",
+    "Soledad Villar",
+    "Joan Bruna"
+   ],
+   "published": "2020-02-10",
+   "s2_corpus_id": 211069434
+  },
+  {
+   "arxiv_id": "2004.05718",
+   "title": "Principal Neighbourhood Aggregation for Graph Nets",
+   "authors": [
+    "Gabriele Corso",
+    "Luca Cavalleri",
+    "Dominique Beaini",
+    "Pietro Liò",
+    "Petar Veličković"
+   ],
+   "published": "2020-04-12",
+   "s2_corpus_id": 215745143
+  },
+  {
+   "arxiv_id": "2003.00982",
+   "title": "Benchmarking Graph Neural Networks",
+   "authors": [
+    "Vijay Prakash Dwivedi",
+    "Chaitanya K. Joshi",
+    "Anh Tuan Luu",
+    "Thomas Laurent",
+    "Yoshua Bengio",
+    "Xavier Bresson"
+   ],
+   "published": "2020-03-02",
+   "s2_corpus_id": 211677851
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "Setup",
+   "sec_number": "6.1",
+   "sec_type": "subsection",
+   "content_type": "paragraph",
+   "text": "Datasets.  To inspect the expressive power, we use four different types of simulation datasets: 1) EXP {{cite:db5c3af}} contains 600 pairs of {{formula:0b597739-7e2a-4439-81e4-1dc34f3ff50f}} -WL failed graphs which we split into two where graphs in each pair is assigned to two different classes; 2) SR25 {{cite:9d0ed1c}} has 15 strongly regular graphs (3-WL failed) with 25 nodes each, which we transform to a 15-way classification task; 3) Substructure counting (i.e. triangle, tailed triangle, star and 4-cycle) tasks on random graph dataset {{cite:379c8d6}}; 4) Graph property regression (i.e. connectedness, diameter, radius) tasks on random graph dataset {{cite:11240bb}}.\nWe also evaluate performance on two real world graph learning tasks: 5) ZINC-12K {{cite:8de0542}}, and\n6) QM9 {{cite:f55080d}} for molecular property regression.\nSee Table {{table:63e97e1a-18ce-44ab-a1d8-caeb242f3206}}  in Appendix REF  for detailed dataset statistics.\n",
+   "cite_spans": [
+    {
+     "start": 103,
+     "end": 119,
+     "text": "{{cite:db5c3af}}",
+     "ref_id": "db5c3af"
+    },
+    {
+     "start": 305,
+     "end": 321,
+     "text": "{{cite:9d0ed1c}}",
+     "ref_id": "9d0ed1c"
+    },
+    {
+     "start": 545,
+     "end": 561,
+     "text": "{{cite:379c8d6}}",
+     "ref_id": "379c8d6"
+    },
+    {
+     "start": 661,
+     "end": 677,
+     "text": "{{cite:11240bb}}",
+     "ref_id": "11240bb"
+    },
+    {
+     "start": 760,
+     "end": 776,
+     "text": "{{cite:8de0542}}",
+     "ref_id": "8de0542"
+    },
+    {
+     "start": 789,
+     "end": 805,
+     "text": "{{cite:f55080d}}",
+     "ref_id": "f55080d"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 142,
+     "end": 190,
+     "text": "{{formula:0b597739-7e2a-4439-81e4-1dc34f3ff50f}}",
+     "ref_id": "0b597739-7e2a-4439-81e4-1dc34f3ff50f"
+    },
+    {
+     "start": 851,
+     "end": 897,
+     "text": "{{table:63e97e1a-18ce-44ab-a1d8-caeb242f3206}}",
+     "ref_id": "63e97e1a-18ce-44ab-a1d8-caeb242f3206"
+    }
+   ]
+  }
+ ]
+}

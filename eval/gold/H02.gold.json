@@ -1,0 +1,115 @@
+{
+ "task_id": "H02",
+ "tabid": "36b3f36c-69db-4d3c-849f-2efc8d06af0b",
+ "caption": "CNN local feature detection methods",
+ "table": {
+  "Supervision": {
+   "9174728": [
+    "rank constraint"
+   ],
+   "502239": [
+    "rotation loss"
+   ],
+   "602850": [
+    "SIFT, rotation loss"
+   ]
+  },
+  "Detection": {
+   "9174728": [
+    "Yes"
+   ],
+   "502239": [
+    "No"
+   ],
+   "602850": [
+    "Yes"
+   ]
+  },
+  "Orientation Invariant": {
+   "9174728": [
+    "Depends on defined transformations"
+   ],
+   "502239": [
+    "Yes"
+   ],
+   "602850": [
+    "Yes"
+   ]
+  },
+  "Description": {
+   "9174728": [
+    "No"
+   ],
+   "502239": [
+    "No"
+   ],
+   "602850": [
+    "Yes"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "1611.07571",
+   "title": "Quad-networks: unsupervised learning to rank for interest point detection",
+   "authors": [
+    "Nikolay Savinov",
+    "Akihito Seki",
+    "Lubor Ladicky",
+    "Torsten Sattler",
+    "Marc Pollefeys"
+   ],
+   "published": "2016-11-22",
+   "s2_corpus_id": 9174728
+  },
+  {
+   "arxiv_id": "1511.04273",
+   "title": "Learning to Assign Orientations to Feature Points",
+   "authors": [
+    "Kwang Moo Yi",
+    "Yannick Verdie",
+    "Pascal Fua",
+    "Vincent Lepetit"
+   ],
+   "published": "2015-11-13",
+   "s2_corpus_id": 502239
+  },
+  {
+   "arxiv_id": "1603.09114",
+   "title": "LIFT: Learned Invariant Feature Transform",
+   "authors": [
+    "Kwang Moo Yi",
+    "Eduard Trulls",
+    "Vincent Lepetit",
+    "Pascal Fua"
+   ],
+   "published": "2016-03-30",
+   "s2_corpus_id": 602850
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "cnn based detectors",
+   "sec_number": "3",
+   "sec_type": "section",
+   "content_type": "paragraph",
+   "text": "In the past few years, several CNN approaches that try to detect keypoints have been proposed. The first, main characteristic these methods can be divided by is whether the training objective depends on predefined keypoints (e.g. SIFT keypoints) or they learn in an \"unsupervised\" manner. In the first category the methods extract keypoints using an existing method, such as SIFT and train the network to predict where these points appear. This method has the benefit of using very clear supervised signals which result in an efficient training procedure. On the other hand, they are limited on the capabilities of the method they try to approximate. In the second category are methods that define a loss function that is minimized when the network is able to identify points that show certain characteristics. None of the methods presented is truly unsupervised, since a set of transformations is defined and a very specific dataset tailored to the objective function created in order to train the networks. Moreover, there are several features that a method may or may not have, such as orientation assignment and whether it provides a description method. All the methods are briefly discussed below and summarized in Table {{table:36b3f36c-69db-4d3c-849f-2efc8d06af0b}} . Many researchers have used the activations of pre-trained VGG network on the ImageNet 2012 dataset, as descriptors for keypoints {{cite:dc0d641}}. Thus, we also try to combine them with some of the detectors.\n",
+   "cite_spans": [
+    {
+     "start": 1404,
+     "end": 1420,
+     "text": "{{cite:dc0d641}}",
+     "ref_id": "dc0d641"
+    }
+   ],
+   "ref_spans": [
+    {
+     "start": 1226,
+     "end": 1272,
+     "text": "{{table:36b3f36c-69db-4d3c-849f-2efc8d06af0b}}",
+     "ref_id": "36b3f36c-69db-4d3c-849f-2efc8d06af0b"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "task_id": "H10",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:2202.01279, arXiv:2104.08773, arXiv:2204.07705, arXiv:2212.09689, arXiv:2304.07987 with the columns #Tasks; #Inst; Prompt Types; Data Source. Context: \"Details of public instruction datasets, ordered by their release time. `#Inst' means `#Instructions', `ZS' and `FS' mean zero-shot and few-shot respectively and\".",
+ "papers": [
+  {
+   "arxiv_id": "2202.01279"
+  },
+  {
+   "arxiv_id": "2104.08773"
+  },
+  {
+   "arxiv_id": "2204.07705"
+  },
+  {
+   "arxiv_id": "2212.09689"
+  },
+  {
+   "arxiv_id": "2304.07987"
+  }
+ ],
+ "expected_aspects": [
+  "#Tasks",
+  "#Inst",
+  "Prompt Types",
+  "Data Source"
+ ],
+ "n_papers": 5,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "57143371-260b-40f7-9667-0e086dec6f74",
+  "source_paper_arxiv": "2308.12014v2",
+  "source_primary_category": "cs.AI"
+ },
+ "stratum_domain": "ML/Other"
+}

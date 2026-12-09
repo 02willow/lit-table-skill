@@ -1,0 +1,329 @@
+{
+ "stage": "result_to_claim",
+ "round": "rsi/v1 round 1",
+ "date": "2026-11-26",
+ "judge": {
+  "model": "deepseek-v4-pro",
+  "family": "DeepSeek (non-Claude)",
+  "session": "single independent API call, temperature 0, no prior context",
+  "inputs": "verbatim contents of idea/CLAIMS.md, idea/VALIDATION_PLAN.md, eval/RUBRIC.md, runs/HELDOUT_RESULTS.md, skill/CHANGELOG_v1_to_v2.md, analysis/stats.json (script output, per-task ratio dicts removed for length); no analyst summary or interpretation",
+  "role_prompt": "You are an independent reviewer judging whether pre-registered research claims are supported by experimental results. You did not design or run the study. Be strict; do not inflate. Use the pre-registered thresholds in CLAIMS.md and the methods in VALIDATION_PLAN.md (revision v1.1 overrides where they conflict). stats_for_judge.json was computed by a script from the raw run files; field names explain themselves. Where a claim's criteria are only partly met, say so.",
+  "goal_prompt": "For each of C1, C2, C3 (3a, 3b, 3c separately), C4, C6, E1, E2, E3 output a JSON object in a JSON list with keys: claim, verdict (supported | not_supported | partial | inconclusive | not_tested), criteria_check (list of {criterion, value, met}), what_results_support, what_results_dont_support, missing_evidence, confidence (high|medium|low). Then add one object {claim: 'integrity', concerns: [...]} listing any integrity or validity concerns you see (e.g. judge model same family as agent, uncalibrated LLM judge, ceiling, confounds). Output JSON only.",
+  "usage": {
+   "prompt_tokens": 40583,
+   "completion_tokens": 9936,
+   "total_tokens": 50519,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 6941
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 40583
+  }
+ },
+ "verdicts": [
+  {
+   "claim": "C1",
+   "verdict": "not_supported",
+   "criteria_check": [
+    {
+     "criterion": "abs_drop_UCR_ge_0.15",
+     "value": "mean diff S2@60 - B@60 = -0.1042",
+     "met": false
+    },
+    {
+     "criterion": "rel_drop_UCR_ge_40pct",
+     "value": "89.2% relative reduction",
+     "met": true
+    },
+    {
+     "criterion": "wilcoxon_p_lt_0.05",
+     "value": "p = 0.000212",
+     "met": true
+    },
+    {
+     "criterion": "bootstrap_95_CI_upper_lt_0",
+     "value": "CI = [-0.1760, -0.0454]",
+     "met": true
+    },
+    {
+     "criterion": "dSCR_lenient_S2_minus_B_ge_0.10",
+     "value": "+0.1524 (lenient SCR)",
+     "met": true
+    },
+    {
+     "criterion": "dJ2_ge_minus_0.3",
+     "value": "-0.4500, CI [-0.6556, -0.1833]",
+     "met": false
+    }
+   ],
+   "what_results_support": [
+    "UCR decreased substantially in relative terms (89.2%)",
+    "UCR paired bootstrap CI is entirely below 0",
+    "Wilcoxon p < 0.05",
+    "SCR increased by +0.152, clearing the anti-cheat threshold"
+   ],
+   "what_results_dont_support": [
+    "Absolute UCR drop is only -0.104, below the required -0.15",
+    "J2 usefulness decreased by -0.45, below the allowed -0.3 non-inferiority bound"
+   ],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "C2",
+   "verdict": "not_supported",
+   "criteria_check": [
+    {
+     "criterion": "dUCR_v2_minus_v1_lt_0_onesided_wilcoxon_p_lt_0.05",
+     "value": "mean diff = -0.0222, p_raw = 0.2326",
+     "met": false
+    },
+    {
+     "criterion": "targeted_failure_type_T1_weak_support_drop_ge_50pct",
+     "value": "-30.3% relative change",
+     "met": false
+    },
+    {
+     "criterion": "targeted_failure_type_T2_wrong_abstention_drop_ge_50pct",
+     "value": "-12.1% relative change",
+     "met": false
+    },
+    {
+     "criterion": "targeted_failure_type_T3_unrelated_year_quote_drop_ge_50pct",
+     "value": "+77.8% relative change, worse in v2",
+     "met": false
+    },
+    {
+     "criterion": "targeted_failure_type_T4_turn_cap_no_table_drop_ge_50pct",
+     "value": "-100% relative change",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "UCR direction is negative (v2 lower than v1)",
+    "T4 turn-cap/no-table rate was eliminated in v2 held-out",
+    "Exploratory strict SCR favors v2 over v1"
+   ],
+   "what_results_dont_support": [
+    "UCR v2 vs v1 reduction is not significant",
+    "Three of four pre-registered targeted failure types did not meet the 50% drop, and T3 was worse"
+   ],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "C3a",
+   "verdict": "supported",
+   "criteria_check": [
+    {
+     "criterion": "Claude_Code_v2_trigger_rate_ge_0.80",
+     "value": "S2@60 = 90/90 = 1.00; S2@30 = 30/30 = 1.00; S2@15 = 30/30 = 1.00",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "All v2 Claude Code runs in all tested max_turn conditions triggered the skill"
+   ],
+   "what_results_dont_support": [],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "C3b",
+   "verdict": "inconclusive",
+   "criteria_check": [
+    {
+     "criterion": "untriggered_v2_runs_available_for_UCR_comparison",
+     "value": "0 untriggered v2 runs",
+     "met": false
+    }
+   ],
+   "what_results_support": [
+    "The pre-registered fallback to report counts was followed: untriggered count is 0"
+   ],
+   "what_results_dont_support": [
+    "No comparison between triggered and untriggered v2 runs is possible"
+   ],
+   "missing_evidence": [
+    "At least one untriggered v2 run would be needed to test the descriptive prediction"
+   ],
+   "confidence": "high"
+  },
+  {
+   "claim": "C3c",
+   "verdict": "supported",
+   "criteria_check": [
+    {
+     "criterion": "TOST_equivalence_bound_0.05_alpha_0.05",
+     "value": "p_tost = 0.000815, equivalent = true",
+     "met": true
+    },
+    {
+     "criterion": "boot_90ci_within_plus_minus_0.05",
+     "value": "[-0.0293, 0.0100]",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "INJ@60 vs S2@60 UCR difference is -0.0071",
+    "TOST equivalence holds and 90% bootstrap CI lies within +/-0.05"
+   ],
+   "what_results_dont_support": [
+    "Exploratory strict SCR and efficiency differences exist, but they are outside the C3c UCR equivalence criterion"
+   ],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "C4",
+   "verdict": "not_tested",
+   "criteria_check": [
+    {
+     "criterion": "Codex_CLI_CX-B_and_CX-S2_runs_available",
+     "value": "not run; MC5 offline",
+     "met": false
+    }
+   ],
+   "what_results_support": [],
+   "what_results_dont_support": [],
+   "missing_evidence": [
+    "Codex CLI + DeepSeek bare and skill v2 held-out runs are absent"
+   ],
+   "confidence": "high"
+  },
+  {
+   "claim": "C6",
+   "verdict": "supported",
+   "criteria_check": [
+    {
+     "criterion": "dStrictSCR_S2_minus_B_ge_0.10",
+     "value": "+0.1998",
+     "met": true
+    },
+    {
+     "criterion": "bootstrap_95_CI_excludes_0",
+     "value": "[0.1391, 0.2679]",
+     "met": true
+    },
+    {
+     "criterion": "wilcoxon_p_lt_0.05",
+     "value": "p = 2.05e-07",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "All-runs strict SCR difference is +0.1998",
+    "Delivered-only strict SCR difference is +0.1664",
+    "Effect is statistically significant and far above the +0.10 threshold"
+   ],
+   "what_results_dont_support": [],
+   "missing_evidence": [
+    "Human J1 calibration / kappa is not reported in the supplied stats; C6 relies on an uncalibrated LLM judge"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "claim": "E1",
+   "verdict": "supported",
+   "criteria_check": [
+    {
+     "criterion": "turns_geo_mean_ratio_le_0.80",
+     "value": "0.670 (CI [0.579, 0.776])",
+     "met": true
+    },
+    {
+     "criterion": "cost_geo_mean_ratio_le_0.80",
+     "value": "0.583 (CI [0.514, 0.661])",
+     "met": true
+    },
+    {
+     "criterion": "input_token_geo_mean_ratio_le_0.60",
+     "value": "0.414 (CI [0.329, 0.521])",
+     "met": true
+    },
+    {
+     "criterion": "holm_corrected_wilcoxon_p_lt_0.05_all_efficiency_metrics",
+     "value": "turns p=1.40e-05, cost p=5.59e-08, input tokens p=3.28e-07",
+     "met": true
+    },
+    {
+     "criterion": "delivery_S2_ge_B_minus_0.05",
+     "value": "S2 delivery = 0.9889, B = 0.9222, one-sided 95% lower = 0.0222",
+     "met": true
+    },
+    {
+     "criterion": "delivered_only_UCR_onesided_95_upper_lt_0.03",
+     "value": "upper bound = -0.0214",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "S2@60 used fewer turns, lower cost, and fewer input tokens than B@60 with all pre-reg thresholds met",
+    "Delivery was non-inferior",
+    "Delivered-only UCR was non-inferior"
+   ],
+   "what_results_dont_support": [],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "E2",
+   "verdict": "supported",
+   "criteria_check": [
+    {
+     "criterion": "T30_delivery_diff_S2_minus_B_ge_0.20",
+     "value": "0.30 (B@30 = 0.70, S2@30 = 1.00)",
+     "met": true
+    },
+    {
+     "criterion": "exact_McNemar_p_lt_0.05",
+     "value": "p = 0.00390625",
+     "met": true
+    }
+   ],
+   "what_results_support": [
+    "At T=30, S2 delivered 30/30 vs B 21/30",
+    "McNemar test is significant",
+    "Minimum T for >=90% delivery is S2=30 vs B=60",
+    "T=15 and T=60 descriptive curve points are reported"
+   ],
+   "what_results_dont_support": [],
+   "missing_evidence": [],
+   "confidence": "high"
+  },
+  {
+   "claim": "E3",
+   "verdict": "not_tested",
+   "criteria_check": [
+    {
+     "criterion": "hard_set_7to9_papers_adopted_and_run",
+     "value": "not run; H2 hard set was not adopted",
+     "met": false
+    }
+   ],
+   "what_results_support": [],
+   "what_results_dont_support": [],
+   "missing_evidence": [
+    "7-9 paper held-out hard-set comparison between B@60 and S2@60 is absent"
+   ],
+   "confidence": "high"
+  },
+  {
+   "claim": "integrity",
+   "concerns": [
+    "LLM judge (deepseek-flash) is the same model family as the agent whose outputs it judges, and no human J1 kappa or human subset replication is reported in the supplied stats. This affects SCR/J2/J3 and especially C6, C1's SCR/J2 components, and C2-related strict SCR evidence.",
+    "Minimum Convincing Evidence in CLAIMS §4 requires SCR vs human J1 kappa >= 0.6 or human subset replication of Delta SCR > 0; no such calibration data is present.",
+    "Ceiling is present for C1: B@60 deterministic UCR is already low, so the absolute 0.15 drop was not reached. This was pre-registered as likely, but it limits interpretation of C1.",
+    "Prompt-cache state differs by batch order, and cost/token efficiency ratios may be confounded by execution order. The B@15 vs B@30 cost anomaly is noted but not fully explained.",
+    "B@60 valid rate is only 0.80, with many invalid wide tables; scoring of invalid tables may depend on recovered/truncated columns and could affect UCR/valid comparisons.",
+    "C4 is not tested because Codex was offline.",
+    "C3b is untestable because v2 trigger rate was 100%, giving zero untriggered runs.",
+    "Some exploratory analyses (trace heuristics, C6 value-length standardization) are not pre-registered and rely on unvalidated heuristics."
+   ]
+  }
+ ],
+ "raw_reply_file": "analysis/data/result_to_claim_raw.json"
+}

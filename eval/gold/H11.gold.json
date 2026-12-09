@@ -1,0 +1,135 @@
+{
+ "task_id": "H11",
+ "tabid": "5ea2939a-1884-466e-8fc0-94054de5f61e",
+ "caption": "An overview of variants of PINNs. Variants of PINNs include loss reweighting, novel optimization targets, novel architectures and other techniques such as meta-learning.",
+ "table": {
+  "Neural Solver": {
+   "235727568": [
+    "Neural Solver"
+   ],
+   "126213877": [
+    "Neural Solver"
+   ],
+   "208527690": [
+    "Neural Solver"
+   ],
+   "229331851": [
+    "Neural Solver"
+   ],
+   "239050073": [
+    "Neural Solver"
+   ]
+  },
+  "Method": {
+   "235727568": [
+    "Loss Reweighting"
+   ],
+   "126213877": [
+    "Novel Optimization Targets"
+   ],
+   "208527690": [
+    "Novel Optimization Targets"
+   ],
+   "229331851": [
+    "Novel Architectures"
+   ],
+   "239050073": [
+    "Other Learning Paradigms"
+   ]
+  },
+  "Description": {
+   "235727568": [
+    "Variance Reweighting"
+   ],
+   "126213877": [
+    "Numerical Differentiation"
+   ],
+   "208527690": [
+    "Variantional Formulation"
+   ],
+   "229331851": [
+    "Feature Preprocessing"
+   ],
+   "239050073": [
+    "Transfer Learning"
+   ]
+  }
+ },
+ "row_papers": [
+  {
+   "arxiv_id": "2107.00940",
+   "title": "Inverse-Dirichlet Weighting Enables Reliable Training of Physics Informed Neural Networks",
+   "authors": [
+    "Suryanarayana Maddu",
+    "Dominik Sturm",
+    "Christian L. Müller",
+    "Ivo F. Sbalzarini"
+   ],
+   "published": "2021-07-02",
+   "s2_corpus_id": 235727568
+  },
+  {
+   "arxiv_id": "1708.07469",
+   "title": "DGM: A deep learning algorithm for solving partial differential equations",
+   "authors": [
+    "Justin Sirignano",
+    "Konstantinos Spiliopoulos"
+   ],
+   "published": "2017-08-24",
+   "s2_corpus_id": 126213877
+  },
+  {
+   "arxiv_id": "1912.00873",
+   "title": "Variational Physics-Informed Neural Networks For Solving Partial Differential Equations",
+   "authors": [
+    "E. Kharazmi",
+    "Z. Zhang",
+    "G. E. Karniadakis"
+   ],
+   "published": "2019-11-27",
+   "s2_corpus_id": 208527690
+  },
+  {
+   "arxiv_id": "2012.10047",
+   "title": "On the eigenvector bias of Fourier feature networks: From regression to solving multi-scale PDEs with physics-informed neural networks",
+   "authors": [
+    "Sifan Wang",
+    "Hanwen Wang",
+    "Paris Perdikaris"
+   ],
+   "published": "2020-12-18",
+   "s2_corpus_id": 229331851
+  },
+  {
+   "arxiv_id": "2110.11286",
+   "title": "One-Shot Transfer Learning of Physics-Informed Neural Networks",
+   "authors": [
+    "Shaan Desai",
+    "Marios Mattheakis",
+    "Hayden Joy",
+    "Pavlos Protopapas",
+    "Stephen Roberts"
+   ],
+   "published": "2021-10-21",
+   "s2_corpus_id": 239050073
+  }
+ ],
+ "in_text_ref": [
+  {
+   "section": "PINN Variants",
+   "sec_number": "3",
+   "sec_type": "subsubsection",
+   "content_type": "paragraph",
+   "text": "In summary, we use Table ({{table:5ea2939a-1884-466e-8fc0-94054de5f61e}} ) to give the big picture of these variants of PINNs.\n",
+   "cite_spans": [],
+   "ref_spans": [
+    {
+     "start": 26,
+     "end": 72,
+     "text": "{{table:5ea2939a-1884-466e-8fc0-94054de5f61e}}",
+     "ref_id": "5ea2939a-1884-466e-8fc0-94054de5f61e"
+    }
+   ]
+  }
+ ]
+}

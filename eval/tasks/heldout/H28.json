@@ -1,0 +1,31 @@
+{
+ "task_id": "H28",
+ "split": "heldout",
+ "aspect_mode": "specified",
+ "request": "Make a related-work comparison table for arXiv:1511.07289, arXiv:1704.07483, arXiv:1605.09332 with the columns Parametric; Monotonic; Smooth; Bounded. Context: \"Summary of Exponential Linear Unit based activation functions.\".",
+ "papers": [
+  {
+   "arxiv_id": "1511.07289"
+  },
+  {
+   "arxiv_id": "1704.07483"
+  },
+  {
+   "arxiv_id": "1605.09332"
+  }
+ ],
+ "expected_aspects": [
+  "Parametric",
+  "Monotonic",
+  "Smooth",
+  "Bounded"
+ ],
+ "n_papers": 3,
+ "source": {
+  "dataset": "blnewman/arxivDIGESTables",
+  "tabid": "20fe72cd-1081-421d-98ff-fc44e6ea1391",
+  "source_paper_arxiv": "2109.14545v3",
+  "source_primary_category": "cs.LG"
+ },
+ "stratum_domain": "ML/Other"
+}
